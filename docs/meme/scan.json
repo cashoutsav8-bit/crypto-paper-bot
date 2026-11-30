@@ -1,14 +1,19 @@
 {
- "t": 1796031809.587523,
- "updated": "2026-11-30T04:43:29.587523-05:00",
+ "t": 1796031973.4004595,
+ "updated": "2026-11-30T04:46:13.400460-05:00",
  "health": {
-  "CoinGecko": {
-   "ok": 2,
-   "fail": 0,
-   "note": ""
+  "Reddit": {
+   "ok": 0,
+   "fail": 10,
+   "note": "Reddit blocks GitHub's servers (HTTP 429/403); skipped the rest"
   },
   "DexScreener lists": {
    "ok": 4,
+   "fail": 0,
+   "note": ""
+  },
+  "CoinGecko": {
+   "ok": 2,
    "fail": 0,
    "note": ""
   },
@@ -22,28 +27,8 @@
    "fail": 1,
    "note": "HTTP 429"
   },
-  "Reddit": {
-   "ok": 0,
-   "fail": 10,
-   "note": "Reddit blocks GitHub's servers (HTTP 429/403); skipped the rest"
-  },
   "News: CoinDesk": {
    "ok": 1,
-   "fail": 0,
-   "note": ""
-  },
-  "Coinbase": {
-   "ok": 26,
-   "fail": 0,
-   "note": ""
-  },
-  "Google Trends": {
-   "ok": 1,
-   "fail": 0,
-   "note": ""
-  },
-  "DexScreener narratives": {
-   "ok": 8,
    "fail": 0,
    "note": ""
   },
@@ -57,8 +42,23 @@
    "fail": 0,
    "note": ""
   },
+  "Google Trends": {
+   "ok": 1,
+   "fail": 0,
+   "note": ""
+  },
   "News: The Block": {
    "ok": 1,
+   "fail": 0,
+   "note": ""
+  },
+  "DexScreener narratives": {
+   "ok": 8,
+   "fail": 0,
+   "note": ""
+  },
+  "Coinbase": {
+   "ok": 26,
    "fail": 0,
    "note": ""
   },
@@ -78,12 +78,7 @@
    "note": ""
   },
   "DexScreener tokens": {
-   "ok": 25,
-   "fail": 0,
-   "note": ""
-  },
-  "RugCheck": {
-   "ok": 3,
+   "ok": 26,
    "fail": 0,
    "note": ""
   },
@@ -111,44 +106,44 @@
    "chain": "robinhood",
    "address": "0x020bfC650A365f8BB26819deAAbF3E21291018b4",
    "pair_url": "https://dexscreener.com/robinhood/0xa70fc67c9f69da90b63a0e4c05d229954574e313",
-   "price": 0.06761,
-   "mcap": 66768979.0,
-   "liq": 1025236.96,
+   "price": 0.06735,
+   "mcap": 66512463.0,
+   "liq": 1022181.94,
    "vol": {
-    "m5": 8739.77,
-    "h1": 141467.35,
-    "h6": 346412.78,
-    "h24": 646491.87
+    "m5": 9107.17,
+    "h1": 139821.73,
+    "h6": 343740.79,
+    "h24": 646637.9
    },
    "chg": {
-    "m5": 2.44,
-    "h1": 13.21,
-    "h6": 23.48,
-    "h24": 54.07
+    "m5": 1.87,
+    "h1": 12.29,
+    "h6": 23.9,
+    "h24": 53.69
    },
    "txns": {
     "m5": [
-     66,
-     0
+     65,
+     17
     ],
     "h1": [
-     456,
-     165
+     452,
+     182
     ],
     "h6": [
-     1252,
-     613
+     1253,
+     600
     ],
     "h24": [
-     2825,
-     1714
+     2826,
+     1727
     ]
    },
    "created": 1781812885.0,
    "score": 53,
    "pts": {
-    "momentum": 21.6,
-    "buyers": 11.4,
+    "momentum": 21.5,
+    "buyers": 12,
     "chatter": 11,
     "narrative": 1,
     "room": 4,
@@ -158,8 +153,9 @@
    "pen": 5,
    "why": [
     "hasn't run yet: 1.9x off its low, never more than 1.9x",
-    "volume 5.3x its normal pace",
-    "73% of trades are buys (1h)",
+    "volume 5.2x its normal pace",
+    "71% of trades are buys (1h)",
+    "152 unique buyers vs 96 sellers (1h)",
     "#10 trending on CoinGecko",
     "trending on GeckoTerminal",
     "in hot DexScreener narrative 'Cat'"
@@ -176,13 +172,13 @@
     "n": 0
    },
    "themes": [
-    "robinhood",
-    "animals"
+    "animals",
+    "robinhood"
    ],
    "metas": [
     [
      "Cat",
-     3.362613992079657
+     3.539370670305125
     ]
    ],
    "culture": null,
@@ -197,7 +193,7 @@
    },
    "src": {
     "dex_meta": 1,
-    "gt_trending": 8
+    "gt_trending": 7
    },
    "links": [
     "https://cashcat.cc/",
@@ -216,11 +212,105 @@
     "hours": 1000,
     "last": 0.0597516188273602,
     "first_t": 1792371600,
-    "ran_x": 1.9039029748310834,
-    "now_x": 1.9039029748310834
+    "ran_x": 1.8965813541617136,
+    "now_x": 1.8965813541617136
    },
    "pair_addr": "0xA70fc67C9F69da90B63a0e4C05D229954574E313",
    "base_pair": "0xA70fc67C9F69da90B63a0e4C05D229954574E313"
+  },
+  {
+   "key": "robinhood:0xd7321801caae694090694ff55a9323139f043b88",
+   "symbol": "JUGGERNAUT",
+   "name": "The Juggernaut",
+   "chain": "robinhood",
+   "address": "0xd7321801caae694090694ff55a9323139f043b88",
+   "pair_url": "https://dexscreener.com/robinhood/0x588b0785f50063260003b7790c42f1ef74902746",
+   "price": 0.002155,
+   "mcap": 2000328.0,
+   "liq": 189466.75,
+   "vol": {
+    "m5": 20266.49,
+    "h1": 56048.64,
+    "h6": 77185.46,
+    "h24": 114248.02
+   },
+   "chg": {
+    "m5": 10.88,
+    "h1": 35.1,
+    "h6": 35.37,
+    "h24": 50.01
+   },
+   "txns": {
+    "m5": [
+     11,
+     26
+    ],
+    "h1": [
+     80,
+     107
+    ],
+    "h6": [
+     125,
+     131
+    ],
+    "h24": [
+     219,
+     240
+    ]
+   },
+   "created": 1781999948.0,
+   "score": 48,
+   "pts": {
+    "momentum": 29.0,
+    "buyers": 0,
+    "chatter": 3,
+    "narrative": 0,
+    "room": 10,
+    "liquidity": 6
+   },
+   "pen": 0,
+   "why": [
+    "volume 11.8x its normal pace",
+    "still accelerating (last 5 min)",
+    "trending on GeckoTerminal"
+   ],
+   "warn": [],
+   "ment": {
+    "biz": 0,
+    "reddit": 0,
+    "news": 0,
+    "w": 0.0,
+    "heads": [],
+    "n": 0
+   },
+   "themes": [
+    "robinhood"
+   ],
+   "metas": [],
+   "culture": null,
+   "cg_rank": null,
+   "on_cb": null,
+   "sec": {
+    "by": "GoPlus",
+    "bad": [],
+    "warn": [],
+    "verdict": "pass",
+    "t": 1796031973.4004595
+   },
+   "src": {
+    "gt_trending": 1
+   },
+   "links": [
+    "https://juggernautrh.com/",
+    "https://x.com/Juggernautrh",
+    "https://t.me/juggernaut_rh"
+   ],
+   "desc": null,
+   "score_6h": null,
+   "copy_note": null,
+   "base": null,
+   "pair_addr": "0x588b0785f50063260003B7790C42f1eF74902746",
+   "base_pair": "0x588b0785f50063260003B7790C42f1eF74902746"
   },
   {
    "key": "solana:74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump",
@@ -229,44 +319,44 @@
    "chain": "solana",
    "address": "74SBV4zDXxTRgv1pEMoECskKBkZHc2yGPnc7GYVepump",
    "pair_url": "https://dexscreener.com/solana/hl4kftfhzzmm7ngefszqxzj3m6cadwe7tesyuruqymmj",
-   "price": 0.008371,
-   "mcap": 8371262.0,
-   "liq": 1277277.92,
+   "price": 0.008101,
+   "mcap": 8101659.0,
+   "liq": 1256118.54,
    "vol": {
-    "m5": 29533.27,
-    "h1": 479400.57,
-    "h6": 2238832.8,
-    "h24": 2597037.52
+    "m5": 21152.43,
+    "h1": 401663.84,
+    "h6": 2253274.18,
+    "h24": 2611663.33
    },
    "chg": {
-    "m5": 1.66,
-    "h1": 28.01,
-    "h6": 32.57,
-    "h24": 48.82
+    "m5": -3.66,
+    "h1": 27.29,
+    "h6": 28.26,
+    "h24": 45.68
    },
    "txns": {
     "m5": [
-     98,
-     183
+     73,
+     168
     ],
     "h1": [
-     1937,
-     1924
+     1769,
+     1884
     ],
     "h6": [
-     6910,
-     7836
+     6952,
+     7947
     ],
     "h24": [
-     8616,
-     10072
+     8656,
+     10189
     ]
    },
    "created": 1734670055.0,
-   "score": 43,
+   "score": 42,
    "pts": {
-    "momentum": 24.6,
-    "buyers": 0.1,
+    "momentum": 23.5,
+    "buyers": 0,
     "chatter": 3,
     "narrative": 0,
     "room": 10,
@@ -276,7 +366,7 @@
    "pen": 6,
    "why": [
     "hasn't run yet: 1.6x off its low, never more than 1.6x",
-    "volume 4.4x its normal pace",
+    "volume 3.7x its normal pace",
     "trending on GeckoTerminal"
    ],
    "warn": [
@@ -328,8 +418,8 @@
     "hours": 1000,
     "last": 0.007913373143028543,
     "first_t": 1792422000,
-    "ran_x": 1.609519332000959,
-    "now_x": 1.609519332000959
+    "ran_x": 1.55760555591205,
+    "now_x": 1.55760555591205
    },
    "pair_addr": "HL4KFTfhZZMm7NGefszQxzJ3M6CaDWE7TesyuRuQYmMJ",
    "base_pair": "HL4KFTfhZZMm7NGefszQxzJ3M6CaDWE7TesyuRuQYmMJ"
@@ -341,44 +431,44 @@
    "chain": "bsc",
    "address": "0x26e32dab9f844d7256db4195b3a43750272a51e9",
    "pair_url": "https://dexscreener.com/bsc/0x8fa0390d1b4cb3cca4b66df1db975b931e653b66",
-   "price": 90.62,
-   "mcap": 760162.0,
-   "liq": 242853.33,
+   "price": 90.65,
+   "mcap": 760434.0,
+   "liq": 242913.55,
    "vol": {
-    "m5": 11847.34,
-    "h1": 79265.1,
-    "h6": 100261.61,
-    "h24": 218138.79
+    "m5": 12179.4,
+    "h1": 88444.6,
+    "h6": 109441.11,
+    "h24": 226817.93
    },
    "chg": {
     "m5": 0.04,
-    "h1": 0.41,
-    "h6": 0.79,
-    "h24": 1.46
+    "h1": 0.44,
+    "h6": 0.83,
+    "h24": 1.5
    },
    "txns": {
     "m5": [
-     78,
-     94
+     94,
+     51
     ],
     "h1": [
-     646,
-     519
+     726,
+     552
     ],
     "h6": [
-     768,
-     664
+     848,
+     697
     ],
     "h24": [
-     1448,
-     1359
+     1528,
+     1379
     ]
    },
    "created": 1795006804.0,
-   "score": 39,
+   "score": 40,
    "pts": {
     "momentum": 19.1,
-    "buyers": 2.9,
+    "buyers": 3.7,
     "chatter": 0,
     "narrative": 0,
     "room": 12,
@@ -388,7 +478,7 @@
    "pen": 6,
    "why": [
     "hasn't run yet: 1.1x off its low, never more than 1.1x",
-    "volume 8.7x its normal pace",
+    "volume 9.4x its normal pace",
     "still accelerating (last 5 min)"
    ],
    "warn": [
@@ -430,11 +520,463 @@
     "hours": 283,
     "last": 90.4004399031848,
     "first_t": 1795006800,
-    "ran_x": 1.0872235833847703,
-    "now_x": 1.0872235833847703
+    "ran_x": 1.087583511739455,
+    "now_x": 1.087583511739455
    },
    "pair_addr": "0x8fa0390D1b4Cb3CCa4b66DF1dB975b931e653B66",
    "base_pair": "0x8fa0390D1b4Cb3CCa4b66DF1dB975b931e653B66"
+  },
+  {
+   "key": "base:0xac1bd2486aaf3b5c0fc3fd868558b082a531b2b4",
+   "symbol": "TOSHI",
+   "name": "Toshi",
+   "chain": "base",
+   "address": "0xAC1Bd2486aAf3B5C0fc3Fd868558b082a531B2B4",
+   "pair_url": "https://dexscreener.com/base/0x4b0aaf3ebb163dd45f663b38b6d93f6093ebc2d3",
+   "price": 7.95e-05,
+   "mcap": 33445951.0,
+   "liq": 772539.18,
+   "vol": {
+    "m5": 4573.37,
+    "h1": 13885.46,
+    "h6": 16095.13,
+    "h24": 30600.8
+   },
+   "chg": {
+    "m5": 1.11,
+    "h1": 3.15,
+    "h6": 3.54,
+    "h24": 9.19
+   },
+   "txns": {
+    "m5": [
+     12,
+     0
+    ],
+    "h1": [
+     39,
+     0
+    ],
+    "h6": [
+     49,
+     1
+    ],
+    "h24": [
+     114,
+     5
+    ]
+   },
+   "created": 1699314201.0,
+   "score": 37,
+   "pts": {
+    "momentum": 12.5,
+    "buyers": 12,
+    "chatter": 0,
+    "narrative": 1,
+    "room": 7,
+    "liquidity": 4,
+    "fresh": 5
+   },
+   "pen": 5,
+   "why": [
+    "hasn't run yet: 1.1x off its low, never more than 1.1x",
+    "volume 10.9x its normal pace",
+    "still accelerating (last 5 min)",
+    "100% of trades are buys (1h)",
+    "in hot DexScreener narrative 'Cat'"
+   ],
+   "warn": [
+    "liquidity under 3% of market cap"
+   ],
+   "ment": {
+    "biz": 0,
+    "reddit": 0,
+    "news": 0,
+    "w": 0.0,
+    "heads": [],
+    "n": 0
+   },
+   "themes": [],
+   "metas": [
+    [
+     "Cat",
+     3.539370670305125
+    ],
+    [
+     "Meme Hall of Fame",
+     0.028840103266467396
+    ]
+   ],
+   "culture": null,
+   "cg_rank": null,
+   "on_cb": true,
+   "sec": {
+    "by": "GoPlus",
+    "bad": [],
+    "warn": [],
+    "verdict": "pass",
+    "t": 1796031809.587523
+   },
+   "src": {
+    "dex_meta": 2
+   },
+   "links": [
+    "https://www.toshithecat.com/",
+    "https://x.com/Toshi",
+    "https://t.me/toshibase",
+    "https://www.tiktok.com/@toshionbase?lang=en",
+    "https://www.instagram.com/toshionbase/"
+   ],
+   "desc": null,
+   "score_6h": null,
+   "copy_note": null,
+   "base": {
+    "t": 1796031973.4004595,
+    "low": 7.32280492415293e-05,
+    "high_after": 8.26540547783985e-05,
+    "hours": 721,
+    "last": 8.03972938612207e-05,
+    "first_t": 1791133200,
+    "ran_x": 1.1287212432189646,
+    "now_x": 1.0856495676647595
+   },
+   "pair_addr": "0x4b0Aaf3EBb163dd45F663b38b6d93f6093EBC2d3",
+   "base_pair": "0x4b0Aaf3EBb163dd45F663b38b6d93f6093EBC2d3"
+  },
+  {
+   "key": "ethereum:0x500d648ff468178111a40ed71e3263b50eac2d14",
+   "symbol": "Fortnite2",
+   "name": "Fortnite 2",
+   "chain": "ethereum",
+   "address": "0x500d648ff468178111a40ed71e3263b50eac2d14",
+   "pair_url": "https://dexscreener.com/ethereum/0x430cfeb6d0901970785cf7c8b72352300ad54c59b6751b7a46d409c6a18ab0dc",
+   "price": 0.005419,
+   "mcap": 5419951.0,
+   "liq": 187617.36,
+   "vol": {
+    "m5": 8262.92,
+    "h1": 133378.04,
+    "h6": 469206.95,
+    "h24": 469206.95
+   },
+   "chg": {
+    "m5": 1.42,
+    "h1": 52.11,
+    "h6": 767.0,
+    "h24": 767.0
+   },
+   "txns": {
+    "m5": [
+     7,
+     4
+    ],
+    "h1": [
+     135,
+     54
+    ],
+    "h6": [
+     496,
+     129
+    ],
+    "h24": [
+     496,
+     129
+    ]
+   },
+   "created": null,
+   "score": 31,
+   "pts": {
+    "momentum": 27,
+    "buyers": 12,
+    "chatter": 0,
+    "narrative": 0,
+    "room": 10,
+    "liquidity": 4
+   },
+   "pen": 22,
+   "why": [
+    "volume 6.8x its normal pace",
+    "71% of trades are buys (1h)"
+   ],
+   "warn": [
+    "already ran 3135x since launch (from $0.00000173): the big move happened",
+    "already up 767% in 24h",
+    "Top wallets hold 225%",
+    "1 other coin use this name; this is the oldest one"
+   ],
+   "ment": {
+    "biz": 0,
+    "reddit": 0,
+    "news": 0,
+    "w": 0.0,
+    "heads": [],
+    "n": 0
+   },
+   "themes": [],
+   "metas": [],
+   "culture": null,
+   "cg_rank": null,
+   "on_cb": null,
+   "sec": {
+    "by": "GoPlus",
+    "bad": [],
+    "warn": [
+     "Top wallets hold 225%"
+    ],
+    "verdict": "caution",
+    "t": 1796023678.6562185
+   },
+   "src": {
+    "radar": 1
+   },
+   "links": [],
+   "desc": null,
+   "score_6h": null,
+   "copy_note": "1 other coin use this name; this is the oldest one",
+   "base": {
+    "t": 1796030014.5760295,
+    "low": 1.7286523244376197e-06,
+    "high_after": 0.0044446182365358,
+    "hours": 3,
+    "last": 0.004654486000345019,
+    "first_t": 1796022000,
+    "ran_x": 3134.8119708009863,
+    "now_x": 3134.8119708009863
+   },
+   "pair_addr": "0x430cfeb6d0901970785cf7c8b72352300ad54c59b6751b7a46d409c6a18ab0dc",
+   "base_pair": null
+  },
+  {
+   "key": "solana:MEW1gQWJ3nEXg2qgERiKu7FAFj79PHvQVREQUzScPP5",
+   "symbol": "MEW",
+   "name": "cat in a dogs world",
+   "chain": "solana",
+   "address": "MEW1gQWJ3nEXg2qgERiKu7FAFj79PHvQVREQUzScPP5",
+   "pair_url": "https://dexscreener.com/solana/879f697iudjgmevrkrcnw21fcxiaeljk1ffsw2atebce",
+   "price": 0.0003033,
+   "mcap": 26960971.0,
+   "liq": 6282279.12,
+   "vol": {
+    "m5": 1070.5,
+    "h1": 36122.97,
+    "h6": 59430.56,
+    "h24": 158717.16
+   },
+   "chg": {
+    "m5": 0.22,
+    "h1": 1.23,
+    "h6": 2.23,
+    "h24": 5.07
+   },
+   "txns": {
+    "m5": [
+     3,
+     9
+    ],
+    "h1": [
+     85,
+     101
+    ],
+    "h6": [
+     220,
+     161
+    ],
+    "h24": [
+     583,
+     509
+    ]
+   },
+   "created": 1711430534.0,
+   "score": 31,
+   "pts": {
+    "momentum": 16.2,
+    "buyers": 1.5,
+    "chatter": 0,
+    "narrative": 1,
+    "room": 7,
+    "liquidity": 6,
+    "fresh": 5
+   },
+   "pen": 6,
+   "why": [
+    "hasn't run yet: 1.1x off its low, never more than 1.1x",
+    "volume 5.5x its normal pace",
+    "in hot DexScreener narrative 'Cat'"
+   ],
+   "warn": [
+    "Single holder ownership (38.60%)"
+   ],
+   "ment": {
+    "biz": 0,
+    "reddit": 0,
+    "news": 0,
+    "w": 0.0,
+    "heads": [],
+    "n": 0
+   },
+   "themes": [
+    "animals"
+   ],
+   "metas": [
+    [
+     "Cat",
+     3.539370670305125
+    ],
+    [
+     "Meme Hall of Fame",
+     0.028840103266467396
+    ]
+   ],
+   "culture": null,
+   "cg_rank": null,
+   "on_cb": null,
+   "sec": {
+    "by": "RugCheck",
+    "bad": [],
+    "warn": [
+     "Single holder ownership (38.60%)"
+    ],
+    "score": 40,
+    "lp_locked": 99.57814841488607,
+    "verdict": "caution",
+    "t": 1796023678.6562185
+   },
+   "src": {
+    "dex_meta": 2
+   },
+   "links": [
+    "https://mew.xyz/",
+    "https://twitter.com/MewsWorld",
+    "https://t.me/mewsworld"
+   ],
+   "desc": null,
+   "score_6h": null,
+   "copy_note": null,
+   "base": {
+    "t": 1796028224.1816158,
+    "low": 0.0002729149995320134,
+    "high_after": 0.00030870692261646143,
+    "hours": 1000,
+    "last": 0.0002995251890533553,
+    "first_t": 1792429200,
+    "ran_x": 1.1311467788352527,
+    "now_x": 1.1113350329593095
+   },
+   "pair_addr": "879F697iuDJGMevRkRcnW21fcXiAeLJK1ffsw2ATebce",
+   "base_pair": "879F697iuDJGMevRkRcnW21fcXiAeLJK1ffsw2ATebce"
+  },
+  {
+   "key": "robinhood:0x98096d17e191b3da1d5f99a6d7b3584351b11e18",
+   "symbol": "BONER",
+   "name": "Boner Coin",
+   "chain": "robinhood",
+   "address": "0x98096d17e191B3dA1d5f99a6D7b3584351b11E18",
+   "pair_url": "https://dexscreener.com/robinhood/0x9c89b04303dfa76f3f6fb02c2b77be0e8a00ab8fa00d507119acd54ab3e8640d",
+   "price": 0.004398,
+   "mcap": 4397919.0,
+   "liq": 514013.39,
+   "vol": {
+    "m5": 3691.22,
+    "h1": 7927.5,
+    "h6": 25772.51,
+    "h24": 60579.79
+   },
+   "chg": {
+    "m5": 2.94,
+    "h1": 4.19,
+    "h6": 16.19,
+    "h24": 27.13
+   },
+   "txns": {
+    "m5": [
+     2,
+     4
+    ],
+    "h1": [
+     54,
+     36
+    ],
+    "h6": [
+     83,
+     76
+    ],
+    "h24": [
+     161,
+     178
+    ]
+   },
+   "created": 1787259586.0,
+   "score": 31,
+   "pts": {
+    "momentum": 11.0,
+    "buyers": 4.4,
+    "chatter": 0,
+    "narrative": 1,
+    "room": 10,
+    "liquidity": 6,
+    "fresh": 5
+   },
+   "pen": 6,
+   "why": [
+    "hasn't run yet: 2.8x off its low, never more than 2.8x",
+    "still accelerating (last 5 min)",
+    "60% of trades are buys (1h)",
+    "in hot DexScreener narrative 'Degen'"
+   ],
+   "warn": [
+    "Trading can be paused"
+   ],
+   "ment": {
+    "biz": 0,
+    "reddit": 0,
+    "news": 0,
+    "w": 0.0,
+    "heads": [],
+    "n": 0
+   },
+   "themes": [
+    "robinhood"
+   ],
+   "metas": [
+    [
+     "Degen",
+     0.3902770078896383
+    ]
+   ],
+   "culture": null,
+   "cg_rank": null,
+   "on_cb": null,
+   "sec": {
+    "by": "GoPlus",
+    "bad": [],
+    "warn": [
+     "Trading can be paused"
+    ],
+    "verdict": "caution",
+    "t": 1796021851.1592758
+   },
+   "src": {
+    "dex_meta": 1
+   },
+   "links": [
+    "https://boneronlong.xyz/",
+    "https://x.com/bonercoinlong"
+   ],
+   "desc": null,
+   "score_6h": null,
+   "copy_note": null,
+   "base": {
+    "t": 1796021851.1592758,
+    "low": 0.00154856004452959,
+    "high_after": 0.004109919226615849,
+    "hours": 1000,
+    "last": 0.00422362554085394,
+    "first_t": 1792126800,
+    "ran_x": 2.840057778538379,
+    "now_x": 2.840057778538379
+   },
+   "pair_addr": "0x9c89b04303dfa76f3f6fb02c2b77be0e8a00ab8fa00d507119acd54ab3e8640d",
+   "base_pair": "0x9c89b04303dfa76f3f6fb02c2b77be0e8a00ab8fa00d507119acd54ab3e8640d"
   },
   {
    "key": "solana:ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump",
@@ -443,50 +985,50 @@
    "chain": "solana",
    "address": "ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump",
    "pair_url": "https://dexscreener.com/solana/af5cn9mu1y8coh68xkbypsjxxdk1lbnxgo76dpprrolb",
-   "price": 0.0002131,
-   "mcap": 210272.0,
-   "liq": 40340.38,
+   "price": 0.0001917,
+   "mcap": 189236.0,
+   "liq": 38217.41,
    "vol": {
-    "m5": 4944.19,
-    "h1": 71922.71,
-    "h6": 443066.33,
-    "h24": 487777.58
+    "m5": 5379.77,
+    "h1": 72652.44,
+    "h6": 447691.78,
+    "h24": 492141.8
    },
    "chg": {
-    "m5": 2.05,
-    "h1": -3.43,
-    "h6": -72.91,
-    "h24": -73.62
+    "m5": -11.15,
+    "h1": -15.98,
+    "h6": -75.45,
+    "h24": -75.79
    },
    "txns": {
     "m5": [
-     42,
-     49
+     29,
+     57
     ],
     "h1": [
-     508,
-     5977
+     505,
+     5562
     ],
     "h6": [
-     2914,
-     12100
+     2937,
+     12147
     ],
     "h24": [
-     3443,
-     12650
+     3467,
+     12693
     ]
    },
    "created": 1793977195.0,
-   "score": 36,
+   "score": 29,
    "pts": {
     "momentum": 7.3,
     "buyers": 0,
     "chatter": 22.8,
     "narrative": 0,
     "room": 12,
-    "liquidity": 4
+    "liquidity": 2
    },
-   "pen": 10,
+   "pen": 15,
    "why": [
     "volume 3.5x its normal pace (but price falling)",
     "mentioned 10 on /biz/",
@@ -494,6 +1036,7 @@
    ],
    "warn": [
     "already ran 122x since launch (from $0.000101): the big move happened",
+    "dumping now (-16% in 1h)",
     "1 other coin use this name; this is the oldest one"
    ],
    "ment": {
@@ -537,327 +1080,10 @@
     "last": 0.0002868228282399253,
     "first_t": 1793973600,
     "ran_x": 121.54403112363367,
-    "now_x": 2.1189767428409336
+    "now_x": 1.9061841464223699
    },
    "pair_addr": "AF5Cn9Mu1Y8Coh68xKBYpSjxXdk1LbNxgo76dPpRRoLB",
    "base_pair": "AF5Cn9Mu1Y8Coh68xKBYpSjxXdk1LbNxgo76dPpRRoLB"
-  },
-  {
-   "key": "bsc:0xa184d5ad47c9e756117c6590371bee0d0d477777",
-   "symbol": "\u5976\u86d9",
-   "name": "\u5976\u86d9",
-   "chain": "bsc",
-   "address": "0xa184D5AD47c9e756117c6590371beE0d0D477777",
-   "pair_url": "https://dexscreener.com/bsc/0xd9ca33d1da25d950d702eb94cf1e7c48ad14a2a2",
-   "price": 0.003149,
-   "mcap": 3149463.0,
-   "liq": 196982.76,
-   "vol": {
-    "m5": 911.39,
-    "h1": 60187.55,
-    "h6": 478368.72,
-    "h24": 1080085.3
-   },
-   "chg": {
-    "m5": 1.03,
-    "h1": 11.3,
-    "h6": 17.38,
-    "h24": 117.0
-   },
-   "txns": {
-    "m5": [
-     6,
-     5
-    ],
-    "h1": [
-     225,
-     154
-    ],
-    "h6": [
-     3377,
-     3088
-    ],
-    "h24": [
-     7616,
-     6902
-    ]
-   },
-   "created": 1786978627.0,
-   "score": 34,
-   "pts": {
-    "momentum": 8.6,
-    "buyers": 4.2,
-    "chatter": 0,
-    "narrative": 0,
-    "room": 10,
-    "liquidity": 6,
-    "fresh": 5
-   },
-   "pen": 0,
-   "why": [
-    "hasn't run yet: 0.0x off its low, never more than 1.1x"
-   ],
-   "warn": [],
-   "ment": {
-    "biz": 0,
-    "reddit": 0,
-    "news": 0,
-    "w": 0.0,
-    "heads": [],
-    "n": 0
-   },
-   "themes": [],
-   "metas": [],
-   "culture": null,
-   "cg_rank": null,
-   "on_cb": null,
-   "sec": {
-    "by": "GoPlus",
-    "bad": [],
-    "warn": [],
-    "verdict": "pass",
-    "t": 1796025500.0219393
-   },
-   "src": {
-    "radar": 1
-   },
-   "links": [
-    "https://x.com/RIP_Orelha",
-    "https://t.me/naiwa_cool"
-   ],
-   "desc": null,
-   "score_6h": 47,
-   "copy_note": null,
-   "base": {
-    "t": 1796031809.587523,
-    "low": 612.015589922704,
-    "high_after": 658.560170203677,
-    "hours": 1000,
-    "last": 656.5044216231549,
-    "first_t": 1791594000,
-    "ran_x": 1.0760512984429882,
-    "now_x": 5.1452937667775925e-06
-   },
-   "pair_addr": "0xd9cA33d1Da25D950d702EB94cF1e7c48ad14a2A2",
-   "base_pair": "0xd9cA33d1Da25D950d702EB94cF1e7c48ad14a2A2"
-  },
-  {
-   "key": "ethereum:0x500d648ff468178111a40ed71e3263b50eac2d14",
-   "symbol": "Fortnite2",
-   "name": "Fortnite 2",
-   "chain": "ethereum",
-   "address": "0x500d648ff468178111a40ed71e3263b50eac2d14",
-   "pair_url": "https://dexscreener.com/ethereum/0x430cfeb6d0901970785cf7c8b72352300ad54c59b6751b7a46d409c6a18ab0dc",
-   "price": 0.005225,
-   "mcap": 5225532.0,
-   "liq": 184227.62,
-   "vol": {
-    "m5": 6995.17,
-    "h1": 135326.27,
-    "h6": 464440.33,
-    "h24": 464440.33
-   },
-   "chg": {
-    "m5": -5.9,
-    "h1": 44.89,
-    "h6": 736.0,
-    "h24": 736.0
-   },
-   "txns": {
-    "m5": [
-     4,
-     5
-    ],
-    "h1": [
-     137,
-     55
-    ],
-    "h6": [
-     491,
-     127
-    ],
-    "h24": [
-     491,
-     127
-    ]
-   },
-   "created": null,
-   "score": 31,
-   "pts": {
-    "momentum": 27,
-    "buyers": 12,
-    "chatter": 0,
-    "narrative": 0,
-    "room": 10,
-    "liquidity": 4
-   },
-   "pen": 22,
-   "why": [
-    "volume 7.0x its normal pace",
-    "71% of trades are buys (1h)"
-   ],
-   "warn": [
-    "already ran 3023x since launch (from $0.00000173): the big move happened",
-    "already up 736% in 24h",
-    "Top wallets hold 225%",
-    "1 other coin use this name; this is the oldest one"
-   ],
-   "ment": {
-    "biz": 0,
-    "reddit": 0,
-    "news": 0,
-    "w": 0.0,
-    "heads": [],
-    "n": 0
-   },
-   "themes": [],
-   "metas": [],
-   "culture": null,
-   "cg_rank": null,
-   "on_cb": null,
-   "sec": {
-    "by": "GoPlus",
-    "bad": [],
-    "warn": [
-     "Top wallets hold 225%"
-    ],
-    "verdict": "caution",
-    "t": 1796023678.6562185
-   },
-   "src": {
-    "radar": 1
-   },
-   "links": [],
-   "desc": null,
-   "score_6h": null,
-   "copy_note": "1 other coin use this name; this is the oldest one",
-   "base": {
-    "t": 1796030014.5760295,
-    "low": 1.7286523244376197e-06,
-    "high_after": 0.0044446182365358,
-    "hours": 3,
-    "last": 0.004654486000345019,
-    "first_t": 1796022000,
-    "ran_x": 3022.5858179433753,
-    "now_x": 3022.5858179433753
-   },
-   "pair_addr": "0x430cfeb6d0901970785cf7c8b72352300ad54c59b6751b7a46d409c6a18ab0dc",
-   "base_pair": null
-  },
-  {
-   "key": "solana:MEW1gQWJ3nEXg2qgERiKu7FAFj79PHvQVREQUzScPP5",
-   "symbol": "MEW",
-   "name": "cat in a dogs world",
-   "chain": "solana",
-   "address": "MEW1gQWJ3nEXg2qgERiKu7FAFj79PHvQVREQUzScPP5",
-   "pair_url": "https://dexscreener.com/solana/879f697iudjgmevrkrcnw21fcxiaeljk1ffsw2atebce",
-   "price": 0.0003046,
-   "mcap": 27078135.0,
-   "liq": 6295912.2,
-   "vol": {
-    "m5": 31.2,
-    "h1": 35083.26,
-    "h6": 58390.85,
-    "h24": 157677.45
-   },
-   "chg": {
-    "m5": 0.66,
-    "h1": 1.67,
-    "h6": 2.67,
-    "h24": 5.52
-   },
-   "txns": {
-    "m5": [
-     1,
-     12
-    ],
-    "h1": [
-     83,
-     94
-    ],
-    "h6": [
-     218,
-     154
-    ],
-    "h24": [
-     581,
-     502
-    ]
-   },
-   "created": 1711430534.0,
-   "score": 31,
-   "pts": {
-    "momentum": 16.3,
-    "buyers": 1.7,
-    "chatter": 0,
-    "narrative": 1,
-    "room": 7,
-    "liquidity": 6,
-    "fresh": 5
-   },
-   "pen": 6,
-   "why": [
-    "hasn't run yet: 1.1x off its low, never more than 1.1x",
-    "volume 5.3x its normal pace",
-    "in hot DexScreener narrative 'Cat'"
-   ],
-   "warn": [
-    "Single holder ownership (38.60%)"
-   ],
-   "ment": {
-    "biz": 0,
-    "reddit": 0,
-    "news": 0,
-    "w": 0.0,
-    "heads": [],
-    "n": 0
-   },
-   "themes": [
-    "animals"
-   ],
-   "metas": [
-    [
-     "Cat",
-     3.362613992079657
-    ]
-   ],
-   "culture": null,
-   "cg_rank": null,
-   "on_cb": null,
-   "sec": {
-    "by": "RugCheck",
-    "bad": [],
-    "warn": [
-     "Single holder ownership (38.60%)"
-    ],
-    "score": 40,
-    "lp_locked": 99.57814841488607,
-    "verdict": "caution",
-    "t": 1796023678.6562185
-   },
-   "src": {
-    "dex_meta": 1
-   },
-   "links": [
-    "https://mew.xyz/",
-    "https://twitter.com/MewsWorld",
-    "https://t.me/mewsworld"
-   ],
-   "desc": null,
-   "score_6h": null,
-   "copy_note": null,
-   "base": {
-    "t": 1796028224.1816158,
-    "low": 0.0002729149995320134,
-    "high_after": 0.00030870692261646143,
-    "hours": 1000,
-    "last": 0.0002995251890533553,
-    "first_t": 1792429200,
-    "ran_x": 1.1311467788352527,
-    "now_x": 1.116098420835495
-   },
-   "pair_addr": "879F697iuDJGMevRkRcnW21fcXiAeLJK1ffsw2ATebce",
-   "base_pair": "879F697iuDJGMevRkRcnW21fcXiAeLJK1ffsw2ATebce"
   },
   {
    "key": "solana:DGiX8MnvoMf9eVrihN1Zr46yjMGxvinbLEUex92ji5LU",
@@ -870,7 +1096,7 @@
    "mcap": 14803179.0,
    "liq": 14645946.74,
    "vol": {
-    "m5": 17.22,
+    "m5": 8.85,
     "h1": 46838.83,
     "h6": 140579.95,
     "h24": 376373.65
@@ -883,7 +1109,7 @@
    },
    "txns": {
     "m5": [
-     2,
+     1,
      2
     ],
     "h1": [
@@ -967,60 +1193,57 @@
    "base_pair": "6q9nafPBa5ST2unnQoeXfFXEUxpahNjPaQHGR2LvF8TB"
   },
   {
-   "key": "solana:65iH8k736QNhuUHm1tt8X7yJXpJ517HPPq8BrVdwring",
-   "symbol": "Rings",
-   "name": "Rings",
-   "chain": "solana",
-   "address": "65iH8k736QNhuUHm1tt8X7yJXpJ517HPPq8BrVdwring",
-   "pair_url": "https://dexscreener.com/solana/8fsuyvnty4r5fzuksjzkexlq2tx96k3updyrvw5xwj9t",
-   "price": 0.00224,
-   "mcap": 2149295.0,
-   "liq": 149371.32,
+   "key": "bsc:0xa184d5ad47c9e756117c6590371bee0d0d477777",
+   "symbol": "\u5976\u86d9",
+   "name": "\u5976\u86d9",
+   "chain": "bsc",
+   "address": "0xa184D5AD47c9e756117c6590371beE0d0D477777",
+   "pair_url": "https://dexscreener.com/bsc/0xd9ca33d1da25d950d702eb94cf1e7c48ad14a2a2",
+   "price": 0.003117,
+   "mcap": 3117582.0,
+   "liq": 195971.35,
    "vol": {
-    "m5": 1287.97,
-    "h1": 7894.62,
-    "h6": 46520.41,
-    "h24": 166657.42
+    "m5": 1159.07,
+    "h1": 58874.43,
+    "h6": 468485.46,
+    "h24": 1080586.46
    },
    "chg": {
-    "m5": 3.23,
-    "h1": -3.52,
-    "h6": 0.47,
-    "h24": 44.71
+    "m5": 0.07,
+    "h1": 8.38,
+    "h6": 20.55,
+    "h24": 114.0
    },
    "txns": {
     "m5": [
-     2,
-     2
+     10,
+     5
     ],
     "h1": [
-     88,
-     13
+     209,
+     150
     ],
     "h6": [
-     276,
-     206
+     3294,
+     2991
     ],
     "h24": [
-     830,
-     1044
+     7619,
+     6906
     ]
    },
-   "created": 1794337748.0,
-   "score": 29,
+   "created": 1786978627.0,
+   "score": 28,
    "pts": {
-    "momentum": 3.2,
-    "buyers": 9.5,
+    "momentum": 7.8,
+    "buyers": 3.8,
     "chatter": 0,
     "narrative": 0,
     "room": 10,
     "liquidity": 6
    },
    "pen": 0,
-   "why": [
-    "still accelerating (last 5 min)",
-    "87% of trades are buys (1h)"
-   ],
+   "why": [],
    "warn": [],
    "ment": {
     "biz": 0,
@@ -1036,122 +1259,25 @@
    "cg_rank": null,
    "on_cb": null,
    "sec": {
-    "by": "RugCheck",
+    "by": "GoPlus",
     "bad": [],
     "warn": [],
-    "score": 1,
-    "lp_locked": 63.13657349362668,
     "verdict": "pass",
-    "t": 1796030916.6122663
+    "t": 1796025500.0219393
    },
    "src": {
     "radar": 1
    },
    "links": [
-    "https://rings.run/",
-    "https://x.com/ringssol"
+    "https://x.com/RIP_Orelha",
+    "https://t.me/naiwa_cool"
    ],
    "desc": null,
-   "score_6h": null,
+   "score_6h": 47,
    "copy_note": null,
    "base": null,
-   "pair_addr": "8fSUYVnTy4r5fZUksjzKexLq2Tx96K3UPdYRvW5XWJ9t",
-   "base_pair": "8fSUYVnTy4r5fZUksjzKexLq2Tx96K3UPdYRvW5XWJ9t"
-  },
-  {
-   "key": "solana:9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump",
-   "symbol": "DIGS",
-   "name": "AiDiglet",
-   "chain": "solana",
-   "address": "9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump",
-   "pair_url": "https://dexscreener.com/solana/3mxdjdz1gae5hzic4dj4unldxj5dbcc9jssyq55mfykg",
-   "price": 0.0002903,
-   "mcap": 276818.0,
-   "liq": 67244.63,
-   "vol": {
-    "m5": 2711.06,
-    "h1": 33130.18,
-    "h6": 131334.88,
-    "h24": 419275.38
-   },
-   "chg": {
-    "m5": -0.43,
-    "h1": 1.09,
-    "h6": 8.51,
-    "h24": 19.8
-   },
-   "txns": {
-    "m5": [
-     36,
-     44
-    ],
-    "h1": [
-     464,
-     595
-    ],
-    "h6": [
-     2771,
-     3612
-    ],
-    "h24": [
-     12227,
-     14350
-    ]
-   },
-   "created": 1793190770.0,
-   "score": 27,
-   "pts": {
-    "momentum": 7.6,
-    "buyers": 0,
-    "chatter": 3,
-    "narrative": 0,
-    "room": 12,
-    "liquidity": 4
-   },
-   "pen": 0,
-   "why": [
-    "volume 1.9x its normal pace",
-    "trending on GeckoTerminal"
-   ],
-   "warn": [],
-   "ment": {
-    "biz": 0,
-    "reddit": 0,
-    "news": 0,
-    "w": 0.0,
-    "heads": [],
-    "n": 0
-   },
-   "themes": [],
-   "metas": [],
-   "culture": null,
-   "cg_rank": null,
-   "on_cb": null,
-   "sec": {
-    "by": "RugCheck",
-    "bad": [],
-    "warn": [],
-    "score": 1,
-    "lp_locked": 99.26119105401062,
-    "verdict": "pass",
-    "t": 1796025500.0219393
-   },
-   "src": {
-    "gt_trending": 1
-   },
-   "links": [
-    "https://aidiglet.me",
-    "https://t.me/aidiglet",
-    "https://t.me/DigletsAIRoom",
-    "https://aidiglet.me/staking",
-    "https://x.com/aidiglet"
-   ],
-   "desc": null,
-   "score_6h": null,
-   "copy_note": null,
-   "base": null,
-   "pair_addr": "3mxDjdZ1gAe5HziC4dj4UnLdXJ5DBcC9jsSYq55mFyKg",
-   "base_pair": "3mxDjdZ1gAe5HziC4dj4UnLdXJ5DBcC9jsSYq55mFyKg"
+   "pair_addr": "0xd9cA33d1Da25D950d702EB94cF1e7c48ad14a2A2",
+   "base_pair": "0xd9cA33d1Da25D950d702EB94cF1e7c48ad14a2A2"
   },
   {
    "key": "bsc:0xcb478eeb24c01697756917ae97e732353175a8a9",
@@ -1160,44 +1286,44 @@
    "chain": "bsc",
    "address": "0xCb478EEB24c01697756917ae97e732353175A8A9",
    "pair_url": "https://dexscreener.com/bsc/0x13062d4e0416e8978722b2882a05af3e0c09a843",
-   "price": 6.49e-07,
-   "mcap": 870768.0,
-   "liq": 246574.75,
+   "price": 6.622e-07,
+   "mcap": 888409.0,
+   "liq": 249063.12,
    "vol": {
-    "m5": 852.6,
-    "h1": 17346.14,
-    "h6": 83634.85,
-    "h24": 151523.81
+    "m5": 1343.99,
+    "h1": 18346.19,
+    "h6": 84907.29,
+    "h24": 151747.82
    },
    "chg": {
-    "m5": -1.29,
-    "h1": -3.99,
-    "h6": -24.12,
-    "h24": -30.77
+    "m5": 1.92,
+    "h1": -1.7,
+    "h6": -22.58,
+    "h24": -30.16
    },
    "txns": {
     "m5": [
-     12,
-     7
+     21,
+     9
     ],
     "h1": [
-     169,
-     100
+     163,
+     96
     ],
     "h6": [
-     697,
-     552
+     708,
+     555
     ],
     "h24": [
-     1258,
-     1300
+     1261,
+     1298
     ]
    },
    "created": 1795614650.0,
-   "score": 27,
+   "score": 28,
    "pts": {
-    "momentum": 4.0,
-    "buyers": 6.3,
+    "momentum": 4.5,
+    "buyers": 6.4,
     "chatter": 0,
     "narrative": 0,
     "room": 12,
@@ -1207,7 +1333,7 @@
    "pen": 6,
    "why": [
     "hasn't run yet: 0.9x off its low, never more than 1.0x",
-    "volume 2.7x its normal pace (but price falling)",
+    "volume 2.9x its normal pace (but price falling)",
     "63% of trades are buys (1h)"
    ],
    "warn": [
@@ -1256,10 +1382,297 @@
     "last": 7.223813044801509e-07,
     "first_t": 1795698000,
     "ran_x": 1.0,
-    "now_x": 0.8509025011110294
+    "now_x": 0.8682089926590504
    },
    "pair_addr": "0x13062d4e0416E8978722b2882a05aF3e0c09a843",
    "base_pair": "0x13062d4e0416E8978722b2882a05aF3e0c09a843"
+  },
+  {
+   "key": "solana:FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump",
+   "symbol": "HOGE",
+   "name": "Hogecoin",
+   "chain": "solana",
+   "address": "FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump",
+   "pair_url": "https://dexscreener.com/solana/7cnc9ggegzeffk8flxiyuhdtmeefpqzond56u1mxhnor",
+   "price": 0.000239,
+   "mcap": 228337.0,
+   "liq": 62108.54,
+   "vol": {
+    "m5": 1616.74,
+    "h1": 5780.43,
+    "h6": 12227.13,
+    "h24": 66913.07
+   },
+   "chg": {
+    "m5": -2.78,
+    "h1": -8.65,
+    "h6": -18.15,
+    "h24": -23.69
+   },
+   "txns": {
+    "m5": [
+     20,
+     2
+    ],
+    "h1": [
+     61,
+     19
+    ],
+    "h6": [
+     177,
+     104
+    ],
+    "h24": [
+     758,
+     555
+    ]
+   },
+   "created": 1794725770.0,
+   "score": 28,
+   "pts": {
+    "momentum": 1.0,
+    "buyers": 10.6,
+    "chatter": 0,
+    "narrative": 0,
+    "room": 12,
+    "liquidity": 4
+   },
+   "pen": 0,
+   "why": [
+    "76% of trades are buys (1h)"
+   ],
+   "warn": [],
+   "ment": {
+    "biz": 0,
+    "reddit": 0,
+    "news": 0,
+    "w": 0.0,
+    "heads": [],
+    "n": 0
+   },
+   "themes": [],
+   "metas": [],
+   "culture": null,
+   "cg_rank": null,
+   "on_cb": null,
+   "sec": {
+    "by": "RugCheck",
+    "bad": [],
+    "warn": [],
+    "score": 1,
+    "lp_locked": 91.2144134819477,
+    "verdict": "pass",
+    "t": 1796031809.587523
+   },
+   "src": {
+    "radar": 1
+   },
+   "links": [
+    "https://hoge.horse/",
+    "https://x.com/hogecoinpump",
+    "https://t.me/hogecointele",
+    "https://www.tiktok.com/@hogecoinofficial?_r=1&_t=ZP-9BgZyNd7wkx"
+   ],
+   "desc": null,
+   "score_6h": null,
+   "copy_note": null,
+   "base": null,
+   "pair_addr": "7CNC9gGegzEfFK8fLXiYUhdtMEeFPQZoND56U1Mxhnor",
+   "base_pair": "7CNC9gGegzEfFK8fLXiYUhdtMEeFPQZoND56U1Mxhnor"
+  },
+  {
+   "key": "solana:Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw",
+   "symbol": "Fortnite2",
+   "name": "Fortnite 2",
+   "chain": "solana",
+   "address": "Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw",
+   "pair_url": "https://dexscreener.com/solana/14dejfkupjarfbkzvj6kjzpslh2xxir8kyg6g2zn59r9",
+   "price": 0.0007151,
+   "mcap": 715165.0,
+   "liq": 72484.62,
+   "vol": {
+    "m5": 3053.71,
+    "h1": 24374.51,
+    "h6": 454325.0,
+    "h24": 1941482.02
+   },
+   "chg": {
+    "m5": -1.11,
+    "h1": 9.91,
+    "h6": -0.86,
+    "h24": 199.0
+   },
+   "txns": {
+    "m5": [
+     62,
+     24
+    ],
+    "h1": [
+     450,
+     279
+    ],
+    "h6": [
+     6195,
+     4802
+    ],
+    "h24": [
+     28227,
+     21435
+    ]
+   },
+   "created": 1795907846.0,
+   "score": 27,
+   "pts": {
+    "momentum": 2.0,
+    "buyers": 6.0,
+    "chatter": 3,
+    "narrative": 0,
+    "room": 12,
+    "liquidity": 4
+   },
+   "pen": 0,
+   "why": [
+    "62% of trades are buys (1h)",
+    "trending on GeckoTerminal"
+   ],
+   "warn": [
+    "1 other coin use this name; this is the oldest one"
+   ],
+   "ment": {
+    "biz": 0,
+    "reddit": 0,
+    "news": 0,
+    "w": 0.0,
+    "heads": [],
+    "n": 0
+   },
+   "themes": [],
+   "metas": [],
+   "culture": null,
+   "cg_rank": null,
+   "on_cb": null,
+   "sec": {
+    "by": "RugCheck",
+    "bad": [],
+    "warn": [],
+    "score": 1,
+    "lp_locked": 41.99351063817232,
+    "verdict": "pass",
+    "t": 1796031809.587523
+   },
+   "src": {
+    "gt_trending": 2
+   },
+   "links": [],
+   "desc": null,
+   "score_6h": null,
+   "copy_note": "1 other coin use this name; this is the oldest one",
+   "base": null,
+   "pair_addr": "14DejFkUPjarfbKZvj6KJzpSLH2xxir8kyg6g2zn59R9",
+   "base_pair": "14DejFkUPjarfbKZvj6KJzpSLH2xxir8kyg6g2zn59R9"
+  },
+  {
+   "key": "robinhood:0xce24439f2d9c6a2289f741120fe202248b666666",
+   "symbol": "U",
+   "name": "United Stables",
+   "chain": "robinhood",
+   "address": "0xce24439f2d9c6a2289f741120fe202248b666666",
+   "pair_url": "https://dexscreener.com/robinhood/0xf399bd1544377680d48c62fd85c2105b869e55906c4189cc5ab3b4e83446928c",
+   "price": 0.9994,
+   "mcap": 29983678.0,
+   "liq": 3037069.11,
+   "vol": {
+    "m5": 1051.4,
+    "h1": 22853.5,
+    "h6": 89420.17,
+    "h24": 179405.49
+   },
+   "chg": {
+    "m5": 0.0,
+    "h1": 0.0,
+    "h6": 0.01,
+    "h24": 0.0
+   },
+   "txns": {
+    "m5": [
+     1,
+     2
+    ],
+    "h1": [
+     17,
+     23
+    ],
+    "h6": [
+     124,
+     70
+    ],
+    "h24": [
+     238,
+     206
+    ]
+   },
+   "created": 1789031076.0,
+   "score": 27,
+   "pts": {
+    "momentum": 11.8,
+    "buyers": 2.8,
+    "chatter": 0,
+    "narrative": 0,
+    "room": 7,
+    "liquidity": 6,
+    "fresh": 5
+   },
+   "pen": 6,
+   "why": [
+    "hasn't run yet: 1.0x off its low, never more than 1.0x",
+    "volume 3.1x its normal pace"
+   ],
+   "warn": [
+    "Top wallets hold 99%"
+   ],
+   "ment": {
+    "biz": 0,
+    "reddit": 0,
+    "news": 0,
+    "w": 0.0,
+    "heads": [],
+    "n": 0
+   },
+   "themes": [
+    "robinhood"
+   ],
+   "metas": [],
+   "culture": null,
+   "cg_rank": null,
+   "on_cb": null,
+   "sec": {
+    "by": "GoPlus",
+    "bad": [],
+    "warn": [
+     "Top wallets hold 99%"
+    ],
+    "verdict": "caution",
+    "t": 1796014684.907419
+   },
+   "src": {
+    "radar": 1
+   },
+   "links": [],
+   "desc": null,
+   "score_6h": null,
+   "copy_note": null,
+   "base": {
+    "t": 1796024580.2610278,
+    "low": 0.9811388353087479,
+    "high_after": 1.00201982079309,
+    "hours": 1000,
+    "last": 0.9990974685222379,
+    "first_t": 1792407600,
+    "ran_x": 1.0212823962653268,
+    "now_x": 1.0186122127002604
+   },
+   "pair_addr": "0xf399bd1544377680d48c62fd85c2105b869e55906c4189cc5ab3b4e83446928c",
+   "base_pair": "0xf399bd1544377680d48c62fd85c2105b869e55906c4189cc5ab3b4e83446928c"
   },
   {
    "key": "solana:GTBxUiw6wJdmmkCGZgRHLyYxqu1vG4KtRpeox6yDpump",
@@ -1268,43 +1681,43 @@
    "chain": "solana",
    "address": "GTBxUiw6wJdmmkCGZgRHLyYxqu1vG4KtRpeox6yDpump",
    "pair_url": "https://dexscreener.com/solana/4r8cimnjwdnoes3fqi1ccpfjygpxazahawphrn3rzenj",
-   "price": 0.001662,
-   "mcap": 1611585.0,
-   "liq": 177615.6,
+   "price": 0.001686,
+   "mcap": 1635065.0,
+   "liq": 178852.24,
    "vol": {
-    "m5": 109.39,
-    "h1": 16336.66,
-    "h6": 25062.38,
-    "h24": 68019.65
+    "m5": 118.45,
+    "h1": 16411.54,
+    "h6": 25137.26,
+    "h24": 68013.63
    },
    "chg": {
-    "m5": -0.09,
-    "h1": 1.85,
-    "h6": 0.93,
-    "h24": -4.06
+    "m5": 1.36,
+    "h1": 3.34,
+    "h6": 2.4,
+    "h24": -1.62
    },
    "txns": {
     "m5": [
-     0,
+     1,
      5
     ],
     "h1": [
-     27,
-     58
+     28,
+     61
     ],
     "h6": [
-     117,
-     134
+     118,
+     137
     ],
     "h24": [
      340,
-     341
+     343
     ]
    },
    "created": 1789844819.0,
    "score": 27,
    "pts": {
-    "momentum": 10.8,
+    "momentum": 11.2,
     "buyers": 0,
     "chatter": 0,
     "narrative": 0,
@@ -1364,25 +1777,25 @@
    "mcap": 3363536.0,
    "liq": 585096.06,
    "vol": {
-    "m5": 904.9,
-    "h1": 13241.21,
+    "m5": 226.31,
+    "h1": 13002.43,
     "h6": 31083.11,
-    "h24": 109111.18
+    "h24": 108840.62
    },
    "chg": {
-    "m5": -1.02,
-    "h1": 0.51,
+    "m5": -0.09,
+    "h1": 0.21,
     "h6": -4.38,
-    "h24": -11.29
+    "h24": -11.59
    },
    "txns": {
     "m5": [
      0,
-     16
+     1
     ],
     "h1": [
-     144,
-     115
+     143,
+     114
     ],
     "h6": [
      444,
@@ -1390,13 +1803,13 @@
     ],
     "h24": [
      1768,
-     886
+     881
     ]
    },
    "created": 1741866113.0,
    "score": 27,
    "pts": {
-    "momentum": 6.6,
+    "momentum": 6.4,
     "buyers": 4.3,
     "chatter": 0,
     "narrative": 0,
@@ -1434,404 +1847,6 @@
    "base": null,
    "pair_addr": "0x711f5d37e3b09b026b182d9e0973d05e9a837d11066ff48f4a55a426d8913359",
    "base_pair": "0x711f5d37e3b09b026b182d9e0973d05e9a837d11066ff48f4a55a426d8913359"
-  },
-  {
-   "key": "base:0xac1bd2486aaf3b5c0fc3fd868558b082a531b2b4",
-   "symbol": "TOSHI",
-   "name": "Toshi",
-   "chain": "base",
-   "address": "0xAC1Bd2486aAf3B5C0fc3Fd868558b082a531B2B4",
-   "pair_url": "https://dexscreener.com/base/0x4b0aaf3ebb163dd45f663b38b6d93f6093ebc2d3",
-   "price": 7.944e-05,
-   "mcap": 33420834.0,
-   "liq": 772865.62,
-   "vol": {
-    "m5": 4325.71,
-    "h1": 12917.86,
-    "h6": 15127.54,
-    "h24": 30002.62
-   },
-   "chg": {
-    "m5": 1.23,
-    "h1": 3.08,
-    "h6": 3.46,
-    "h24": 9.27
-   },
-   "txns": {
-    "m5": [
-     8,
-     0
-    ],
-    "h1": [
-     33,
-     0
-    ],
-    "h6": [
-     43,
-     1
-    ],
-    "h24": [
-     111,
-     5
-    ]
-   },
-   "created": 1699314201.0,
-   "score": 27,
-   "pts": {
-    "momentum": 11.9,
-    "buyers": 8,
-    "chatter": 0,
-    "narrative": 1,
-    "room": 7,
-    "liquidity": 4
-   },
-   "pen": 5,
-   "why": [
-    "volume 10.3x its normal pace",
-    "still accelerating (last 5 min)",
-    "100% of trades are buys (1h)",
-    "in hot DexScreener narrative 'Cat'"
-   ],
-   "warn": [
-    "liquidity under 3% of market cap"
-   ],
-   "ment": {
-    "biz": 0,
-    "reddit": 0,
-    "news": 0,
-    "w": 0.0,
-    "heads": [],
-    "n": 0
-   },
-   "themes": [],
-   "metas": [
-    [
-     "Cat",
-     3.362613992079657
-    ]
-   ],
-   "culture": null,
-   "cg_rank": null,
-   "on_cb": true,
-   "sec": {
-    "by": "GoPlus",
-    "bad": [],
-    "warn": [],
-    "verdict": "pass",
-    "t": 1796031809.587523
-   },
-   "src": {
-    "dex_meta": 1
-   },
-   "links": [
-    "https://www.toshithecat.com/",
-    "https://x.com/Toshi",
-    "https://t.me/toshibase",
-    "https://www.tiktok.com/@toshionbase?lang=en",
-    "https://www.instagram.com/toshionbase/"
-   ],
-   "desc": null,
-   "score_6h": null,
-   "copy_note": null,
-   "base": null,
-   "pair_addr": "0x4b0Aaf3EBb163dd45F663b38b6d93f6093EBC2d3",
-   "base_pair": "0x4b0Aaf3EBb163dd45F663b38b6d93f6093EBC2d3"
-  },
-  {
-   "key": "base:0x00f3c42833c3170159af4e92dbb451fb3f708917",
-   "symbol": "ICP",
-   "name": "ICP",
-   "chain": "base",
-   "address": "0x00f3c42833c3170159af4e92dbb451fb3f708917",
-   "pair_url": "https://dexscreener.com/base/0x3eca1a7d881e12d2c7d8111269cea0bcbf12192a",
-   "price": 1.92,
-   "mcap": 572065.0,
-   "liq": 278277.72,
-   "vol": {
-    "m5": 357.95,
-    "h1": 9935.22,
-    "h6": 77776.45,
-    "h24": 330247.42
-   },
-   "chg": {
-    "m5": -0.02,
-    "h1": -0.86,
-    "h6": -0.46,
-    "h24": 2.29
-   },
-   "txns": {
-    "m5": [
-     2,
-     2
-    ],
-    "h1": [
-     39,
-     84
-    ],
-    "h6": [
-     259,
-     318
-    ],
-    "h24": [
-     999,
-     1426
-    ]
-   },
-   "created": null,
-   "score": 27,
-   "pts": {
-    "momentum": 0.0,
-    "buyers": 0,
-    "chatter": 9.5,
-    "narrative": 0,
-    "room": 12,
-    "liquidity": 6,
-    "fresh": 5
-   },
-   "pen": 6,
-   "why": [
-    "hasn't run yet: 1.0x off its low, never more than 1.0x",
-    "mentioned 2 on /biz/"
-   ],
-   "warn": [
-    "Owner can mint more tokens",
-    "Top wallets hold 53%"
-   ],
-   "ment": {
-    "biz": 2,
-    "reddit": 0,
-    "news": 0,
-    "w": 2.0,
-    "heads": [],
-    "n": 2
-   },
-   "themes": [],
-   "metas": [],
-   "culture": null,
-   "cg_rank": null,
-   "on_cb": null,
-   "sec": {
-    "by": "GoPlus",
-    "bad": [],
-    "warn": [
-     "Owner can mint more tokens",
-     "Top wallets hold 53%"
-    ],
-    "verdict": "caution",
-    "t": 1796027323.7478378
-   },
-   "src": {
-    "radar": 1
-   },
-   "links": [
-    "https://internetcomputer.org/",
-    "https://twitter.com/dfinity",
-    "https://telegram.me/+m8tiEFaaNR8xNjNl"
-   ],
-   "desc": null,
-   "score_6h": 28,
-   "copy_note": null,
-   "base": {
-    "t": 1796020919.4289057,
-    "low": 1.88789650640534,
-    "high_after": 1.9433477565450297,
-    "hours": 921,
-    "last": 1.9382479180692598,
-    "first_t": 1792634400,
-    "ran_x": 1.0293719756096547,
-    "now_x": 1.01700490121452
-   },
-   "pair_addr": "0x3ECA1A7D881E12D2C7D8111269CEa0bcbF12192a",
-   "base_pair": null
-  },
-  {
-   "key": "solana:FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump",
-   "symbol": "HOGE",
-   "name": "Hogecoin",
-   "chain": "solana",
-   "address": "FVzqGqRmr4UH1Fif6dewmwbJ1p4YUZCu8dcw4Efopump",
-   "pair_url": "https://dexscreener.com/solana/7cnc9ggegzeffk8flxiyuhdtmeefpqzond56u1mxhnor",
-   "price": 0.0002334,
-   "mcap": 222997.0,
-   "liq": 61344.27,
-   "vol": {
-    "m5": 2214.37,
-    "h1": 5410.96,
-    "h6": 11894.98,
-    "h24": 66682.37
-   },
-   "chg": {
-    "m5": -3.16,
-    "h1": -10.78,
-    "h6": -20.19,
-    "h24": -25.05
-   },
-   "txns": {
-    "m5": [
-     15,
-     5
-    ],
-    "h1": [
-     45,
-     19
-    ],
-    "h6": [
-     162,
-     106
-    ],
-    "h24": [
-     744,
-     555
-    ]
-   },
-   "created": 1794725770.0,
-   "score": 27,
-   "pts": {
-    "momentum": 0.8,
-    "buyers": 10.1,
-    "chatter": 0,
-    "narrative": 0,
-    "room": 12,
-    "liquidity": 4
-   },
-   "pen": 0,
-   "why": [
-    "70% of trades are buys (1h)"
-   ],
-   "warn": [],
-   "ment": {
-    "biz": 0,
-    "reddit": 0,
-    "news": 0,
-    "w": 0.0,
-    "heads": [],
-    "n": 0
-   },
-   "themes": [],
-   "metas": [],
-   "culture": null,
-   "cg_rank": null,
-   "on_cb": null,
-   "sec": {
-    "by": "RugCheck",
-    "bad": [],
-    "warn": [],
-    "score": 1,
-    "lp_locked": 91.2144134819477,
-    "verdict": "pass",
-    "t": 1796031809.587523
-   },
-   "src": {
-    "radar": 1
-   },
-   "links": [
-    "https://hoge.horse/",
-    "https://x.com/hogecoinpump",
-    "https://t.me/hogecointele",
-    "https://www.tiktok.com/@hogecoinofficial?_r=1&_t=ZP-9BgZyNd7wkx"
-   ],
-   "desc": null,
-   "score_6h": null,
-   "copy_note": null,
-   "base": null,
-   "pair_addr": "7CNC9gGegzEfFK8fLXiYUhdtMEeFPQZoND56U1Mxhnor",
-   "base_pair": "7CNC9gGegzEfFK8fLXiYUhdtMEeFPQZoND56U1Mxhnor"
-  },
-  {
-   "key": "solana:RjX9B4fsxJWtbJEgxqKtkHW6PDUwMAUHjhrVXbZMszm",
-   "symbol": "ABR",
-   "name": "ABR",
-   "chain": "solana",
-   "address": "RjX9B4fsxJWtbJEgxqKtkHW6PDUwMAUHjhrVXbZMszm",
-   "pair_url": "https://dexscreener.com/solana/hjhpfo2mmsfg28chposqemx74fgcjma2cifjnupoadq8",
-   "price": 0.0001174,
-   "mcap": 117406.0,
-   "liq": 173156.11,
-   "vol": {
-    "m5": 533240.3,
-    "h1": 4823833.39,
-    "h6": 4823833.39,
-    "h24": 4823833.39
-   },
-   "chg": {
-    "m5": 2.62,
-    "h1": 47.71,
-    "h6": 47.71,
-    "h24": 47.71
-   },
-   "txns": {
-    "m5": [
-     546,
-     478
-    ],
-    "h1": [
-     6984,
-     4350
-    ],
-    "h6": [
-     6984,
-     4350
-    ],
-    "h24": [
-     6984,
-     4350
-    ]
-   },
-   "created": 1796029159.0,
-   "score": 26,
-   "pts": {
-    "momentum": 14,
-    "buyers": 9.0,
-    "chatter": 3,
-    "narrative": 0,
-    "room": 12,
-    "liquidity": 4
-   },
-   "pen": 16,
-   "why": [
-    "still accelerating (last 5 min)",
-    "62% of trades are buys (1h)",
-    "1980 unique buyers vs 27 sellers (1h)",
-    "trending on GeckoTerminal"
-   ],
-   "warn": [
-    "launched under an hour ago (most rugs happen here)",
-    "Large Amount of LP Unlocked (100.00%)"
-   ],
-   "ment": {
-    "biz": 0,
-    "reddit": 0,
-    "news": 0,
-    "w": 0.0,
-    "heads": [],
-    "n": 0
-   },
-   "themes": [],
-   "metas": [],
-   "culture": null,
-   "cg_rank": null,
-   "on_cb": null,
-   "sec": {
-    "by": "RugCheck",
-    "bad": [],
-    "warn": [
-     "Large Amount of LP Unlocked (100.00%)"
-    ],
-    "score": 52,
-    "lp_locked": 3.6365097642406466e-10,
-    "verdict": "caution",
-    "t": 1796031809.587523
-   },
-   "src": {
-    "gt_trending": 1
-   },
-   "links": [],
-   "desc": null,
-   "score_6h": null,
-   "copy_note": null,
-   "base": null,
-   "pair_addr": "HjHPfo2MMsFG28cHPoSQeMX74fGcjma2CifjNupoadQ8",
-   "base_pair": "HjHPfo2MMsFG28cHPoSQeMX74fGcjma2CifjNupoadQ8"
   },
   {
    "key": "solana:Ej4cuBwfc36DZH1TiMcX29cTTxM9jgVYJaKF5XtUtZhv",
@@ -1941,59 +1956,59 @@
    "base_pair": "7R7azeQS8L2mRASfsR6QBt51KHCWCawaZhGVs86Xoftr"
   },
   {
-   "key": "elysium:0x063f7cc5339f92a5fd7baf3d22233044fda1f327",
-   "symbol": "MONTRA",
-   "name": "Montra",
-   "chain": "elysium",
-   "address": "0x063F7Cc5339f92a5FD7BaF3D22233044FdA1F327",
-   "pair_url": "https://dexscreener.com/elysium/0x3e373dfe40db272433dca58527abac38dbd7acb0b6c92090c202a1eac7272a1d",
-   "price": 0.02346,
-   "mcap": 21034266.0,
-   "liq": 983930.52,
+   "key": "solana:9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump",
+   "symbol": "DIGS",
+   "name": "AiDiglet",
+   "chain": "solana",
+   "address": "9QT8K685Hrae4k11dhGXirdtpfAaimExtyfwt8cPpump",
+   "pair_url": "https://dexscreener.com/solana/3mxdjdz1gae5hzic4dj4unldxj5dbcc9jssyq55mfykg",
+   "price": 0.0002938,
+   "mcap": 280176.0,
+   "liq": 67649.22,
    "vol": {
-    "m5": 3453.35,
-    "h1": 27487.32,
-    "h6": 117594.5,
-    "h24": 1444516.11
+    "m5": 2241.39,
+    "h1": 32971.63,
+    "h6": 131830.4,
+    "h24": 419898.4
    },
    "chg": {
-    "m5": -0.48,
-    "h1": -1.04,
-    "h6": -2.04,
-    "h24": 23.7
+    "m5": 0.79,
+    "h1": 0.0,
+    "h6": 9.85,
+    "h24": 21.59
    },
    "txns": {
     "m5": [
-     14,
-     5
+     32,
+     41
     ],
     "h1": [
-     126,
-     84
+     458,
+     594
     ],
     "h6": [
-     696,
-     379
+     2768,
+     3606
     ],
     "h24": [
-     4213,
-     2442
+     12232,
+     14370
     ]
    },
-   "created": 1794271004.0,
+   "created": 1793190770.0,
    "score": 26,
    "pts": {
-    "momentum": 0.0,
-    "buyers": 6.9,
-    "chatter": 8,
+    "momentum": 7.3,
+    "buyers": 0,
+    "chatter": 3,
     "narrative": 0,
-    "room": 7,
+    "room": 12,
     "liquidity": 4
    },
    "pen": 0,
    "why": [
-    "60% of trades are buys (1h)",
-    "#14 trending on CoinGecko"
+    "volume 1.9x its normal pace",
+    "trending on GeckoTerminal"
    ],
    "warn": [],
    "ment": {
@@ -2007,81 +2022,89 @@
    "themes": [],
    "metas": [],
    "culture": null,
-   "cg_rank": 14,
+   "cg_rank": null,
    "on_cb": null,
-   "sec": null,
+   "sec": {
+    "by": "RugCheck",
+    "bad": [],
+    "warn": [],
+    "score": 1,
+    "lp_locked": 99.26119105401062,
+    "verdict": "pass",
+    "t": 1796025500.0219393
+   },
    "src": {
-    "cg_search": 1
+    "gt_trending": 1
    },
    "links": [
-    "https://montramarkets.xyz/",
-    "https://x.com/MontraXYZ"
+    "https://aidiglet.me",
+    "https://t.me/aidiglet",
+    "https://t.me/DigletsAIRoom",
+    "https://aidiglet.me/staking",
+    "https://x.com/aidiglet"
    ],
    "desc": null,
    "score_6h": null,
    "copy_note": null,
    "base": null,
-   "pair_addr": "0x3e373dfe40db272433dca58527abac38dbd7acb0b6c92090c202a1eac7272a1d",
-   "base_pair": "0x3e373dfe40db272433dca58527abac38dbd7acb0b6c92090c202a1eac7272a1d"
+   "pair_addr": "3mxDjdZ1gAe5HziC4dj4UnLdXJ5DBcC9jsSYq55mFyKg",
+   "base_pair": "3mxDjdZ1gAe5HziC4dj4UnLdXJ5DBcC9jsSYq55mFyKg"
   },
   {
-   "key": "solana:Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw",
-   "symbol": "Fortnite2",
-   "name": "Fortnite 2",
+   "key": "solana:65iH8k736QNhuUHm1tt8X7yJXpJ517HPPq8BrVdwring",
+   "symbol": "Rings",
+   "name": "Rings",
    "chain": "solana",
-   "address": "Ht6NzHQ2fhsbV8DFBEGuQcWRoTroNcuLrhY8JdNU4wvw",
-   "pair_url": "https://dexscreener.com/solana/14dejfkupjarfbkzvj6kjzpslh2xxir8kyg6g2zn59r9",
-   "price": 0.0007083,
-   "mcap": 708353.0,
-   "liq": 72151.04,
+   "address": "65iH8k736QNhuUHm1tt8X7yJXpJ517HPPq8BrVdwring",
+   "pair_url": "https://dexscreener.com/solana/8fsuyvnty4r5fzuksjzkexlq2tx96k3updyrvw5xwj9t",
+   "price": 0.002236,
+   "mcap": 2145155.0,
+   "liq": 149196.03,
    "vol": {
-    "m5": 3327.64,
-    "h1": 24029.11,
-    "h6": 456310.63,
-    "h24": 1941596.22
+    "m5": 133.63,
+    "h1": 7910.33,
+    "h6": 44608.88,
+    "h24": 166088.05
    },
    "chg": {
-    "m5": -5.17,
-    "h1": 7.95,
-    "h6": -4.37,
-    "h24": 192.0
+    "m5": -0.28,
+    "h1": -3.71,
+    "h6": -5.0,
+    "h24": 47.07
    },
    "txns": {
     "m5": [
-     52,
-     29
+     1,
+     2
     ],
     "h1": [
-     429,
-     274
+     88,
+     14
     ],
     "h6": [
-     6223,
-     4839
+     271,
+     197
     ],
     "h24": [
-     28213,
-     21432
+     830,
+     1043
     ]
    },
-   "created": 1795907846.0,
+   "created": 1794337748.0,
    "score": 26,
    "pts": {
-    "momentum": 1.6,
-    "buyers": 5.7,
-    "chatter": 3,
+    "momentum": 0.2,
+    "buyers": 9.6,
+    "chatter": 0,
     "narrative": 0,
-    "room": 12,
-    "liquidity": 4
+    "room": 10,
+    "liquidity": 6
    },
    "pen": 0,
    "why": [
-    "61% of trades are buys (1h)",
-    "trending on GeckoTerminal"
+    "86% of trades are buys (1h)"
    ],
-   "warn": [
-    "1 other coin use this name; this is the oldest one"
-   ],
+   "warn": [],
    "ment": {
     "biz": 0,
     "reddit": 0,
@@ -2100,113 +2123,106 @@
     "bad": [],
     "warn": [],
     "score": 1,
-    "lp_locked": 41.99351063817232,
+    "lp_locked": 63.13657349362668,
     "verdict": "pass",
-    "t": 1796031809.587523
+    "t": 1796030916.6122663
    },
    "src": {
-    "gt_trending": 2
-   },
-   "links": [],
-   "desc": null,
-   "score_6h": null,
-   "copy_note": "1 other coin use this name; this is the oldest one",
-   "base": null,
-   "pair_addr": "14DejFkUPjarfbKZvj6KJzpSLH2xxir8kyg6g2zn59R9",
-   "base_pair": "14DejFkUPjarfbKZvj6KJzpSLH2xxir8kyg6g2zn59R9"
-  },
-  {
-   "key": "solana:7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump",
-   "symbol": "DUCK",
-   "name": "Rubber Duck",
-   "chain": "solana",
-   "address": "7jx6yAoM1EpShvFTeS6YsVAq9Myr3LWGapQERQgHpump",
-   "pair_url": "https://dexscreener.com/solana/gdbzqt72uqyk4kdgzvm4oifs9anqzah7zxnqoyxtjz23",
-   "price": 0.0001288,
-   "mcap": 120813.0,
-   "liq": 26248.12,
-   "vol": {
-    "m5": 2019.55,
-    "h1": 22228.42,
-    "h6": 957788.83,
-    "h24": 957788.83
-   },
-   "chg": {
-    "m5": -10.21,
-    "h1": 33.02,
-    "h6": 292.0,
-    "h24": 292.0
-   },
-   "txns": {
-    "m5": [
-     22,
-     15
-    ],
-    "h1": [
-     369,
-     314
-    ],
-    "h6": [
-     13355,
-     10076
-    ],
-    "h24": [
-     13355,
-     10076
-    ]
-   },
-   "created": 1796015322.0,
-   "score": 26,
-   "pts": {
-    "momentum": 9.6,
-    "buyers": 3.0,
-    "chatter": 3,
-    "narrative": 0,
-    "room": 12,
-    "liquidity": 2
-   },
-   "pen": 4,
-   "why": [
-    "trending on GeckoTerminal"
-   ],
-   "warn": [
-    "only 5h old"
-   ],
-   "ment": {
-    "biz": 0,
-    "reddit": 0,
-    "news": 0,
-    "w": 0.0,
-    "heads": [],
-    "n": 0
-   },
-   "themes": [],
-   "metas": [],
-   "culture": null,
-   "cg_rank": null,
-   "on_cb": null,
-   "sec": {
-    "by": "RugCheck",
-    "bad": [],
-    "warn": [],
-    "score": 1,
-    "lp_locked": 92.6050642166858,
-    "verdict": "pass",
-    "t": 1796019144.8587809
-   },
-   "src": {
-    "gt_trending": 2
+    "radar": 1
    },
    "links": [
-    "https://rubberduck.family/",
-    "https://x.com/rubberduckfam"
+    "https://rings.run/",
+    "https://x.com/ringssol"
    ],
    "desc": null,
    "score_6h": null,
    "copy_note": null,
    "base": null,
-   "pair_addr": "GDbZQt72uqyk4kDGzVm4oifs9anQzah7zXnqoYxtJZ23",
-   "base_pair": "GDbZQt72uqyk4kDGzVm4oifs9anQzah7zXnqoYxtJZ23"
+   "pair_addr": "8fSUYVnTy4r5fZUksjzKexLq2Tx96K3UPdYRvW5XWJ9t",
+   "base_pair": "8fSUYVnTy4r5fZUksjzKexLq2Tx96K3UPdYRvW5XWJ9t"
+  },
+  {
+   "key": "elysium:0x49c08c6bb912f512a467a2973fb93cb2c91436de",
+   "symbol": "ICE",
+   "name": "Iceberg",
+   "chain": "elysium",
+   "address": "0x49c08C6Bb912f512A467a2973FB93Cb2c91436dE",
+   "pair_url": "https://dexscreener.com/elysium/0x0bca58fdaab2b74491fd4b634a7a56a67a1d67f402a149d49a8438bce423d72e",
+   "price": 0.002395,
+   "mcap": 2395941.0,
+   "liq": 202820.45,
+   "vol": {
+    "m5": 928.93,
+    "h1": 21227.57,
+    "h6": 148450.63,
+    "h24": 1521274.06
+   },
+   "chg": {
+    "m5": 1.39,
+    "h1": -8.76,
+    "h6": -2.87,
+    "h24": 70.95
+   },
+   "txns": {
+    "m5": [
+     5,
+     0
+    ],
+    "h1": [
+     69,
+     25
+    ],
+    "h6": [
+     285,
+     222
+    ],
+    "h24": [
+     2431,
+     3290
+    ]
+   },
+   "created": 1795896663.0,
+   "score": 25,
+   "pts": {
+    "momentum": 0.0,
+    "buyers": 9.2,
+    "chatter": 0,
+    "narrative": 0,
+    "room": 10,
+    "liquidity": 6
+   },
+   "pen": 0,
+   "why": [
+    "73% of trades are buys (1h)"
+   ],
+   "warn": [],
+   "ment": {
+    "biz": 0,
+    "reddit": 0,
+    "news": 0,
+    "w": 0.0,
+    "heads": [],
+    "n": 0
+   },
+   "themes": [],
+   "metas": [],
+   "culture": null,
+   "cg_rank": null,
+   "on_cb": null,
+   "sec": null,
+   "src": {
+    "radar": 1
+   },
+   "links": [
+    "https://www.iceberg.cash/",
+    "https://x.com/Icebergdotcash"
+   ],
+   "desc": null,
+   "score_6h": null,
+   "copy_note": null,
+   "base": null,
+   "pair_addr": "0x0bca58fdaab2b74491fd4b634a7a56a67a1d67f402a149d49a8438bce423d72e",
+   "base_pair": "0x0bca58fdaab2b74491fd4b634a7a56a67a1d67f402a149d49a8438bce423d72e"
   },
   {
    "key": "bsc:0x5d3a12c42e5372b2cc3264ab3cdcf660a1555238",
@@ -2215,43 +2231,43 @@
    "chain": "bsc",
    "address": "0x5d3a12c42e5372b2cc3264ab3cdcf660a1555238",
    "pair_url": "https://dexscreener.com/bsc/0xa5dbeaf16fc031eae92175974f8d0a439be4ad17",
-   "price": 0.3424,
-   "mcap": 62672949.0,
-   "liq": 2234613.31,
+   "price": 0.3457,
+   "mcap": 63280904.0,
+   "liq": 2239520.54,
    "vol": {
-    "m5": 20923.94,
-    "h1": 488606.5,
-    "h6": 1325000.5,
-    "h24": 3980684.62
+    "m5": 17674.97,
+    "h1": 491247.45,
+    "h6": 1332805.22,
+    "h24": 3981494.6
    },
    "chg": {
-    "m5": -0.23,
-    "h1": 1.77,
-    "h6": -1.49,
-    "h24": -4.44
+    "m5": 0.67,
+    "h1": 2.94,
+    "h6": -0.63,
+    "h24": -3.28
    },
    "txns": {
     "m5": [
-     89,
-     99
+     93,
+     76
     ],
     "h1": [
-     1625,
-     1995
+     1648,
+     1985
     ],
     "h6": [
-     5232,
-     6387
+     5281,
+     6410
     ],
     "h24": [
-     17541,
-     20131
+     17560,
+     20113
     ]
    },
    "created": 1755594425.0,
    "score": 24,
    "pts": {
-    "momentum": 12.8,
+    "momentum": 13.1,
     "buyers": 0,
     "chatter": 3,
     "narrative": 0,
@@ -2260,7 +2276,7 @@
    },
    "pen": 0,
    "why": [
-    "volume 2.9x its normal pace",
+    "volume 3.0x its normal pace",
     "trending on GeckoTerminal"
    ],
    "warn": [],
@@ -2299,36 +2315,36 @@
    "address": "0x0510101ec6c49d24ed911f0011e22a0d697ee776",
    "pair_url": "https://dexscreener.com/bsc/0x8f8792b47fed3ab7bd4d96e26f63fb0fda41dee9",
    "price": 0.01729,
-   "mcap": 2594418.0,
-   "liq": 1139958.48,
+   "mcap": 2594506.0,
+   "liq": 1139974.73,
    "vol": {
-    "m5": 6295.49,
-    "h1": 68430.06,
-    "h6": 110755.09,
-    "h24": 210098.24
+    "m5": 317.38,
+    "h1": 68431.7,
+    "h6": 110106.11,
+    "h24": 210018.8
    },
    "chg": {
-    "m5": 0.59,
+    "m5": -0.02,
     "h1": -0.41,
-    "h6": -0.03,
-    "h24": 1.06
+    "h6": -0.01,
+    "h24": 1.07
    },
    "txns": {
     "m5": [
-     6,
-     7
+     4,
+     3
     ],
     "h1": [
-     38,
-     76
+     40,
+     75
     ],
     "h6": [
-     281,
-     348
+     267,
+     346
     ],
     "h24": [
-     1534,
-     1296
+     1535,
+     1290
     ]
    },
    "created": 1795148304.0,
@@ -2385,254 +2401,64 @@
    "base_pair": "0x8F8792B47fEd3aB7bd4D96E26F63FB0fDa41dEE9"
   },
   {
-   "key": "bsc:0xa17df9706f3be0ae1bd3c90003f279d124577777",
-   "symbol": "TeslaSI",
-   "name": "\u7d27\u8ddf\u9a6c\u65af\u514b\u53d9\u4e8b\uff0cTeslaSI\u542f\u822a",
-   "chain": "bsc",
-   "address": "0xa17df9706f3be0ae1bd3c90003f279d124577777",
-   "pair_url": "https://dexscreener.com/bsc/0xb842d65131f21d86141431df2d406ec05dfda97a",
-   "price": 0.01975,
-   "mcap": 19753550.0,
-   "liq": 548654.27,
-   "vol": {
-    "m5": 1274.58,
-    "h1": 51352.68,
-    "h6": 155551.53,
-    "h24": 574412.2
-   },
-   "chg": {
-    "m5": -1.08,
-    "h1": 19.06,
-    "h6": 13.11,
-    "h24": -13.31
-   },
-   "txns": {
-    "m5": [
-     30,
-     7
-    ],
-    "h1": [
-     520,
-     122
-    ],
-    "h6": [
-     1959,
-     487
-    ],
-    "h24": [
-     8500,
-     2489
-    ]
-   },
-   "created": 1791653190.0,
-   "score": 24,
-   "pts": {
-    "momentum": 15.6,
-    "buyers": 12,
-    "chatter": 0,
-    "narrative": 0,
-    "room": 7,
-    "liquidity": 4
-   },
-   "pen": 15,
-   "why": [
-    "volume 2.1x its normal pace",
-    "81% of trades are buys (1h)"
-   ],
-   "warn": [
-    "already ran 14x since launch (from $0.00174): the big move happened",
-    "liquidity under 3% of market cap"
-   ],
-   "ment": {
-    "biz": 0,
-    "reddit": 0,
-    "news": 0,
-    "w": 0.0,
-    "heads": [],
-    "n": 0
-   },
-   "themes": [],
-   "metas": [],
-   "culture": null,
-   "cg_rank": null,
-   "on_cb": null,
-   "sec": {
-    "by": "GoPlus",
-    "bad": [],
-    "warn": [],
-    "verdict": "pass",
-    "t": 1796025500.0219393
-   },
-   "src": {
-    "radar": 1
-   },
-   "links": [
-    "https://x.com/ts_flap",
-    "https://t.me/TesLaSIlafei"
-   ],
-   "desc": null,
-   "score_6h": null,
-   "copy_note": null,
-   "base": {
-    "t": 1796029095.518354,
-    "low": 0.00173741512569381,
-    "high_after": 0.024365231572173296,
-    "hours": 1000,
-    "last": 0.0192617648911246,
-    "first_t": 1792425600,
-    "ran_x": 14.023839905528288,
-    "now_x": 11.367461758520804
-   },
-   "pair_addr": "0xb842d65131F21D86141431df2D406eC05dFDA97a",
-   "base_pair": "0xb842d65131F21D86141431df2D406eC05dFDA97a"
-  },
-  {
-   "key": "ethereum:0xc2e886422182d778fb05495ea22399e3aa2e2ec3",
-   "symbol": "KURO",
-   "name": "KURO",
-   "chain": "ethereum",
-   "address": "0xc2e886422182d778fb05495ea22399e3aa2e2ec3",
-   "pair_url": "https://dexscreener.com/ethereum/0xe898877656f0579ffc4cafd335134a38e8e270e4",
-   "price": 0.0004112,
-   "mcap": 411260.0,
-   "liq": 51977.03,
-   "vol": {
-    "m5": 807.52,
-    "h1": 6959.25,
-    "h6": 26133.33,
-    "h24": 323526.85
-   },
-   "chg": {
-    "m5": 1.49,
-    "h1": 25.59,
-    "h6": 2.03,
-    "h24": 198.0
-   },
-   "txns": {
-    "m5": [
-     10,
-     4
-    ],
-    "h1": [
-     31,
-     26
-    ],
-    "h6": [
-     125,
-     100
-    ],
-    "h24": [
-     1149,
-     944
-    ]
-   },
-   "created": 1795695551.0,
-   "score": 24,
-   "pts": {
-    "momentum": 5.1,
-    "buyers": 2.9,
-    "chatter": 0,
-    "narrative": 0,
-    "room": 12,
-    "liquidity": 4
-   },
-   "pen": 0,
-   "why": [],
-   "warn": [],
-   "ment": {
-    "biz": 0,
-    "reddit": 0,
-    "news": 0,
-    "w": 0.0,
-    "heads": [],
-    "n": 0
-   },
-   "themes": [
-    "animals"
-   ],
-   "metas": [],
-   "culture": null,
-   "cg_rank": null,
-   "on_cb": null,
-   "sec": {
-    "by": "GoPlus",
-    "bad": [],
-    "warn": [],
-    "verdict": "pass",
-    "t": 1796010143.2263324
-   },
-   "src": {
-    "radar": 1
-   },
-   "links": [
-    "https://shib.io/documents/Ryoshi_Article.pdf",
-    "https://x.com/KuroShibToken",
-    "https://t.me/KuroShibToken"
-   ],
-   "desc": null,
-   "score_6h": null,
-   "copy_note": null,
-   "base": null,
-   "pair_addr": "0xE898877656f0579FfC4CAFd335134a38e8e270E4",
-   "base_pair": "0xE898877656f0579FfC4CAFd335134a38e8e270E4"
-  },
-  {
-   "key": "solana:AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT",
-   "symbol": "STEADY",
-   "name": "Steady",
+   "key": "solana:RjX9B4fsxJWtbJEgxqKtkHW6PDUwMAUHjhrVXbZMszm",
+   "symbol": "ABR",
+   "name": "ABR",
    "chain": "solana",
-   "address": "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT",
-   "pair_url": "https://dexscreener.com/solana/fa2wage4wktwygtpmkaxsegnyze7anje4byzzlhymtka",
-   "price": 0.0006566,
-   "mcap": 654425.0,
-   "liq": 115847.44,
+   "address": "RjX9B4fsxJWtbJEgxqKtkHW6PDUwMAUHjhrVXbZMszm",
+   "pair_url": "https://dexscreener.com/solana/hjhpfo2mmsfg28chposqemx74fgcjma2cifjnupoadq8",
+   "price": 0.0001188,
+   "mcap": 118883.0,
+   "liq": 174946.31,
    "vol": {
-    "m5": 339.75,
-    "h1": 5426.33,
-    "h6": 75990.9,
-    "h24": 811677.1
+    "m5": 496055.6,
+    "h1": 5129335.3,
+    "h6": 5129335.3,
+    "h24": 5129335.3
    },
    "chg": {
-    "m5": 1.06,
-    "h1": 13.78,
-    "h6": 19.26,
-    "h24": 158.0
+    "m5": 2.13,
+    "h1": 49.57,
+    "h6": 49.57,
+    "h24": 49.57
    },
    "txns": {
     "m5": [
-     4,
-     1
+     503,
+     444
     ],
     "h1": [
-     48,
-     22
+     7292,
+     4623
     ],
     "h6": [
-     524,
-     473
+     7292,
+     4623
     ],
     "h24": [
-     6876,
-     5775
+     7292,
+     4623
     ]
    },
-   "created": 1795824280.0,
-   "score": 24,
+   "created": 1796029159.0,
+   "score": 23,
    "pts": {
-    "momentum": 5.8,
-    "buyers": 7.9,
-    "chatter": 2,
+    "momentum": 11,
+    "buyers": 8.7,
+    "chatter": 3,
     "narrative": 0,
     "room": 12,
-    "liquidity": 6
+    "liquidity": 4
    },
-   "pen": 10,
+   "pen": 16,
    "why": [
-    "69% of trades are buys (1h)",
-    "paid DexScreener boosts"
+    "61% of trades are buys (1h)",
+    "1980 unique buyers vs 28 sellers (1h)",
+    "trending on GeckoTerminal"
    ],
    "warn": [
-    "already ran 33x since launch (from $0.0000199): the big move happened"
+    "launched under an hour ago (most rugs happen here)",
+    "Large Amount of LP Unlocked (100.00%)"
    ],
    "ment": {
     "biz": 0,
@@ -2650,35 +2476,24 @@
    "sec": {
     "by": "RugCheck",
     "bad": [],
-    "warn": [],
-    "score": 1,
-    "lp_locked": 85.38515134438488,
-    "verdict": "pass",
-    "t": 1796017323.048713
+    "warn": [
+     "Large Amount of LP Unlocked (100.00%)"
+    ],
+    "score": 52,
+    "lp_locked": 3.6365097642406466e-10,
+    "verdict": "caution",
+    "t": 1796031809.587523
    },
    "src": {
-    "dex_boost": 1,
-    "dex_boost_top": 1
+    "gt_trending": 1
    },
-   "links": [
-    "https://steadypad.fun/",
-    "https://x.com/Steadypad_fun"
-   ],
+   "links": [],
    "desc": null,
    "score_6h": null,
    "copy_note": null,
-   "base": {
-    "t": 1796026402.8840256,
-    "low": 1.9916245027132746e-05,
-    "high_after": 0.0006622390485622963,
-    "hours": 57,
-    "last": 0.00059886317531652,
-    "first_t": 1795824000,
-    "ran_x": 33.251200096207896,
-    "now_x": 32.96806195673361
-   },
-   "pair_addr": "FA2wage4WKTwYgtPmkaxsegNYze7Anje4bYzZLHyMTkA",
-   "base_pair": "FA2wage4WKTwYgtPmkaxsegNYze7Anje4bYzZLHyMTkA"
+   "base": null,
+   "pair_addr": "HjHPfo2MMsFG28cHPoSQeMX74fGcjma2CifjNupoadQ8",
+   "base_pair": "HjHPfo2MMsFG28cHPoSQeMX74fGcjma2CifjNupoadQ8"
   },
   {
    "key": "solana:EkDjHZbXyP8P8PCBSqpN6j9ZznGeiogCeFvvDkUWVJpJ",
@@ -2790,63 +2605,58 @@
    "base_pair": "97LPDb2UcfEKwxaEQVw9fTWifQcPjqhKS3rmRWTnK1Rd"
   },
   {
-   "key": "robinhood:0xba1a2d9783ebe2b76493c5c12eb9813a0e062843",
-   "symbol": "SI",
-   "name": "Super Iguana",
-   "chain": "robinhood",
-   "address": "0xba1a2d9783ebe2b76493c5c12eb9813a0e062843",
-   "pair_url": "https://dexscreener.com/robinhood/0xebc0579630c39f5ad1d9a081e781a1a8db69eb8feb4ad0194fc0288a7e75a07a",
-   "price": 0.001915,
-   "mcap": 1915835.0,
-   "liq": 60989.03,
+   "key": "ethereum:0xc2e886422182d778fb05495ea22399e3aa2e2ec3",
+   "symbol": "KURO",
+   "name": "KURO",
+   "chain": "ethereum",
+   "address": "0xc2e886422182d778fb05495ea22399e3aa2e2ec3",
+   "pair_url": "https://dexscreener.com/ethereum/0xe898877656f0579ffc4cafd335134a38e8e270e4",
+   "price": 0.0004072,
+   "mcap": 407253.0,
+   "liq": 51715.92,
    "vol": {
-    "m5": 1996.35,
-    "h1": 19885.55,
-    "h6": 431375.99,
-    "h24": 3248809.52
+    "m5": 753.52,
+    "h1": 7146.46,
+    "h6": 26320.54,
+    "h24": 323714.06
    },
    "chg": {
-    "m5": 0.62,
-    "h1": 59.42,
-    "h6": 2205.0,
-    "h24": 120.0
+    "m5": -0.75,
+    "h1": 24.36,
+    "h6": 1.04,
+    "h24": 196.0
    },
    "txns": {
     "m5": [
-     9,
-     6
+     5,
+     5
     ],
     "h1": [
-     110,
-     67
+     32,
+     29
     ],
     "h6": [
-     857,
-     538
+     126,
+     103
     ],
     "h24": [
-     3819,
-     2538
+     1150,
+     947
     ]
    },
-   "created": 1795718092.0,
+   "created": 1795695551.0,
    "score": 23,
    "pts": {
-    "momentum": 14.0,
-    "buyers": 7.1,
+    "momentum": 4.9,
+    "buyers": 2.0,
     "chatter": 0,
     "narrative": 0,
-    "room": 10,
-    "liquidity": 2
+    "room": 12,
+    "liquidity": 4
    },
-   "pen": 10,
-   "why": [
-    "still accelerating (last 5 min)",
-    "62% of trades are buys (1h)"
-   ],
-   "warn": [
-    "already ran 23177x since launch (from $0.00000187): the big move happened"
-   ],
+   "pen": 0,
+   "why": [],
+   "warn": [],
    "ment": {
     "biz": 0,
     "reddit": 0,
@@ -2856,7 +2666,7 @@
     "n": 0
    },
    "themes": [
-    "robinhood"
+    "animals"
    ],
    "metas": [],
    "culture": null,
@@ -2867,31 +2677,22 @@
     "bad": [],
     "warn": [],
     "verdict": "pass",
-    "t": 1796024580.2610278
+    "t": 1796010143.2263324
    },
    "src": {
     "radar": 1
    },
    "links": [
-    "https://www.superiguana.fun/",
-    "https://x.com/SuperIguana_",
-    "https://t.me/superiguanas"
+    "https://shib.io/documents/Ryoshi_Article.pdf",
+    "https://x.com/KuroShibToken",
+    "https://t.me/KuroShibToken"
    ],
    "desc": null,
    "score_6h": null,
    "copy_note": null,
-   "base": {
-    "t": 1796025500.0219393,
-    "low": 1.8701999021325896e-06,
-    "high_after": 0.043344968298557496,
-    "hours": 60,
-    "last": 0.000741200557909029,
-    "first_t": 1795716000,
-    "ran_x": 23176.649859264355,
-    "now_x": 1023.9547108393733
-   },
-   "pair_addr": "0xebc0579630c39f5ad1d9a081e781a1a8db69eb8feb4ad0194fc0288a7e75a07a",
-   "base_pair": "0xebc0579630c39f5ad1d9a081e781a1a8db69eb8feb4ad0194fc0288a7e75a07a"
+   "base": null,
+   "pair_addr": "0xE898877656f0579FfC4CAFd335134a38e8e270E4",
+   "base_pair": "0xE898877656f0579FfC4CAFd335134a38e8e270E4"
   },
   {
    "key": "solana:GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump",
@@ -2900,43 +2701,43 @@
    "chain": "solana",
    "address": "GXjSWDoMQkDEbhon9ALxz8chUUsVKg3x8V3NajjDpump",
    "pair_url": "https://dexscreener.com/solana/dknjboh2kngpnumx5bdeakmpx2fypnu57xzfn6c2dre1",
-   "price": 0.0006702,
-   "mcap": 669089.0,
-   "liq": 85231.08,
+   "price": 0.0006808,
+   "mcap": 679637.0,
+   "liq": 85955.09,
    "vol": {
-    "m5": 690.11,
-    "h1": 6949.13,
-    "h6": 66674.99,
-    "h24": 531954.05
+    "m5": 162.64,
+    "h1": 7063.48,
+    "h6": 66434.54,
+    "h24": 531460.02
    },
    "chg": {
-    "m5": -0.84,
-    "h1": 10.45,
-    "h6": 5.09,
-    "h24": -32.73
+    "m5": 1.37,
+    "h1": 9.79,
+    "h6": 9.18,
+    "h24": -30.56
    },
    "txns": {
     "m5": [
-     10,
-     8
+     1,
+     4
     ],
     "h1": [
      58,
-     70
+     73
     ],
     "h6": [
-     494,
-     575
+     491,
+     574
     ],
     "h24": [
-     4308,
-     3852
+     4302,
+     3850
     ]
    },
    "created": 1795811964.0,
    "score": 23,
    "pts": {
-    "momentum": 2.1,
+    "momentum": 2.0,
     "buyers": 0,
     "chatter": 5,
     "narrative": 0,
@@ -2991,59 +2792,58 @@
    "base_pair": "DkNJBoh2KngPNumX5BdEakmpX2fYPNu57xZFn6C2dRE1"
   },
   {
-   "key": "solana:8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump",
-   "symbol": "WOJAK",
-   "name": "Wojak",
+   "key": "solana:FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat",
+   "symbol": "CEO",
+   "name": "Chief Executive Cat",
    "chain": "solana",
-   "address": "8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump",
-   "pair_url": "https://dexscreener.com/solana/fdry5i5kuadz1ik8gps26qjj9rw9mpufxmeggc2hnsp7",
-   "price": 0.001326,
-   "mcap": 1325822.0,
-   "liq": 238922.54,
+   "address": "FfpFYBVWHHHmAvh67A1xrQxZNGvURSvMzUjyFNPfLoat",
+   "pair_url": "https://dexscreener.com/solana/bekaqkhtwmozkzcswjdmpq7eg1gk4hm3nfoh6xgphapb",
+   "price": 0.0003453,
+   "mcap": 345368.0,
+   "liq": 102158.9,
    "vol": {
-    "m5": 52.31,
-    "h1": 5431.13,
-    "h6": 41815.23,
-    "h24": 1459210.96
+    "m5": 1899.89,
+    "h1": 5415.22,
+    "h6": 47159.51,
+    "h24": 603819.14
    },
    "chg": {
-    "m5": -0.33,
-    "h1": -2.46,
-    "h6": -3.69,
-    "h24": 42.55
+    "m5": -3.21,
+    "h1": -3.55,
+    "h6": -3.23,
+    "h24": -40.27
    },
    "txns": {
     "m5": [
-     2,
+     14,
      5
     ],
     "h1": [
-     73,
-     59
+     77,
+     45
     ],
     "h6": [
-     529,
-     586
+     555,
+     532
     ],
     "h24": [
-     12200,
-     10824
+     6074,
+     5378
     ]
    },
-   "created": 1762202489.0,
+   "created": 1795894325.0,
    "score": 23,
    "pts": {
     "momentum": 0.0,
-    "buyers": 4.1,
-    "chatter": 3,
+    "buyers": 5.5,
+    "chatter": 0,
     "narrative": 0,
-    "room": 10,
+    "room": 12,
     "liquidity": 6
    },
    "pen": 0,
    "why": [
-    "52 unique buyers vs 34 sellers (1h)",
-    "trending on GeckoTerminal"
+    "63% of trades are buys (1h)"
    ],
    "warn": [],
    "ment": {
@@ -3054,94 +2854,92 @@
     "heads": [],
     "n": 0
    },
-   "themes": [],
+   "themes": [
+    "animals"
+   ],
    "metas": [],
    "culture": null,
    "cg_rank": null,
    "on_cb": null,
    "sec": {
-    "by": "RugCheck",
+    "by": "GoPlus",
     "bad": [],
     "warn": [],
-    "score": 1,
-    "lp_locked": 82.77302910077825,
     "verdict": "pass",
-    "t": 1796027323.7478378
+    "t": 1796002087.0912056
    },
    "src": {
-    "gt_trending": 1
+    "radar": 1
    },
    "links": [
-    "https://wojak.fun/",
-    "https://knowyourmeme.com/memes/wojak",
-    "https://x.com/wojakonx",
-    "https://t.me/Wojak8J69"
+    "https://theceocat.com/",
+    "https://x.com/officialCEOcat"
    ],
    "desc": null,
    "score_6h": null,
    "copy_note": null,
    "base": null,
-   "pair_addr": "FDrY5i5kuadZ1ik8gPS26qjj9Rw9mpufXMegGC2HNSP7",
-   "base_pair": "FDrY5i5kuadZ1ik8gPS26qjj9Rw9mpufXMegGC2HNSP7"
+   "pair_addr": "BEkAQKhTwmozKZcswjDmpq7eg1Gk4hm3nfoH6XgPHAPb",
+   "base_pair": "BEkAQKhTwmozKZcswjDmpq7eg1Gk4hm3nfoH6XgPHAPb"
   },
   {
-   "key": "solana:N1JdPFFhj7KaK2U6BCCdgAiPpC4yetTuQZAVhgZVLZa",
-   "symbol": "RocketX",
-   "name": "RocketX",
-   "chain": "solana",
-   "address": "N1JdPFFhj7KaK2U6BCCdgAiPpC4yetTuQZAVhgZVLZa",
-   "pair_url": "https://dexscreener.com/solana/deqvhxglxtz9dutvbgrbmybmptanp6r78sxfk8q5orp4",
-   "price": 6.249e-06,
-   "mcap": 62498.0,
-   "liq": 109016.07,
+   "key": "bsc:0xa17df9706f3be0ae1bd3c90003f279d124577777",
+   "symbol": "TeslaSI",
+   "name": "\u7d27\u8ddf\u9a6c\u65af\u514b\u53d9\u4e8b\uff0cTeslaSI\u542f\u822a",
+   "chain": "bsc",
+   "address": "0xa17df9706f3be0ae1bd3c90003f279d124577777",
+   "pair_url": "https://dexscreener.com/bsc/0xb842d65131f21d86141431df2d406ec05dfda97a",
+   "price": 0.01983,
+   "mcap": 19833885.0,
+   "liq": 549855.55,
    "vol": {
-    "m5": 336910.23,
-    "h1": 5136597.04,
-    "h6": 6011387.02,
-    "h24": 6011387.02
+    "m5": 1987.8,
+    "h1": 46679.52,
+    "h6": 155820.42,
+    "h24": 574951.73
    },
    "chg": {
-    "m5": 2.11,
-    "h1": 22.16,
-    "h6": 75.11,
-    "h24": 75.11
+    "m5": -0.53,
+    "h1": 14.65,
+    "h6": 13.38,
+    "h24": -13.36
    },
    "txns": {
     "m5": [
-     389,
-     333
+     28,
+     7
     ],
     "h1": [
-     7299,
-     4985
+     524,
+     120
     ],
     "h6": [
-     9317,
-     5868
+     1957,
+     488
     ],
     "h24": [
-     9317,
-     5868
+     8494,
+     2493
     ]
    },
-   "created": 1796026198.0,
+   "created": 1791653190.0,
    "score": 22,
    "pts": {
-    "momentum": 10.7,
-    "buyers": 8.0,
-    "chatter": 3,
+    "momentum": 13.6,
+    "buyers": 12,
+    "chatter": 0,
     "narrative": 0,
-    "room": 6,
+    "room": 7,
     "liquidity": 4
    },
-   "pen": 10,
+   "pen": 15,
    "why": [
-    "1844 unique buyers vs 23 sellers (1h)",
-    "trending on GeckoTerminal"
+    "volume 1.9x its normal pace",
+    "81% of trades are buys (1h)"
    ],
    "warn": [
-    "only 2h old",
-    "Large Amount of LP Unlocked (100.00%)"
+    "already ran 14x since launch (from $0.00174): the big move happened",
+    "liquidity under 3% of market cap"
    ],
    "ment": {
     "biz": 0,
@@ -3157,26 +2955,411 @@
    "cg_rank": null,
    "on_cb": null,
    "sec": {
-    "by": "RugCheck",
+    "by": "GoPlus",
     "bad": [],
-    "warn": [
-     "Large Amount of LP Unlocked (100.00%)"
-    ],
-    "score": 52,
-    "lp_locked": 1.451146429628799e-10,
-    "verdict": "caution",
-    "t": 1796030916.6122663
+    "warn": [],
+    "verdict": "pass",
+    "t": 1796025500.0219393
    },
    "src": {
-    "gt_trending": 1
+    "radar": 1
    },
-   "links": [],
+   "links": [
+    "https://x.com/ts_flap",
+    "https://t.me/TesLaSIlafei"
+   ],
+   "desc": null,
+   "score_6h": null,
+   "copy_note": null,
+   "base": {
+    "t": 1796029095.518354,
+    "low": 0.00173741512569381,
+    "high_after": 0.024365231572173296,
+    "hours": 1000,
+    "last": 0.0192617648911246,
+    "first_t": 1792425600,
+    "ran_x": 14.023839905528288,
+    "now_x": 11.413507173238862
+   },
+   "pair_addr": "0xb842d65131F21D86141431df2D406eC05dFDA97a",
+   "base_pair": "0xb842d65131F21D86141431df2D406eC05dFDA97a"
+  },
+  {
+   "key": "bsc:0x5c85d6c6825ab4032337f11ee92a72df936b46f6",
+   "symbol": "mubarak",
+   "name": "mubarak",
+   "chain": "bsc",
+   "address": "0x5c85d6c6825ab4032337f11ee92a72df936b46f6",
+   "pair_url": "https://dexscreener.com/bsc/0x90a54475d512b8f3852351611c38fad30a513491",
+   "price": 0.02291,
+   "mcap": 22274420.0,
+   "liq": 1718565.76,
+   "vol": {
+    "m5": 4439.63,
+    "h1": 31901.51,
+    "h6": 83365.55,
+    "h24": 695033.84
+   },
+   "chg": {
+    "m5": 0.19,
+    "h1": 1.1,
+    "h6": -1.28,
+    "h24": 6.42
+   },
+   "txns": {
+    "m5": [
+     17,
+     0
+    ],
+    "h1": [
+     118,
+     18
+    ],
+    "h6": [
+     210,
+     133
+    ],
+    "h24": [
+     1667,
+     1348
+    ]
+   },
+   "created": 1741858573.0,
+   "score": 22,
+   "pts": {
+    "momentum": 4.3,
+    "buyers": 10.2,
+    "chatter": 0,
+    "narrative": 0,
+    "room": 7,
+    "liquidity": 6
+   },
+   "pen": 6,
+   "why": [
+    "still accelerating (last 5 min)",
+    "87% of trades are buys (1h)"
+   ],
+   "warn": [
+    "Top wallets hold 88%"
+   ],
+   "ment": {
+    "biz": 0,
+    "reddit": 0,
+    "news": 0,
+    "w": 0.0,
+    "heads": [],
+    "n": 0
+   },
+   "themes": [],
+   "metas": [],
+   "culture": null,
+   "cg_rank": null,
+   "on_cb": null,
+   "sec": {
+    "by": "GoPlus",
+    "bad": [],
+    "warn": [
+     "Top wallets hold 88%"
+    ],
+    "verdict": "caution",
+    "t": 1796028224.1816158
+   },
+   "src": {
+    "radar": 1
+   },
+   "links": [
+    "https://www.mubarak-cto.com",
+    "https://x.com/mubarak_cto?s=21",
+    "https://t.me/mubarak_cto"
+   ],
    "desc": null,
    "score_6h": null,
    "copy_note": null,
    "base": null,
-   "pair_addr": "DeQVHXgLxtZ9DuTvbgRBMyBMPtAnp6R78SxFK8Q5oRp4",
-   "base_pair": "DeQVHXgLxtZ9DuTvbgRBMyBMPtAnp6R78SxFK8Q5oRp4"
+   "pair_addr": "0x90A54475D512B8f3852351611c38faD30a513491",
+   "base_pair": "0x90A54475D512B8f3852351611c38faD30a513491"
+  },
+  {
+   "key": "solana:DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+   "symbol": "SI",
+   "name": "Super Inu",
+   "chain": "solana",
+   "address": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+   "pair_url": "https://dexscreener.com/solana/b4vfuruhhzyt8yzbgbv9jiarbvjh1ebmabrnbnnqaxud",
+   "price": 0.007892,
+   "mcap": 7892725.0,
+   "liq": 350130.85,
+   "vol": {
+    "m5": 34.16,
+    "h1": 13803.0,
+    "h6": 32630.03,
+    "h24": 313906.77
+   },
+   "chg": {
+    "m5": -0.02,
+    "h1": -8.61,
+    "h6": -11.29,
+    "h24": 7.54
+   },
+   "txns": {
+    "m5": [
+     2,
+     0
+    ],
+    "h1": [
+     40,
+     16
+    ],
+    "h6": [
+     82,
+     86
+    ],
+    "h24": [
+     906,
+     837
+    ]
+   },
+   "created": 1790005501.0,
+   "score": 22,
+   "pts": {
+    "momentum": 0.2,
+    "buyers": 8,
+    "chatter": 0,
+    "narrative": 0,
+    "room": 10,
+    "liquidity": 4
+   },
+   "pen": 0,
+   "why": [
+    "71% of trades are buys (1h)"
+   ],
+   "warn": [
+    "1 other coin use this name; this is the oldest one"
+   ],
+   "ment": {
+    "biz": 0,
+    "reddit": 0,
+    "news": 0,
+    "w": 0.0,
+    "heads": [],
+    "n": 0
+   },
+   "themes": [
+    "animals"
+   ],
+   "metas": [],
+   "culture": null,
+   "cg_rank": null,
+   "on_cb": null,
+   "sec": {
+    "by": "",
+    "bad": [],
+    "warn": [],
+    "verdict": "unchecked",
+    "t": 1796001163.0206833
+   },
+   "src": {
+    "radar": 1
+   },
+   "links": [
+    "https://superinuofficial.com/",
+    "https://t.me/+f_jRz-yK1io4MTJh",
+    "https://x.com/superinuog?s=11"
+   ],
+   "desc": null,
+   "score_6h": null,
+   "copy_note": "1 other coin use this name; this is the oldest one",
+   "base": null,
+   "pair_addr": "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
+   "base_pair": "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD"
+  },
+  {
+   "key": "solana:DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump",
+   "symbol": "AVA",
+   "name": "Ava AI",
+   "chain": "solana",
+   "address": "DKu9kykSfbN5LBfFXtNNDPaX35o4Fv6vJ9FKk7pZpump",
+   "pair_url": "https://dexscreener.com/solana/gjvw8jqspkg5ogjyd3zozfaejsshtajs5zfrext8l12k",
+   "price": 0.00706,
+   "mcap": 7060273.0,
+   "liq": 955331.38,
+   "vol": {
+    "m5": 1442.95,
+    "h1": 11451.77,
+    "h6": 161469.82,
+    "h24": 674824.26
+   },
+   "chg": {
+    "m5": 0.61,
+    "h1": 0.08,
+    "h6": 3.33,
+    "h24": 9.73
+   },
+   "txns": {
+    "m5": [
+     17,
+     0
+    ],
+    "h1": [
+     121,
+     89
+    ],
+    "h6": [
+     660,
+     866
+    ],
+    "h24": [
+     3248,
+     3470
+    ]
+   },
+   "created": 1731524625.0,
+   "score": 22,
+   "pts": {
+    "momentum": 3.0,
+    "buyers": 3.0,
+    "chatter": 0,
+    "narrative": 0,
+    "room": 10,
+    "liquidity": 6
+   },
+   "pen": 0,
+   "why": [
+    "still accelerating (last 5 min)"
+   ],
+   "warn": [],
+   "ment": {
+    "biz": 0,
+    "reddit": 0,
+    "news": 0,
+    "w": 0.0,
+    "heads": [],
+    "n": 0
+   },
+   "themes": [
+    "ai"
+   ],
+   "metas": [],
+   "culture": null,
+   "cg_rank": null,
+   "on_cb": null,
+   "sec": {
+    "by": "",
+    "bad": [],
+    "warn": [],
+    "verdict": "unchecked",
+    "t": 1796010143.2263324
+   },
+   "src": {
+    "radar": 1
+   },
+   "links": [
+    "https://www.holoworld.com/",
+    "https://x.com/AVA_holo",
+    "https://t.me/AVAHoloPortal"
+   ],
+   "desc": null,
+   "score_6h": null,
+   "copy_note": null,
+   "base": null,
+   "pair_addr": "GjvW8JQSpKG5ogjyD3zozfaeJSShTajS5ZFrexT8L12k",
+   "base_pair": "GjvW8JQSpKG5ogjyD3zozfaeJSShTajS5ZFrexT8L12k"
+  },
+  {
+   "key": "base:0x00f3c42833c3170159af4e92dbb451fb3f708917",
+   "symbol": "ICP",
+   "name": "ICP",
+   "chain": "base",
+   "address": "0x00f3c42833c3170159af4e92dbb451fb3f708917",
+   "pair_url": "https://dexscreener.com/base/0x3eca1a7d881e12d2c7d8111269cea0bcbf12192a",
+   "price": 1.92,
+   "mcap": 570925.0,
+   "liq": 274993.87,
+   "vol": {
+    "m5": 306.37,
+    "h1": 9336.15,
+    "h6": 75754.41,
+    "h24": 329583.43
+   },
+   "chg": {
+    "m5": -0.2,
+    "h1": -0.95,
+    "h6": -0.28,
+    "h24": 1.96
+   },
+   "txns": {
+    "m5": [
+     5,
+     3
+    ],
+    "h1": [
+     42,
+     74
+    ],
+    "h6": [
+     262,
+     308
+    ],
+    "h24": [
+     996,
+     1428
+    ]
+   },
+   "created": null,
+   "score": 22,
+   "pts": {
+    "momentum": 0.0,
+    "buyers": 0,
+    "chatter": 9.5,
+    "narrative": 0,
+    "room": 12,
+    "liquidity": 6
+   },
+   "pen": 6,
+   "why": [
+    "mentioned 2 on /biz/"
+   ],
+   "warn": [
+    "Owner can mint more tokens",
+    "Top wallets hold 53%"
+   ],
+   "ment": {
+    "biz": 2,
+    "reddit": 0,
+    "news": 0,
+    "w": 2.0,
+    "heads": [],
+    "n": 2
+   },
+   "themes": [],
+   "metas": [],
+   "culture": null,
+   "cg_rank": null,
+   "on_cb": null,
+   "sec": {
+    "by": "GoPlus",
+    "bad": [],
+    "warn": [
+     "Owner can mint more tokens",
+     "Top wallets hold 53%"
+    ],
+    "verdict": "caution",
+    "t": 1796027323.7478378
+   },
+   "src": {
+    "radar": 1
+   },
+   "links": [
+    "https://internetcomputer.org/",
+    "https://twitter.com/dfinity",
+    "https://telegram.me/+m8tiEFaaNR8xNjNl"
+   ],
+   "desc": null,
+   "score_6h": 28,
+   "copy_note": null,
+   "base": null,
+   "pair_addr": "0x3ECA1A7D881E12D2C7D8111269CEa0bcbF12192a",
+   "base_pair": null
   },
   {
    "key": "bsc:0xdd806e436dda5588bf54061c11590c77ddc87777",
@@ -3280,50 +3463,154 @@
    "base_pair": "0x13b86Fcf85C9C8F5C36593822D216B8893C25450"
   },
   {
-   "key": "solana:Pne5quLG2heRVfy87dt9Fn42mGnXvMRpFi8KF2tdNFi",
-   "symbol": "JINGWA",
-   "name": "JINGWAbsc",
+   "key": "solana:AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT",
+   "symbol": "STEADY",
+   "name": "Steady",
    "chain": "solana",
-   "address": "Pne5quLG2heRVfy87dt9Fn42mGnXvMRpFi8KF2tdNFi",
-   "pair_url": "https://dexscreener.com/solana/gptvet8qade6dk5ahpgapeukjupmdmnednq19hriqpcd",
-   "price": 7.302e-07,
-   "mcap": 73021.0,
-   "liq": 124381.93,
+   "address": "AvvXpCVph4PtJ5urfhetPkdZYh8o4uW7CawUA2MK8hFT",
+   "pair_url": "https://dexscreener.com/solana/fa2wage4wktwygtpmkaxsegnyze7anje4byzzlhymtka",
+   "price": 0.0006585,
+   "mcap": 656313.0,
+   "liq": 116002.91,
    "vol": {
-    "m5": 205858.79,
-    "h1": 5303399.13,
-    "h6": 7160162.24,
-    "h24": 7160162.24
+    "m5": 499.51,
+    "h1": 5850.49,
+    "h6": 76411.91,
+    "h24": 812154.16
    },
    "chg": {
-    "m5": 2.64,
-    "h1": 32.89,
-    "h6": 89.21,
-    "h24": 89.21
+    "m5": 0.29,
+    "h1": 13.89,
+    "h6": 19.96,
+    "h24": 160.0
    },
    "txns": {
     "m5": [
-     323,
-     254
+     2,
+     3
     ],
     "h1": [
-     7243,
-     5122
+     43,
+     24
     ],
     "h6": [
-     10331,
-     7012
+     526,
+     475
     ],
     "h24": [
-     10331,
-     7012
+     6878,
+     5775
     ]
    },
-   "created": 1796026454.0,
+   "created": 1795824280.0,
+   "score": 22,
+   "pts": {
+    "momentum": 5.8,
+    "buyers": 6.2,
+    "chatter": 2,
+    "narrative": 0,
+    "room": 12,
+    "liquidity": 6
+   },
+   "pen": 10,
+   "why": [
+    "64% of trades are buys (1h)",
+    "paid DexScreener boosts"
+   ],
+   "warn": [
+    "already ran 33x since launch (from $0.0000199): the big move happened"
+   ],
+   "ment": {
+    "biz": 0,
+    "reddit": 0,
+    "news": 0,
+    "w": 0.0,
+    "heads": [],
+    "n": 0
+   },
+   "themes": [],
+   "metas": [],
+   "culture": null,
+   "cg_rank": null,
+   "on_cb": null,
+   "sec": {
+    "by": "RugCheck",
+    "bad": [],
+    "warn": [],
+    "score": 1,
+    "lp_locked": 85.38515134438488,
+    "verdict": "pass",
+    "t": 1796017323.048713
+   },
+   "src": {
+    "dex_boost": 1,
+    "dex_boost_top": 1
+   },
+   "links": [
+    "https://steadypad.fun/",
+    "https://x.com/Steadypad_fun"
+   ],
+   "desc": null,
+   "score_6h": null,
+   "copy_note": null,
+   "base": {
+    "t": 1796026402.8840256,
+    "low": 1.9916245027132746e-05,
+    "high_after": 0.0006622390485622963,
+    "hours": 57,
+    "last": 0.00059886317531652,
+    "first_t": 1795824000,
+    "ran_x": 33.251200096207896,
+    "now_x": 33.06346146589869
+   },
+   "pair_addr": "FA2wage4WKTwYgtPmkaxsegNYze7Anje4bYzZLHyMTkA",
+   "base_pair": "FA2wage4WKTwYgtPmkaxsegNYze7Anje4bYzZLHyMTkA"
+  },
+  {
+   "key": "solana:N1JdPFFhj7KaK2U6BCCdgAiPpC4yetTuQZAVhgZVLZa",
+   "symbol": "RocketX",
+   "name": "RocketX",
+   "chain": "solana",
+   "address": "N1JdPFFhj7KaK2U6BCCdgAiPpC4yetTuQZAVhgZVLZa",
+   "pair_url": "https://dexscreener.com/solana/deqvhxglxtz9dutvbgrbmybmptanp6r78sxfk8q5orp4",
+   "price": 6.257e-06,
+   "mcap": 62578.0,
+   "liq": 109476.78,
+   "vol": {
+    "m5": 290494.92,
+    "h1": 4990647.43,
+    "h6": 6184119.31,
+    "h24": 6184119.31
+   },
+   "chg": {
+    "m5": 1.19,
+    "h1": 21.26,
+    "h6": 75.33,
+    "h24": 75.33
+   },
+   "txns": {
+    "m5": [
+     334,
+     283
+    ],
+    "h1": [
+     6989,
+     4854
+    ],
+    "h6": [
+     9515,
+     6035
+    ],
+    "h24": [
+     9515,
+     6035
+    ]
+   },
+   "created": 1796026198.0,
    "score": 21,
    "pts": {
-    "momentum": 10.7,
-    "buyers": 7.3,
+    "momentum": 10.2,
+    "buyers": 7.8,
     "chatter": 3,
     "narrative": 0,
     "room": 6,
@@ -3331,11 +3618,11 @@
    },
    "pen": 10,
    "why": [
-    "1363 unique buyers vs 23 sellers (1h)",
+    "1560 unique buyers vs 23 sellers (1h)",
     "trending on GeckoTerminal"
    ],
    "warn": [
-    "only 1h old",
+    "only 2h old",
     "Large Amount of LP Unlocked (100.00%)"
    ],
    "ment": {
@@ -3358,9 +3645,9 @@
      "Large Amount of LP Unlocked (100.00%)"
     ],
     "score": 52,
-    "lp_locked": 4.406453939991113e-11,
+    "lp_locked": 1.451146429628799e-10,
     "verdict": "caution",
-    "t": 1796030014.5760295
+    "t": 1796030916.6122663
    },
    "src": {
     "gt_trending": 1
@@ -3370,8 +3657,8 @@
    "score_6h": null,
    "copy_note": null,
    "base": null,
-   "pair_addr": "GPTvEt8qaDe6DK5AHPGaPeuKjuPmDmNEDNQ19hriqpcD",
-   "base_pair": "GPTvEt8qaDe6DK5AHPGaPeuKjuPmDmNEDNQ19hriqpcD"
+   "pair_addr": "DeQVHXgLxtZ9DuTvbgRBMyBMPtAnp6R78SxFK8Q5oRp4",
+   "base_pair": "DeQVHXgLxtZ9DuTvbgRBMyBMPtAnp6R78SxFK8Q5oRp4"
   },
   {
    "key": "base:0x8b7dde054be9d180c1be7fae0874697374a49832",
@@ -3380,44 +3667,44 @@
    "chain": "base",
    "address": "0x8b7dde054be9d180c1be7fae0874697374a49832",
    "pair_url": "https://dexscreener.com/base/0x8a8e4170c09074b109352190d47e54d7c1f61e4e",
-   "price": 0.6075,
-   "mcap": 2446140.0,
-   "liq": 933848.51,
+   "price": 0.6094,
+   "mcap": 2453859.0,
+   "liq": 935514.8,
    "vol": {
-    "m5": 12620.54,
-    "h1": 171072.24,
-    "h6": 502079.28,
-    "h24": 2116528.0
+    "m5": 15508.12,
+    "h1": 175871.44,
+    "h6": 511082.75,
+    "h24": 2124601.14
    },
    "chg": {
-    "m5": 0.66,
-    "h1": 2.34,
-    "h6": 2.22,
-    "h24": -1.14
+    "m5": 0.81,
+    "h1": 2.18,
+    "h6": 2.29,
+    "h24": -0.88
    },
    "txns": {
     "m5": [
-     60,
-     42
+     77,
+     56
     ],
     "h1": [
-     565,
-     549
+     580,
+     585
     ],
     "h6": [
-     1677,
-     1812
+     1716,
+     1857
     ],
     "h24": [
-     6889,
-     7293
+     6928,
+     7333
     ]
    },
    "created": null,
    "score": 21,
    "pts": {
-    "momentum": 8.1,
-    "buyers": 0.3,
+    "momentum": 8.4,
+    "buyers": 0,
     "chatter": 3,
     "narrative": 0,
     "room": 10,
@@ -3425,7 +3712,7 @@
    },
    "pen": 6,
    "why": [
-    "volume 1.9x its normal pace",
+    "volume 2.0x its normal pace",
     "trending on GeckoTerminal"
    ],
    "warn": [
@@ -3470,156 +3757,62 @@
    "base_pair": null
   },
   {
-   "key": "bsc:0x5c85d6c6825ab4032337f11ee92a72df936b46f6",
-   "symbol": "mubarak",
-   "name": "mubarak",
+   "key": "bsc:0x2a60aab19b182b5c4b47fffc066ada06ab27924f",
+   "symbol": "AI",
+   "name": "Agent ID",
    "chain": "bsc",
-   "address": "0x5c85d6c6825ab4032337f11ee92a72df936b46f6",
-   "pair_url": "https://dexscreener.com/bsc/0x90a54475d512b8f3852351611c38fad30a513491",
-   "price": 0.02287,
-   "mcap": 22231289.0,
-   "liq": 1716746.88,
+   "address": "0x2a60aab19b182b5c4b47fffc066ada06ab27924f",
+   "pair_url": "https://dexscreener.com/bsc/0x6c3d8b927b8c38d5907ae64b17804871c97cef97",
+   "price": 9.239e-09,
+   "mcap": 1772937.0,
+   "liq": 760818.43,
    "vol": {
-    "m5": 6935.86,
-    "h1": 31280.21,
-    "h6": 80752.49,
-    "h24": 692363.82
+    "m5": 5993.07,
+    "h1": 18729.01,
+    "h6": 147230.03,
+    "h24": 596120.24
    },
    "chg": {
-    "m5": 0.42,
-    "h1": 1.0,
-    "h6": -1.35,
-    "h24": 6.0
+    "m5": 3.14,
+    "h1": 6.45,
+    "h6": -7.29,
+    "h24": -23.84
    },
    "txns": {
     "m5": [
-     21,
-     0
+     20,
+     1
     ],
     "h1": [
-     115,
-     18
+     113,
+     51
     ],
     "h6": [
-     197,
-     134
+     909,
+     430
     ],
     "h24": [
-     1655,
-     1348
+     3224,
+     1465
     ]
    },
-   "created": 1741858573.0,
+   "created": 1795082611.0,
    "score": 21,
    "pts": {
-    "momentum": 4.1,
-    "buyers": 9.9,
+    "momentum": 4.3,
+    "buyers": 11.1,
     "chatter": 0,
     "narrative": 0,
-    "room": 7,
+    "room": 10,
     "liquidity": 6
    },
-   "pen": 6,
+   "pen": 10,
    "why": [
     "still accelerating (last 5 min)",
-    "86% of trades are buys (1h)"
+    "69% of trades are buys (1h)"
    ],
    "warn": [
-    "Top wallets hold 88%"
-   ],
-   "ment": {
-    "biz": 0,
-    "reddit": 0,
-    "news": 0,
-    "w": 0.0,
-    "heads": [],
-    "n": 0
-   },
-   "themes": [],
-   "metas": [],
-   "culture": null,
-   "cg_rank": null,
-   "on_cb": null,
-   "sec": {
-    "by": "GoPlus",
-    "bad": [],
-    "warn": [
-     "Top wallets hold 88%"
-    ],
-    "verdict": "caution",
-    "t": 1796028224.1816158
-   },
-   "src": {
-    "radar": 1
-   },
-   "links": [
-    "https://www.mubarak-cto.com",
-    "https://x.com/mubarak_cto?s=21",
-    "https://t.me/mubarak_cto"
-   ],
-   "desc": null,
-   "score_6h": null,
-   "copy_note": null,
-   "base": null,
-   "pair_addr": "0x90A54475D512B8f3852351611c38faD30a513491",
-   "base_pair": "0x90A54475D512B8f3852351611c38faD30a513491"
-  },
-  {
-   "key": "robinhood:0xce24439f2d9c6a2289f741120fe202248b666666",
-   "symbol": "U",
-   "name": "United Stables",
-   "chain": "robinhood",
-   "address": "0xce24439f2d9c6a2289f741120fe202248b666666",
-   "pair_url": "https://dexscreener.com/robinhood/0xf399bd1544377680d48c62fd85c2105b869e55906c4189cc5ab3b4e83446928c",
-   "price": 0.9994,
-   "mcap": 29983546.0,
-   "liq": 3037061.74,
-   "vol": {
-    "m5": 0.0,
-    "h1": 21935.89,
-    "h6": 88368.76,
-    "h24": 178768.83
-   },
-   "chg": {
-    "m5": 0.0,
-    "h1": 0.0,
-    "h6": 0.01,
-    "h24": 0.0
-   },
-   "txns": {
-    "m5": [
-     0,
-     0
-    ],
-    "h1": [
-     16,
-     22
-    ],
-    "h6": [
-     123,
-     68
-    ],
-    "h24": [
-     239,
-     204
-    ]
-   },
-   "created": 1789031076.0,
-   "score": 21,
-   "pts": {
-    "momentum": 10.9,
-    "buyers": 2.9,
-    "chatter": 0,
-    "narrative": 0,
-    "room": 7,
-    "liquidity": 6
-   },
-   "pen": 6,
-   "why": [
-    "volume 2.9x its normal pace"
-   ],
-   "warn": [
-    "Top wallets hold 99%"
+    "already ran 17x since launch (from $0.000000000766): the big move happened"
    ],
    "ment": {
     "biz": 0,
@@ -3630,7 +3823,7 @@
     "n": 0
    },
    "themes": [
-    "robinhood"
+    "ai"
    ],
    "metas": [],
    "culture": null,
@@ -3639,11 +3832,9 @@
    "sec": {
     "by": "GoPlus",
     "bad": [],
-    "warn": [
-     "Top wallets hold 99%"
-    ],
-    "verdict": "caution",
-    "t": 1796014684.907419
+    "warn": [],
+    "verdict": "pass",
+    "t": 1796011042.4745505
    },
    "src": {
     "radar": 1
@@ -3652,103 +3843,18 @@
    "desc": null,
    "score_6h": null,
    "copy_note": null,
-   "base": null,
-   "pair_addr": "0xf399bd1544377680d48c62fd85c2105b869e55906c4189cc5ab3b4e83446928c",
-   "base_pair": "0xf399bd1544377680d48c62fd85c2105b869e55906c4189cc5ab3b4e83446928c"
-  },
-  {
-   "key": "solana:DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
-   "symbol": "SI",
-   "name": "Super Inu",
-   "chain": "solana",
-   "address": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
-   "pair_url": "https://dexscreener.com/solana/b4vfuruhhzyt8yzbgbv9jiarbvjh1ebmabrnbnnqaxud",
-   "price": 0.007895,
-   "mcap": 7895185.0,
-   "liq": 350296.7,
-   "vol": {
-    "m5": 93.85,
-    "h1": 13951.22,
-    "h6": 32601.32,
-    "h24": 313878.06
+   "base": {
+    "t": 1796018221.994517,
+    "low": 7.656698119055479e-10,
+    "high_after": 1.28241481361465e-08,
+    "hours": 232,
+    "last": 9.12210714471234e-09,
+    "first_t": 1795183200,
+    "ran_x": 16.748927457686513,
+    "now_x": 12.066559052402226
    },
-   "chg": {
-    "m5": 0.47,
-    "h1": -8.74,
-    "h6": -11.27,
-    "h24": 7.57
-   },
-   "txns": {
-    "m5": [
-     2,
-     0
-    ],
-    "h1": [
-     39,
-     19
-    ],
-    "h6": [
-     81,
-     86
-    ],
-    "h24": [
-     905,
-     837
-    ]
-   },
-   "created": 1790005501.0,
-   "score": 21,
-   "pts": {
-    "momentum": 0.2,
-    "buyers": 6.9,
-    "chatter": 0,
-    "narrative": 0,
-    "room": 10,
-    "liquidity": 4
-   },
-   "pen": 0,
-   "why": [
-    "67% of trades are buys (1h)"
-   ],
-   "warn": [
-    "1 other coin use this name; this is the oldest one"
-   ],
-   "ment": {
-    "biz": 0,
-    "reddit": 0,
-    "news": 0,
-    "w": 0.0,
-    "heads": [],
-    "n": 0
-   },
-   "themes": [
-    "animals"
-   ],
-   "metas": [],
-   "culture": null,
-   "cg_rank": null,
-   "on_cb": null,
-   "sec": {
-    "by": "",
-    "bad": [],
-    "warn": [],
-    "verdict": "unchecked",
-    "t": 1796001163.0206833
-   },
-   "src": {
-    "radar": 1
-   },
-   "links": [
-    "https://superinuofficial.com/",
-    "https://t.me/+f_jRz-yK1io4MTJh",
-    "https://x.com/superinuog?s=11"
-   ],
-   "desc": null,
-   "score_6h": null,
-   "copy_note": "1 other coin use this name; this is the oldest one",
-   "base": null,
-   "pair_addr": "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
-   "base_pair": "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD"
+   "pair_addr": "0x6c3d8b927B8c38d5907aE64b17804871c97CEf97",
+   "base_pair": "0x6c3d8b927B8c38d5907aE64b17804871c97CEf97"
   },
   {
    "key": "bsc:0x9665f094d862f4d5c221843e019b463d3c607777",
@@ -3757,37 +3863,37 @@
    "chain": "bsc",
    "address": "0x9665F094D862f4d5c221843e019B463d3c607777",
    "pair_url": "https://dexscreener.com/bsc/0xae1031ab8ddec5930184cc747e5261debd756c4a",
-   "price": 0.0009214,
-   "mcap": 921492.0,
-   "liq": 124164.35,
+   "price": 0.0009172,
+   "mcap": 917294.0,
+   "liq": 123881.62,
    "vol": {
-    "m5": 113.43,
-    "h1": 9676.01,
-    "h6": 148671.3,
-    "h24": 599183.85
+    "m5": 167.31,
+    "h1": 9199.62,
+    "h6": 148525.02,
+    "h24": 599208.58
    },
    "chg": {
-    "m5": -0.08,
-    "h1": -1.12,
-    "h6": -35.47,
+    "m5": -0.81,
+    "h1": -2.9,
+    "h6": -35.83,
     "h24": 20.56
    },
    "txns": {
     "m5": [
-     5,
-     1
+     4,
+     4
     ],
     "h1": [
-     325,
-     83
+     326,
+     81
     ],
     "h6": [
      1393,
      616
     ],
     "h24": [
-     3643,
-     2562
+     3646,
+     2563
     ]
    },
    "created": 1794193999.0,
@@ -3820,7 +3926,7 @@
    "metas": [
     [
      "Chinese",
-     1.1756884188158077
+     1.1043175622739165
     ]
    ],
    "culture": null,
@@ -3851,64 +3957,68 @@
     "last": 0.0012045197290752,
     "first_t": 1794193200,
     "ran_x": 151.1476358754253,
-    "now_x": 23.775255155759492
+    "now_x": 23.666880864838948
    },
    "pair_addr": "0xae1031AB8dDec5930184cc747e5261dEbD756c4A",
    "base_pair": "0xae1031AB8dDec5930184cc747e5261dEbD756c4A"
   },
   {
-   "key": "bsc:0x13920fe6467e9e3c852b8d365a036c995f0f7777",
-   "symbol": "GM",
-   "name": "GREEN MORNING",
-   "chain": "bsc",
-   "address": "0x13920fe6467e9e3c852b8d365a036c995f0f7777",
-   "pair_url": "https://dexscreener.com/bsc/0xfd55be774ea18067bd06a6aed49fb1cc4ad966e9",
-   "price": 0.001468,
-   "mcap": 1468221.0,
-   "liq": 149759.95,
+   "key": "elysium:0xb97b1a77c2039addc78b594300c4f69ebbcba3e2",
+   "symbol": "M10",
+   "name": "Montra Index",
+   "chain": "elysium",
+   "address": "0xB97b1A77C2039Addc78b594300C4f69EBBCbA3e2",
+   "pair_url": "https://dexscreener.com/elysium/0xc14ad6da01e39123631472a905943cadc2783afda6915724a543706c79d3212d",
+   "price": 0.0003928,
+   "mcap": 379208.0,
+   "liq": 63622.47,
    "vol": {
-    "m5": 0.0,
-    "h1": 6480.89,
-    "h6": 71082.76,
-    "h24": 139770.45
+    "m5": 280.88,
+    "h1": 7375.12,
+    "h6": 81807.86,
+    "h24": 277289.58
    },
    "chg": {
-    "m5": 0.0,
-    "h1": -2.43,
-    "h6": 11.94,
-    "h24": 23.48
+    "m5": 1.77,
+    "h1": 13.89,
+    "h6": 52.85,
+    "h24": 210.0
    },
    "txns": {
     "m5": [
-     0,
-     0
+     4,
+     1
     ],
     "h1": [
-     26,
-     22
+     74,
+     34
     ],
     "h6": [
-     200,
-     223
+     449,
+     313
     ],
     "h24": [
-     476,
-     512
+     1568,
+     1162
     ]
    },
-   "created": 1790711844.0,
+   "created": 1795835534.0,
    "score": 21,
    "pts": {
-    "momentum": 3.2,
-    "buyers": 1.7,
+    "momentum": 5.8,
+    "buyers": 9.2,
     "chatter": 0,
     "narrative": 0,
-    "room": 10,
-    "liquidity": 6
+    "room": 12,
+    "liquidity": 4
    },
-   "pen": 0,
-   "why": [],
-   "warn": [],
+   "pen": 10,
+   "why": [
+    "69% of trades are buys (1h)"
+   ],
+   "warn": [
+    "already ran 139x since launch (from $0.00000282): the big move happened"
+   ],
    "ment": {
     "biz": 0,
     "reddit": 0,
@@ -3922,25 +4032,29 @@
    "culture": null,
    "cg_rank": null,
    "on_cb": null,
-   "sec": {
-    "by": "GoPlus",
-    "bad": [],
-    "warn": [],
-    "verdict": "pass",
-    "t": 1796011042.4745505
-   },
+   "sec": null,
    "src": {
     "radar": 1
    },
    "links": [
-    "https://x.com/cz_binance/status/2105024133566468288"
+    "https://www.montraindex.com/",
+    "https://x.com/Montra10Index"
    ],
    "desc": null,
    "score_6h": null,
    "copy_note": null,
-   "base": null,
-   "pair_addr": "0xfd55bE774Ea18067bD06A6AeD49fb1cC4Ad966e9",
-   "base_pair": "0xfd55bE774Ea18067bD06A6AeD49fb1cC4Ad966e9"
+   "base": {
+    "t": 1796030014.5760295,
+    "low": 2.8232425840703696e-06,
+    "high_after": 0.00034935360198918696,
+    "hours": 55,
+    "last": 0.000382434824012086,
+    "first_t": 1795834800,
+    "ran_x": 139.13080024235333,
+    "now_x": 139.13080024235333
+   },
+   "pair_addr": "0xc14ad6da01e39123631472a905943cadc2783afda6915724a543706c79d3212d",
+   "base_pair": "0xc14ad6da01e39123631472a905943cadc2783afda6915724a543706c79d3212d"
   },
   {
    "key": "base:0xb20000000000000000000016e38fd364d271ba28",
@@ -3953,40 +4067,40 @@
    "mcap": 1693756.0,
    "liq": 117726.49,
    "vol": {
-    "m5": 300.12,
-    "h1": 6051.76,
-    "h6": 17020.17,
-    "h24": 43446.29
+    "m5": 0.0,
+    "h1": 5900.31,
+    "h6": 16765.93,
+    "h24": 42564.77
    },
    "chg": {
-    "m5": 0.15,
-    "h1": -0.32,
-    "h6": 0.64,
-    "h24": 3.46
+    "m5": 0.0,
+    "h1": -0.4,
+    "h6": 0.51,
+    "h24": 3.67
    },
    "txns": {
     "m5": [
-     4,
+     0,
      0
     ],
     "h1": [
-     34,
+     31,
      38
     ],
     "h6": [
-     117,
+     114,
      107
     ],
     "h24": [
      294,
-     240
+     233
     ]
    },
    "created": 1795142698.0,
    "score": 21,
    "pts": {
-    "momentum": 1.7,
-    "buyers": 0.4,
+    "momentum": 1.6,
+    "buyers": 0.3,
     "chatter": 3,
     "narrative": 0,
     "room": 10,
@@ -4023,63 +4137,63 @@
    "base_pair": "0x90054b8465f201fa4e1d462c5205359b2e978eb3e71fb248094fc0f812546027"
   },
   {
-   "key": "solana:B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
-   "symbol": "FIONA",
-   "name": "Fiona the Hippo",
+   "key": "solana:Pne5quLG2heRVfy87dt9Fn42mGnXvMRpFi8KF2tdNFi",
+   "symbol": "JINGWA",
+   "name": "JINGWAbsc",
    "chain": "solana",
-   "address": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
-   "pair_url": "https://dexscreener.com/solana/djbltx1hrgzzrjgj7cwtx6sn3d7tbliytkgwombuwtvb",
-   "price": 0.0004682,
-   "mcap": 460780.0,
-   "liq": 78864.19,
+   "address": "Pne5quLG2heRVfy87dt9Fn42mGnXvMRpFi8KF2tdNFi",
+   "pair_url": "https://dexscreener.com/solana/gptvet8qade6dk5ahpgapeukjupmdmnednq19hriqpcd",
+   "price": 7.385e-07,
+   "mcap": 73857.0,
+   "liq": 125341.78,
    "vol": {
-    "m5": 1100.1,
-    "h1": 5865.33,
-    "h6": 96923.4,
-    "h24": 464038.32
+    "m5": 192170.33,
+    "h1": 5177430.39,
+    "h6": 7278538.18,
+    "h24": 7278538.18
    },
    "chg": {
-    "m5": 2.26,
-    "h1": -0.83,
-    "h6": -12.02,
-    "h24": -38.61
+    "m5": 2.01,
+    "h1": 31.08,
+    "h6": 91.37,
+    "h24": 91.37
    },
    "txns": {
     "m5": [
-     16,
-     5
+     300,
+     238
     ],
     "h1": [
-     103,
-     63
+     7059,
+     5031
     ],
     "h6": [
-     4541,
-     1724
+     10516,
+     7159
     ],
     "h24": [
-     7527,
-     4532
+     10516,
+     7159
     ]
    },
-   "created": 1795121609.0,
-   "score": 21,
+   "created": 1796026454.0,
+   "score": 20,
    "pts": {
-    "momentum": 3.0,
-    "buyers": 8.8,
+    "momentum": 10.2,
+    "buyers": 7.3,
     "chatter": 3,
     "narrative": 0,
-    "room": 12,
+    "room": 6,
     "liquidity": 4
    },
    "pen": 10,
    "why": [
-    "still accelerating (last 5 min)",
-    "62% of trades are buys (1h)",
+    "1224 unique buyers vs 24 sellers (1h)",
     "trending on GeckoTerminal"
    ],
    "warn": [
-    "already ran 131x since launch (from $0.0000315): the big move happened"
+    "only 2h old",
+    "Large Amount of LP Unlocked (100.00%)"
    ],
    "ment": {
     "biz": 0,
@@ -4089,41 +4203,32 @@
     "heads": [],
     "n": 0
    },
-   "themes": [
-    "animals"
-   ],
+   "themes": [],
    "metas": [],
    "culture": null,
    "cg_rank": null,
    "on_cb": null,
    "sec": {
-    "by": "",
+    "by": "RugCheck",
     "bad": [],
-    "warn": [],
-    "verdict": "unchecked",
-    "t": 1796011042.4745505
+    "warn": [
+     "Large Amount of LP Unlocked (100.00%)"
+    ],
+    "score": 52,
+    "lp_locked": 4.406453939991113e-11,
+    "verdict": "caution",
+    "t": 1796030014.5760295
    },
    "src": {
-    "gt_trending": 2
+    "gt_trending": 1
    },
-   "links": [
-    "https://x.com/FionaHippoOG"
-   ],
+   "links": [],
    "desc": null,
    "score_6h": null,
    "copy_note": null,
-   "base": {
-    "t": 1796013811.6840498,
-    "low": 3.1531488844313634e-05,
-    "high_after": 0.004122818096349989,
-    "hours": 249,
-    "last": 0.0004654178186311046,
-    "first_t": 1795118400,
-    "ran_x": 130.7524080675783,
-    "now_x": 14.84864867344933
-   },
-   "pair_addr": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
-   "base_pair": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB"
+   "base": null,
+   "pair_addr": "GPTvEt8qaDe6DK5AHPGaPeuKjuPmDmNEDNQ19hriqpcD",
+   "base_pair": "GPTvEt8qaDe6DK5AHPGaPeuKjuPmDmNEDNQ19hriqpcD"
   },
   {
    "key": "bsc:0x5f1668b592cdf695b0c8e643a5a0078bb94cd80c",
@@ -4132,37 +4237,37 @@
    "chain": "bsc",
    "address": "0x5f1668b592cdf695b0c8e643a5a0078bb94cd80c",
    "pair_url": "https://dexscreener.com/bsc/0x4cc0e86036d751d1d5351b946c1bd6c6fd536cab",
-   "price": 20.013,
-   "mcap": 3239231.0,
-   "liq": 72855.68,
+   "price": 20.0026,
+   "mcap": 3237550.0,
+   "liq": 70233.09,
    "vol": {
-    "m5": 13552.1,
-    "h1": 472288.63,
-    "h6": 472600.74,
-    "h24": 474058.43
+    "m5": 5812.7,
+    "h1": 474460.64,
+    "h6": 474772.75,
+    "h24": 476230.44
    },
    "chg": {
-    "m5": -0.03,
-    "h1": 1.1,
-    "h6": 1.83,
-    "h24": 0.56
+    "m5": -0.12,
+    "h1": 1.05,
+    "h6": 1.78,
+    "h24": 0.51
    },
    "txns": {
     "m5": [
-     83,
-     110
+     47,
+     70
     ],
     "h1": [
-     3312,
-     3642
+     3342,
+     3671
     ],
     "h6": [
-     3320,
-     3653
+     3350,
+     3682
     ],
     "h24": [
-     3348,
-     3696
+     3378,
+     3725
     ]
    },
    "created": 1792586157.0,
@@ -4218,62 +4323,61 @@
    "base_pair": "0x4CC0E86036d751D1D5351b946c1BD6C6fd536cab"
   },
   {
-   "key": "bsc:0x2a60aab19b182b5c4b47fffc066ada06ab27924f",
-   "symbol": "AI",
-   "name": "Agent ID",
-   "chain": "bsc",
-   "address": "0x2a60aab19b182b5c4b47fffc066ada06ab27924f",
-   "pair_url": "https://dexscreener.com/bsc/0x6c3d8b927b8c38d5907ae64b17804871c97cef97",
-   "price": 9.202e-09,
-   "mcap": 1765874.0,
-   "liq": 759189.57,
+   "key": "robinhood:0xba1a2d9783ebe2b76493c5c12eb9813a0e062843",
+   "symbol": "SI",
+   "name": "Super Iguana",
+   "chain": "robinhood",
+   "address": "0xba1a2d9783ebe2b76493c5c12eb9813a0e062843",
+   "pair_url": "https://dexscreener.com/robinhood/0xebc0579630c39f5ad1d9a081e781a1a8db69eb8feb4ad0194fc0288a7e75a07a",
+   "price": 0.001942,
+   "mcap": 1942098.0,
+   "liq": 61350.89,
    "vol": {
-    "m5": 7195.68,
-    "h1": 18155.77,
-    "h6": 146568.69,
-    "h24": 599502.56
+    "m5": 1841.85,
+    "h1": 21104.97,
+    "h6": 432595.41,
+    "h24": 3249827.85
    },
    "chg": {
-    "m5": 3.81,
-    "h1": 5.93,
-    "h6": -7.42,
-    "h24": -22.83
+    "m5": 2.39,
+    "h1": 61.61,
+    "h6": 2237.0,
+    "h24": 132.0
    },
    "txns": {
     "m5": [
-     24,
-     1
+     9,
+     5
     ],
     "h1": [
-     103,
-     52
+     116,
+     70
     ],
     "h6": [
-     901,
-     430
+     863,
+     541
     ],
     "h24": [
-     3232,
-     1466
+     3824,
+     2541
     ]
    },
-   "created": 1795082611.0,
+   "created": 1795718092.0,
    "score": 20,
    "pts": {
-    "momentum": 4.2,
-    "buyers": 10.1,
+    "momentum": 11.0,
+    "buyers": 7.2,
     "chatter": 0,
     "narrative": 0,
     "room": 10,
-    "liquidity": 6
+    "liquidity": 2
    },
    "pen": 10,
    "why": [
-    "still accelerating (last 5 min)",
-    "66% of trades are buys (1h)"
+    "62% of trades are buys (1h)"
    ],
    "warn": [
-    "already ran 17x since launch (from $0.000000000766): the big move happened"
+    "already ran 23177x since launch (from $0.00000187): the big move happened"
    ],
    "ment": {
     "biz": 0,
@@ -4284,7 +4388,7 @@
     "n": 0
    },
    "themes": [
-    "ai"
+    "robinhood"
    ],
    "metas": [],
    "culture": null,
@@ -4295,118 +4399,31 @@
     "bad": [],
     "warn": [],
     "verdict": "pass",
-    "t": 1796011042.4745505
-   },
-   "src": {
-    "radar": 1
-   },
-   "links": [],
-   "desc": null,
-   "score_6h": null,
-   "copy_note": null,
-   "base": {
-    "t": 1796018221.994517,
-    "low": 7.656698119055479e-10,
-    "high_after": 1.28241481361465e-08,
-    "hours": 232,
-    "last": 9.12210714471234e-09,
-    "first_t": 1795183200,
-    "ran_x": 16.748927457686513,
-    "now_x": 12.018235350168341
-   },
-   "pair_addr": "0x6c3d8b927B8c38d5907aE64b17804871c97CEf97",
-   "base_pair": "0x6c3d8b927B8c38d5907aE64b17804871c97CEf97"
-  },
-  {
-   "key": "solana:2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
-   "symbol": "CLAUDIA",
-   "name": "Claudia",
-   "chain": "solana",
-   "address": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
-   "pair_url": "https://dexscreener.com/solana/fe7bpdycs74gqicuf14hwgumtopkv1d9mdyvx5btohfr",
-   "price": 0.007754,
-   "mcap": 7337647.0,
-   "liq": 412443.77,
-   "vol": {
-    "m5": 3346.57,
-    "h1": 10918.21,
-    "h6": 82082.12,
-    "h24": 688228.01
-   },
-   "chg": {
-    "m5": 0.81,
-    "h1": 3.16,
-    "h6": 1.54,
-    "h24": 17.44
-   },
-   "txns": {
-    "m5": [
-     5,
-     26
-    ],
-    "h1": [
-     49,
-     85
-    ],
-    "h6": [
-     587,
-     641
-    ],
-    "h24": [
-     3817,
-     3820
-    ]
-   },
-   "created": 1791337470.0,
-   "score": 20,
-   "pts": {
-    "momentum": 3.6,
-    "buyers": 0,
-    "chatter": 0,
-    "narrative": 0,
-    "room": 10,
-    "liquidity": 6
-   },
-   "pen": 0,
-   "why": [
-    "still accelerating (last 5 min)"
-   ],
-   "warn": [],
-   "ment": {
-    "biz": 0,
-    "reddit": 0,
-    "news": 0,
-    "w": 0.0,
-    "heads": [],
-    "n": 0
-   },
-   "themes": [],
-   "metas": [],
-   "culture": null,
-   "cg_rank": null,
-   "on_cb": null,
-   "sec": {
-    "by": "",
-    "bad": [],
-    "warn": [],
-    "verdict": "unchecked",
-    "t": 1796011042.4745505
+    "t": 1796024580.2610278
    },
    "src": {
     "radar": 1
    },
    "links": [
-    "https://claudia.gallery/",
-    "https://x.com/claudia_popstar",
-    "https://x.com/SolClaudia_",
-    "https://www.instagram.com/claudiathepopstar/"
+    "https://www.superiguana.fun/",
+    "https://x.com/SuperIguana_",
+    "https://t.me/superiguanas"
    ],
    "desc": null,
    "score_6h": null,
    "copy_note": null,
-   "base": null,
-   "pair_addr": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
-   "base_pair": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr"
+   "base": {
+    "t": 1796025500.0219393,
+    "low": 1.8701999021325896e-06,
+    "high_after": 0.043344968298557496,
+    "hours": 60,
+    "last": 0.000741200557909029,
+    "first_t": 1795716000,
+    "ran_x": 23176.649859264355,
+    "now_x": 1038.39167020891
+   },
+   "pair_addr": "0xebc0579630c39f5ad1d9a081e781a1a8db69eb8feb4ad0194fc0288a7e75a07a",
+   "base_pair": "0xebc0579630c39f5ad1d9a081e781a1a8db69eb8feb4ad0194fc0288a7e75a07a"
   },
   {
    "key": "bsc:0xdde27483de8c958e4d2657d64eb7551717457777",
@@ -4415,20 +4432,20 @@
    "chain": "bsc",
    "address": "0xdde27483de8c958e4d2657d64eb7551717457777",
    "pair_url": "https://dexscreener.com/bsc/0x88011d9107c6a8118afb0a1e7ff4f376f988b846",
-   "price": 0.0003815,
-   "mcap": 381527.0,
-   "liq": 67399.73,
+   "price": 0.0003792,
+   "mcap": 379249.0,
+   "liq": 67198.65,
    "vol": {
-    "m5": 96.71,
-    "h1": 9923.47,
-    "h6": 100297.95,
-    "h24": 536206.25
+    "m5": 224.99,
+    "h1": 9814.99,
+    "h6": 100344.51,
+    "h24": 534365.05
    },
    "chg": {
-    "m5": -0.87,
-    "h1": 10.22,
-    "h6": -7.68,
-    "h24": -19.16
+    "m5": -1.07,
+    "h1": 11.3,
+    "h6": -8.02,
+    "h24": -17.4
    },
    "txns": {
     "m5": [
@@ -4436,23 +4453,23 @@
      2
     ],
     "h1": [
-     81,
-     75
+     82,
+     74
     ],
     "h6": [
-     613,
-     499
+     610,
+     498
     ],
     "h24": [
-     3428,
-     2633
+     3413,
+     2628
     ]
    },
    "created": 1795670834.0,
    "score": 20,
    "pts": {
-    "momentum": 2.0,
-    "buyers": 1.8,
+    "momentum": 2.3,
+    "buyers": 2.0,
     "chatter": 0,
     "narrative": 0,
     "room": 12,
@@ -4495,62 +4512,60 @@
    "base_pair": "0x88011D9107C6a8118aFB0a1e7ff4F376F988b846"
   },
   {
-   "key": "elysium:0xb97b1a77c2039addc78b594300c4f69ebbcba3e2",
-   "symbol": "M10",
-   "name": "Montra Index",
-   "chain": "elysium",
-   "address": "0xB97b1A77C2039Addc78b594300C4f69EBBCbA3e2",
-   "pair_url": "https://dexscreener.com/elysium/0xc14ad6da01e39123631472a905943cadc2783afda6915724a543706c79d3212d",
-   "price": 0.0003867,
-   "mcap": 373295.0,
-   "liq": 63125.18,
+   "key": "solana:BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
+   "symbol": "XRP1000",
+   "name": "XRP1000",
+   "chain": "solana",
+   "address": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
+   "pair_url": "https://dexscreener.com/solana/56yztoed2fafuakup6pcytvyw6quucngjerpcr9jxvfy",
+   "price": 0.0001906,
+   "mcap": 190691.0,
+   "liq": 31133.32,
    "vol": {
-    "m5": 87.34,
-    "h1": 7141.36,
-    "h6": 82320.38,
-    "h24": 277014.44
+    "m5": 247.65,
+    "h1": 9175.31,
+    "h6": 46142.71,
+    "h24": 255856.91
    },
    "chg": {
-    "m5": -1.16,
-    "h1": 11.99,
-    "h6": 51.97,
-    "h24": 205.0
+    "m5": -0.67,
+    "h1": 6.09,
+    "h6": -6.37,
+    "h24": 60.41
    },
    "txns": {
     "m5": [
-     9,
-     4
+     11,
+     9
     ],
     "h1": [
-     73,
-     35
+     206,
+     174
     ],
     "h6": [
-     457,
-     318
+     1235,
+     1086
     ],
     "h24": [
-     1566,
-     1162
+     6145,
+     5340
     ]
    },
-   "created": 1795835534.0,
+   "created": 1795895473.0,
    "score": 20,
    "pts": {
-    "momentum": 5.4,
-    "buyers": 8.8,
-    "chatter": 0,
+    "momentum": 1.2,
+    "buyers": 2.3,
+    "chatter": 2,
     "narrative": 0,
     "room": 12,
-    "liquidity": 4
+    "liquidity": 2
    },
-   "pen": 10,
+   "pen": 0,
    "why": [
-    "68% of trades are buys (1h)"
+    "paid DexScreener boosts"
    ],
-   "warn": [
-    "already ran 137x since launch (from $0.00000282): the big move happened"
-   ],
+   "warn": [],
    "ment": {
     "biz": 0,
     "reddit": 0,
@@ -4564,29 +4579,121 @@
    "culture": null,
    "cg_rank": null,
    "on_cb": null,
-   "sec": null,
+   "sec": {
+    "by": "GoPlus",
+    "bad": [],
+    "warn": [],
+    "verdict": "pass",
+    "t": 1796005715.4820046
+   },
    "src": {
-    "radar": 1
+    "dex_boost": 1,
+    "dex_boost_top": 1
    },
    "links": [
-    "https://www.montraindex.com/",
-    "https://x.com/Montra10Index"
+    "https://xrp1000.fun/",
+    "https://x.com/xrp1000_fun",
+    "https://t.me/XRP1000_FUN"
+   ],
+   "desc": "XRP1000 is a cross-chain launchpad for XRP Ledger and Solana, built around the XRP to $1000 vision. Developed by the world's highest IQ record holder @yhbryankimiq",
+   "score_6h": null,
+   "copy_note": null,
+   "base": null,
+   "pair_addr": "56YZtoeD2FaFuAkuP6pcYTvYW6quUCNGJERPcr9JXvFY",
+   "base_pair": "56YZtoeD2FaFuAkuP6pcYTvYW6quUCNGJERPcr9JXvFY"
+  },
+  {
+   "key": "solana:8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump",
+   "symbol": "WOJAK",
+   "name": "Wojak",
+   "chain": "solana",
+   "address": "8J69rbLTzWWgUJziFY8jeu5tDwEPBwUz4pKBMr5rpump",
+   "pair_url": "https://dexscreener.com/solana/fdry5i5kuadz1ik8gps26qjj9rw9mpufxmeggc2hnsp7",
+   "price": 0.001324,
+   "mcap": 1323820.0,
+   "liq": 238658.68,
+   "vol": {
+    "m5": 61.59,
+    "h1": 5295.76,
+    "h6": 40897.54,
+    "h24": 1459254.52
+   },
+   "chg": {
+    "m5": -0.17,
+    "h1": -1.8,
+    "h6": -4.02,
+    "h24": 42.33
+   },
+   "txns": {
+    "m5": [
+     3,
+     8
+    ],
+    "h1": [
+     72,
+     63
+    ],
+    "h6": [
+     524,
+     588
+    ],
+    "h24": [
+     12203,
+     10831
+    ]
+   },
+   "created": 1762202489.0,
+   "score": 20,
+   "pts": {
+    "momentum": 0.0,
+    "buyers": 1.3,
+    "chatter": 3,
+    "narrative": 0,
+    "room": 10,
+    "liquidity": 6
+   },
+   "pen": 0,
+   "why": [
+    "trending on GeckoTerminal"
+   ],
+   "warn": [],
+   "ment": {
+    "biz": 0,
+    "reddit": 0,
+    "news": 0,
+    "w": 0.0,
+    "heads": [],
+    "n": 0
+   },
+   "themes": [],
+   "metas": [],
+   "culture": null,
+   "cg_rank": null,
+   "on_cb": null,
+   "sec": {
+    "by": "RugCheck",
+    "bad": [],
+    "warn": [],
+    "score": 1,
+    "lp_locked": 82.77302910077825,
+    "verdict": "pass",
+    "t": 1796027323.7478378
+   },
+   "src": {
+    "gt_trending": 1
+   },
+   "links": [
+    "https://wojak.fun/",
+    "https://knowyourmeme.com/memes/wojak",
+    "https://x.com/wojakonx",
+    "https://t.me/Wojak8J69"
    ],
    "desc": null,
    "score_6h": null,
    "copy_note": null,
-   "base": {
-    "t": 1796030014.5760295,
-    "low": 2.8232425840703696e-06,
-    "high_after": 0.00034935360198918696,
-    "hours": 55,
-    "last": 0.000382434824012086,
-    "first_t": 1795834800,
-    "ran_x": 136.97016408787687,
-    "now_x": 136.97016408787687
-   },
-   "pair_addr": "0xc14ad6da01e39123631472a905943cadc2783afda6915724a543706c79d3212d",
-   "base_pair": "0xc14ad6da01e39123631472a905943cadc2783afda6915724a543706c79d3212d"
+   "base": null,
+   "pair_addr": "FDrY5i5kuadZ1ik8gPS26qjj9Rw9mpufXMegGC2HNSP7",
+   "base_pair": "FDrY5i5kuadZ1ik8gPS26qjj9Rw9mpufXMegGC2HNSP7"
   },
   {
    "key": "solana:33jENUQnjoitkMFpvNJcSHyLAHFWJuHwT6E3E8CNpump",
@@ -4595,44 +4702,44 @@
    "chain": "solana",
    "address": "33jENUQnjoitkMFpvNJcSHyLAHFWJuHwT6E3E8CNpump",
    "pair_url": "https://dexscreener.com/solana/6iep3egqksbzwgzmbcyajtivtvykcgl9bnpbewlr8agq",
-   "price": 0.0007922,
-   "mcap": 782095.0,
-   "liq": 105874.63,
+   "price": 0.0007906,
+   "mcap": 780533.0,
+   "liq": 105768.55,
    "vol": {
-    "m5": 422.73,
-    "h1": 1720.92,
-    "h6": 43206.56,
-    "h24": 97177.01
+    "m5": 484.92,
+    "h1": 1354.22,
+    "h6": 43318.26,
+    "h24": 97288.91
    },
    "chg": {
-    "m5": 2.48,
-    "h1": 2.08,
-    "h6": 15.36,
-    "h24": 32.66
+    "m5": 2.08,
+    "h1": 0.06,
+    "h6": 14.93,
+    "h24": 31.51
    },
    "txns": {
     "m5": [
      4,
-     0
+     1
     ],
     "h1": [
-     34,
-     26
+     28,
+     27
     ],
     "h6": [
-     1773,
-     912
+     1760,
+     907
     ],
     "h24": [
-     7308,
-     3908
+     7309,
+     3909
     ]
    },
    "created": 1791725588.0,
    "score": 20,
    "pts": {
-    "momentum": 3.4,
-    "buyers": 5.9,
+    "momentum": 3.0,
+    "buyers": 5.6,
     "chatter": 3,
     "narrative": 0,
     "room": 12,
@@ -4640,10 +4747,11 @@
    },
    "pen": 10,
    "why": [
+    "27 unique buyers vs 18 sellers (1h)",
     "trending on GeckoTerminal"
    ],
    "warn": [
-    "barely trading ($1.7k in the last hour)"
+    "barely trading ($1.4k in the last hour)"
    ],
    "ment": {
     "biz": 0,
@@ -4686,196 +4794,6 @@
    "base_pair": "6iep3EgqksbZwgzMBCyAJtiVtVYkCgL9BnPBEwLR8AGQ"
   },
   {
-   "key": "solana:2AQ7ykqNQPHVi9nSwqM9LoykWT1grFmxrzNAbwiSxmiZ",
-   "symbol": "PEPE",
-   "name": "Justice for Pepe",
-   "chain": "solana",
-   "address": "2AQ7ykqNQPHVi9nSwqM9LoykWT1grFmxrzNAbwiSxmiZ",
-   "pair_url": "https://dexscreener.com/solana/8mzzsyaf2ujzcvizeyxlwmewnbbtcgvuqw5mqp8jusuw",
-   "price": 9.266e-05,
-   "mcap": 92665.0,
-   "liq": 153807.68,
-   "vol": {
-    "m5": 542523.99,
-    "h1": 6797669.87,
-    "h6": 6797669.87,
-    "h24": 6797669.87
-   },
-   "chg": {
-    "m5": 1.7,
-    "h1": 81.86,
-    "h6": 81.86,
-    "h24": 81.86
-   },
-   "txns": {
-    "m5": [
-     681,
-     332
-    ],
-    "h1": [
-     8052,
-     4184
-    ],
-    "h6": [
-     8052,
-     4184
-    ],
-    "h24": [
-     8052,
-     4184
-    ]
-   },
-   "created": 1796028768.0,
-   "score": 19,
-   "pts": {
-    "momentum": 11,
-    "buyers": 11.5,
-    "chatter": 3,
-    "narrative": 0,
-    "room": 6,
-    "liquidity": 4
-   },
-   "pen": 16,
-   "why": [
-    "66% of trades are buys (1h)",
-    "2020 unique buyers vs 27 sellers (1h)",
-    "trending on GeckoTerminal"
-   ],
-   "warn": [
-    "launched under an hour ago (most rugs happen here)",
-    "Large Amount of LP Unlocked (100.00%)"
-   ],
-   "ment": {
-    "biz": 0,
-    "reddit": 0,
-    "news": 0,
-    "w": 0.0,
-    "heads": [],
-    "n": 0
-   },
-   "themes": [
-    "animals"
-   ],
-   "metas": [],
-   "culture": null,
-   "cg_rank": null,
-   "on_cb": null,
-   "sec": {
-    "by": "RugCheck",
-    "bad": [],
-    "warn": [
-     "Large Amount of LP Unlocked (100.00%)"
-    ],
-    "score": 52,
-    "lp_locked": 3.817441177393181e-10,
-    "verdict": "caution",
-    "t": 1796030014.5760295
-   },
-   "src": {
-    "gt_trending": 1
-   },
-   "links": [],
-   "desc": null,
-   "score_6h": null,
-   "copy_note": null,
-   "base": null,
-   "pair_addr": "8mZZSyaF2uJzcVizeYxLwmEWNBbTcGvuqW5Mqp8JUSUw",
-   "base_pair": "8mZZSyaF2uJzcVizeYxLwmEWNBbTcGvuqW5Mqp8JUSUw"
-  },
-  {
-   "key": "robinhood:0xc599ed12ce5cb9cbe54c03557da5df22bbff1873",
-   "symbol": "MoonBoy",
-   "name": "MoonBoy",
-   "chain": "robinhood",
-   "address": "0xc599ed12ce5cb9cbe54c03557da5df22bbff1873",
-   "pair_url": "https://dexscreener.com/robinhood/0x3345118deef092ddd3d324fb2006d72d797aae07d3a848a1b1d31d71fdca883e",
-   "price": 0.008777,
-   "mcap": 8777192.0,
-   "liq": 239255.35,
-   "vol": {
-    "m5": 26214.32,
-    "h1": 390011.17,
-    "h6": 688284.02,
-    "h24": 5561840.07
-   },
-   "chg": {
-    "m5": 4.53,
-    "h1": -12.79,
-    "h6": -31.47,
-    "h24": 102.0
-   },
-   "txns": {
-    "m5": [
-     13,
-     4
-    ],
-    "h1": [
-     193,
-     62
-    ],
-    "h6": [
-     338,
-     104
-    ],
-    "h24": [
-     2945,
-     991
-    ]
-   },
-   "created": 1795885481.0,
-   "score": 19,
-   "pts": {
-    "momentum": 3.0,
-    "buyers": 12,
-    "chatter": 3,
-    "narrative": 0,
-    "room": 10,
-    "liquidity": 4
-   },
-   "pen": 13,
-   "why": [
-    "76% of trades are buys (1h)",
-    "173 unique buyers vs 57 sellers (1h)",
-    "trending on GeckoTerminal"
-   ],
-   "warn": [
-    "liquidity under 3% of market cap",
-    "2 other coins use this name; this is NOT the oldest: check the contract"
-   ],
-   "ment": {
-    "biz": 0,
-    "reddit": 0,
-    "news": 0,
-    "w": 0.0,
-    "heads": [],
-    "n": 0
-   },
-   "themes": [
-    "robinhood"
-   ],
-   "metas": [],
-   "culture": null,
-   "cg_rank": null,
-   "on_cb": null,
-   "sec": {
-    "by": "GoPlus",
-    "bad": [],
-    "warn": [],
-    "verdict": "pass",
-    "t": 1796030014.5760295
-   },
-   "src": {
-    "gt_trending": 2
-   },
-   "links": [],
-   "desc": null,
-   "score_6h": null,
-   "copy_note": "2 other coins use this name; this is NOT the oldest: check the contract",
-   "base": null,
-   "pair_addr": "0x3345118deef092ddd3d324fb2006d72d797aae07d3a848a1b1d31d71fdca883e",
-   "base_pair": "0x3345118deef092ddd3d324fb2006d72d797aae07d3a848a1b1d31d71fdca883e"
-  },
-  {
    "key": "bsc:0x6894cde390a3f51155ea41ed24a33a4827d3063d",
    "symbol": "CAT",
    "name": "Simons Cat",
@@ -4883,43 +4801,43 @@
    "address": "0x6894CDe390a3f51155ea41Ed24a33A4827d3063D",
    "pair_url": "https://dexscreener.com/bsc/0x6df9adc1837bf37e0b1b943d59a7e50d9678c81b",
    "price": 1.372e-06,
-   "mcap": 10299904.0,
-   "liq": 3953349.69,
+   "mcap": 10296730.0,
+   "liq": 3952633.52,
    "vol": {
-    "m5": 8968.6,
-    "h1": 49541.77,
-    "h6": 470188.70999999996,
-    "h24": 564265.61
+    "m5": 3607.38,
+    "h1": 45796.89,
+    "h6": 470337.74,
+    "h24": 564570.03
    },
    "chg": {
-    "m5": 0.13,
-    "h1": -0.03,
-    "h6": 4.97,
-    "h24": 8.99
+    "m5": -0.41,
+    "h1": 0.42,
+    "h6": 4.94,
+    "h24": 9.17
    },
    "txns": {
     "m5": [
-     36,
-     35
+     4,
+     22
     ],
     "h1": [
-     246,
-     184
+     236,
+     168
     ],
     "h6": [
-     2025,
-     1885
+     2022,
+     1887
     ],
     "h24": [
-     2851,
-     2596
+     2850,
+     2599
     ]
    },
    "created": 1724335961.0,
    "score": 19,
    "pts": {
-    "momentum": 7.3,
-    "buyers": 3.2,
+    "momentum": 7.8,
+    "buyers": 3.7,
     "chatter": 0,
     "narrative": 1,
     "room": 7,
@@ -4927,8 +4845,7 @@
    },
    "pen": 6,
    "why": [
-    "volume 2.1x its normal pace (but price falling)",
-    "still accelerating (last 5 min)",
+    "volume 1.9x its normal pace",
     "in hot DexScreener narrative 'Cat'"
    ],
    "warn": [
@@ -4948,7 +4865,7 @@
    "metas": [
     [
      "Cat",
-     3.362613992079657
+     3.539370670305125
     ]
    ],
    "culture": null,
@@ -4986,44 +4903,44 @@
    "chain": "base",
    "address": "0x9eadbe35f3ee3bf3e28180070c429298a1b02f93",
    "pair_url": "https://dexscreener.com/base/0xbe4c36b9542610df83ca690c8b5bc53bbbc5d542",
-   "price": 0.01591,
-   "mcap": 2094693.0,
-   "liq": 93990.32,
+   "price": 0.01592,
+   "mcap": 2095740.0,
+   "liq": 94027.57,
    "vol": {
-    "m5": 656.88,
-    "h1": 17971.6,
-    "h6": 54633.7,
-    "h24": 161343.34
+    "m5": 881.11,
+    "h1": 18113.38,
+    "h6": 55230.6,
+    "h24": 161568.34
    },
    "chg": {
-    "m5": 0.0,
-    "h1": -4.46,
-    "h6": -6.89,
-    "h24": -5.52
+    "m5": 0.05,
+    "h1": -4.41,
+    "h6": -6.84,
+    "h24": -5.7
    },
    "txns": {
     "m5": [
-     5,
+     6,
      4
     ],
     "h1": [
-     84,
+     85,
      65
     ],
     "h6": [
-     371,
-     352
+     375,
+     355
     ],
     "h24": [
-     1164,
-     1054
+     1166,
+     1055
     ]
    },
    "created": null,
    "score": 19,
    "pts": {
     "momentum": 4.1,
-    "buyers": 2.8,
+    "buyers": 2.9,
     "chatter": 0,
     "narrative": 0,
     "room": 10,
@@ -5069,43 +4986,43 @@
    "chain": "solana",
    "address": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
    "pair_url": "https://dexscreener.com/solana/ho1asg6wgh1ffxdehrk2f4ggt1hoxo9s5jclmdqeyebz",
-   "price": 0.005156,
-   "mcap": 4851227.0,
-   "liq": 287701.26,
+   "price": 0.005165,
+   "mcap": 4859852.0,
+   "liq": 287958.47,
    "vol": {
-    "m5": 224.38,
-    "h1": 16170.03,
-    "h6": 74312.53,
-    "h24": 589315.6
+    "m5": 513.28,
+    "h1": 13493.21,
+    "h6": 74376.22,
+    "h24": 589666.9
    },
    "chg": {
-    "m5": 1.02,
-    "h1": 1.29,
-    "h6": 0.47,
-    "h24": -15.47
+    "m5": -0.16,
+    "h1": 1.04,
+    "h6": 0.22,
+    "h24": -15.32
    },
    "txns": {
     "m5": [
-     6,
-     1
+     4,
+     3
     ],
     "h1": [
-     83,
-     142
+     82,
+     121
     ],
     "h6": [
      531,
-     706
+     701
     ],
     "h24": [
-     3729,
-     3594
+     3726,
+     3593
     ]
    },
    "created": 1792946594.0,
    "score": 19,
    "pts": {
-    "momentum": 0.3,
+    "momentum": 0.2,
     "buyers": 0,
     "chatter": 3,
     "narrative": 0,
@@ -5161,37 +5078,37 @@
    "chain": "robinhood",
    "address": "0x18e674231a58c239dc7daedcffe15ec3a24cff5c",
    "pair_url": "https://dexscreener.com/robinhood/0x590dcb6a87828bf688b48089a62239b693378f1fb64d2286e6a399ed8c005fdf",
-   "price": 0.00895,
-   "mcap": 8885750.0,
-   "liq": 625895.73,
+   "price": 0.008949,
+   "mcap": 8884617.0,
+   "liq": 625232.53,
    "vol": {
-    "m5": 950.27,
-    "h1": 9824.05,
-    "h6": 50461.5,
-    "h24": 299283.42
+    "m5": 727.48,
+    "h1": 10205.18,
+    "h6": 50867.64,
+    "h24": 298917.26
    },
    "chg": {
-    "m5": 0.52,
-    "h1": 2.29,
-    "h6": 5.4,
-    "h24": 12.28
+    "m5": 0.06,
+    "h1": 2.25,
+    "h6": 5.39,
+    "h24": 12.4
    },
    "txns": {
     "m5": [
-     8,
-     6
+     3,
+     8
     ],
     "h1": [
-     21,
-     43
+     22,
+     48
     ],
     "h6": [
-     113,
-     162
+     115,
+     167
     ],
     "h24": [
-     583,
-     739
+     584,
+     741
     ]
    },
    "created": 1785990057.0,
@@ -5248,58 +5165,58 @@
    "base_pair": "0x590dcb6a87828bf688b48089a62239b693378f1fb64d2286e6a399ed8c005fdf"
   },
   {
-   "key": "solana:BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
-   "symbol": "XRP1000",
-   "name": "XRP1000",
-   "chain": "solana",
-   "address": "BeE2fepAq5JrovCruxGXQd5aHfbPFtk1JKS4a1M9pump",
-   "pair_url": "https://dexscreener.com/solana/56yztoed2fafuakup6pcytvyw6quucngjerpcr9jxvfy",
-   "price": 0.000192,
-   "mcap": 192029.0,
-   "liq": 31244.9,
+   "key": "robinhood:0xedbf91223639800bcd5756815caf908df3b890be",
+   "symbol": "PRIORS",
+   "name": "Priors Agents",
+   "chain": "robinhood",
+   "address": "0xeDBf91223639800BCd5756815CAf908Df3b890bE",
+   "pair_url": "https://dexscreener.com/robinhood/0xff7b3bd2db34d9ed8160e6dedf1d448777abaa1fa6fc8a31144930a1a656fd92",
+   "price": 0.002027,
+   "mcap": 2027128.0,
+   "liq": 284671.79,
    "vol": {
-    "m5": 297.64,
-    "h1": 9316.38,
-    "h6": 46215.43,
-    "h24": 255963.64
+    "m5": 1.44,
+    "h1": 7026.57,
+    "h6": 24505.26,
+    "h24": 118036.0
    },
    "chg": {
-    "m5": 1.88,
-    "h1": 4.04,
-    "h6": -8.46,
-    "h24": 63.02
+    "m5": 0.0,
+    "h1": 3.82,
+    "h6": -1.88,
+    "h24": -4.07
    },
    "txns": {
     "m5": [
-     10,
-     12
+     1,
+     0
     ],
     "h1": [
-     209,
-     177
+     14,
+     20
     ],
     "h6": [
-     1237,
-     1088
+     66,
+     60
     ],
     "h24": [
-     6146,
-     5350
+     326,
+     254
     ]
    },
-   "created": 1795895473.0,
+   "created": 1789845669.0,
    "score": 19,
    "pts": {
-    "momentum": 0.8,
-    "buyers": 2.3,
-    "chatter": 2,
-    "narrative": 0,
-    "room": 12,
-    "liquidity": 2
+    "momentum": 1.9,
+    "buyers": 0.5,
+    "chatter": 0,
+    "narrative": 1,
+    "room": 10,
+    "liquidity": 6
    },
    "pen": 0,
    "why": [
-    "paid DexScreener boosts"
+    "in hot DexScreener narrative 'x402'"
    ],
    "warn": [],
    "ment": {
@@ -5310,8 +5227,16 @@
     "heads": [],
     "n": 0
    },
-   "themes": [],
-   "metas": [],
+   "themes": [
+    "ai",
+    "robinhood"
+   ],
+   "metas": [
+    [
+     "x402",
+     1.6767944288337826
+    ]
+   ],
    "culture": null,
    "cg_rank": null,
    "on_cb": null,
@@ -5320,23 +5245,21 @@
     "bad": [],
     "warn": [],
     "verdict": "pass",
-    "t": 1796005715.4820046
+    "t": 1796025500.0219393
    },
    "src": {
-    "dex_boost": 1,
-    "dex_boost_top": 1
+    "dex_meta": 1
    },
    "links": [
-    "https://xrp1000.fun/",
-    "https://x.com/xrp1000_fun",
-    "https://t.me/XRP1000_FUN"
+    "https://priors.trade/",
+    "https://x.com/priors_trade"
    ],
-   "desc": "XRP1000 is a cross-chain launchpad for XRP Ledger and Solana, built around the XRP to $1000 vision. Developed by the world's highest IQ record holder @yhbryankimiq",
+   "desc": null,
    "score_6h": null,
    "copy_note": null,
    "base": null,
-   "pair_addr": "56YZtoeD2FaFuAkuP6pcYTvYW6quUCNGJERPcr9JXvFY",
-   "base_pair": "56YZtoeD2FaFuAkuP6pcYTvYW6quUCNGJERPcr9JXvFY"
+   "pair_addr": "0xff7b3bd2db34d9ed8160e6dedf1d448777abaa1fa6fc8a31144930a1a656fd92",
+   "base_pair": "0xff7b3bd2db34d9ed8160e6dedf1d448777abaa1fa6fc8a31144930a1a656fd92"
   },
   {
    "key": "solana:4uA8HhXaoi9AAPa6QWWsSX9AaAsdmssLJQBfNYEXZKXZ",
@@ -5345,44 +5268,44 @@
    "chain": "solana",
    "address": "4uA8HhXaoi9AAPa6QWWsSX9AaAsdmssLJQBfNYEXZKXZ",
    "pair_url": "https://dexscreener.com/solana/duwtjpmrzge9p45uv1bh7vay1sdxxrhutoawfgh2vegy",
-   "price": 0.0001499,
-   "mcap": 149692.0,
-   "liq": 35904.91,
+   "price": 0.0001507,
+   "mcap": 150500.0,
+   "liq": 36013.02,
    "vol": {
-    "m5": 796.68,
-    "h1": 7076.47,
-    "h6": 135500.56,
-    "h24": 1633507.42
+    "m5": 924.58,
+    "h1": 7003.05,
+    "h6": 134891.14,
+    "h24": 1634252.17
    },
    "chg": {
-    "m5": -3.35,
-    "h1": -8.95,
-    "h6": -32.07,
-    "h24": 231.0
+    "m5": -1.15,
+    "h1": -8.05,
+    "h6": -24.95,
+    "h24": 233.0
    },
    "txns": {
     "m5": [
-     8,
-     6
+     17,
+     11
     ],
     "h1": [
-     123,
-     78
+     125,
+     82
     ],
     "h6": [
-     1457,
-     1213
+     1455,
+     1204
     ],
     "h24": [
-     21172,
-     16623
+     21187,
+     16632
     ]
    },
    "created": 1795975654.0,
    "score": 19,
    "pts": {
     "momentum": 0.0,
-    "buyers": 5.4,
+    "buyers": 5.1,
     "chatter": 0,
     "narrative": 0,
     "room": 12,
@@ -5390,7 +5313,7 @@
    },
    "pen": 0,
    "why": [
-    "61% of trades are buys (1h)"
+    "60% of trades are buys (1h)"
    ],
    "warn": [
     "1 other coin use this name; this is the oldest one"
@@ -5429,189 +5352,6 @@
    "base_pair": "DUwtJPMrZge9p45uV1bh7VaY1sdxxrhuToawFGH2VEgy"
   },
   {
-   "key": "robinhood:0xedbf91223639800bcd5756815caf908df3b890be",
-   "symbol": "PRIORS",
-   "name": "Priors Agents",
-   "chain": "robinhood",
-   "address": "0xeDBf91223639800BCd5756815CAf908Df3b890bE",
-   "pair_url": "https://dexscreener.com/robinhood/0xff7b3bd2db34d9ed8160e6dedf1d448777abaa1fa6fc8a31144930a1a656fd92",
-   "price": 0.002027,
-   "mcap": 2027027.0,
-   "liq": 284660.48,
-   "vol": {
-    "m5": 309.45,
-    "h1": 7025.12,
-    "h6": 24503.82,
-    "h24": 118034.56
-   },
-   "chg": {
-    "m5": 0.0,
-    "h1": 3.82,
-    "h6": -1.89,
-    "h24": -4.08
-   },
-   "txns": {
-    "m5": [
-     0,
-     1
-    ],
-    "h1": [
-     13,
-     20
-    ],
-    "h6": [
-     65,
-     60
-    ],
-    "h24": [
-     325,
-     254
-    ]
-   },
-   "created": 1789845669.0,
-   "score": 19,
-   "pts": {
-    "momentum": 1.9,
-    "buyers": 0.4,
-    "chatter": 0,
-    "narrative": 1,
-    "room": 10,
-    "liquidity": 6
-   },
-   "pen": 0,
-   "why": [
-    "in hot DexScreener narrative 'x402'"
-   ],
-   "warn": [],
-   "ment": {
-    "biz": 0,
-    "reddit": 0,
-    "news": 0,
-    "w": 0.0,
-    "heads": [],
-    "n": 0
-   },
-   "themes": [
-    "robinhood",
-    "ai"
-   ],
-   "metas": [
-    [
-     "x402",
-     1.8512838468120547
-    ]
-   ],
-   "culture": null,
-   "cg_rank": null,
-   "on_cb": null,
-   "sec": {
-    "by": "GoPlus",
-    "bad": [],
-    "warn": [],
-    "verdict": "pass",
-    "t": 1796025500.0219393
-   },
-   "src": {
-    "dex_meta": 1
-   },
-   "links": [
-    "https://priors.trade/",
-    "https://x.com/priors_trade"
-   ],
-   "desc": null,
-   "score_6h": null,
-   "copy_note": null,
-   "base": null,
-   "pair_addr": "0xff7b3bd2db34d9ed8160e6dedf1d448777abaa1fa6fc8a31144930a1a656fd92",
-   "base_pair": "0xff7b3bd2db34d9ed8160e6dedf1d448777abaa1fa6fc8a31144930a1a656fd92"
-  },
-  {
-   "key": "solana:63jDWWFwp25ChLvsofbVRMprRbhiXuWoWVxrwFfypump",
-   "symbol": "DEXDATA",
-   "name": "DexData.org",
-   "chain": "solana",
-   "address": "63jDWWFwp25ChLvsofbVRMprRbhiXuWoWVxrwFfypump",
-   "pair_url": "https://dexscreener.com/solana/6h2yptq4caxcujmyr6b6mkdmlqtzulkzuh25at4thrbz",
-   "price": 0.0001413,
-   "mcap": 141062.0,
-   "liq": 29063.59,
-   "vol": {
-    "m5": 244.08,
-    "h1": 6988.75,
-    "h6": 24884.74,
-    "h24": 133541.73
-   },
-   "chg": {
-    "m5": 0.23,
-    "h1": 19.2,
-    "h6": -0.19,
-    "h24": -35.89
-   },
-   "txns": {
-    "m5": [
-     4,
-     3
-    ],
-    "h1": [
-     106,
-     156
-    ],
-    "h6": [
-     422,
-     409
-    ],
-    "h24": [
-     1871,
-     1989
-    ]
-   },
-   "created": 1795728307.0,
-   "score": 19,
-   "pts": {
-    "momentum": 4.6,
-    "buyers": 0.2,
-    "chatter": 0,
-    "narrative": 0,
-    "room": 12,
-    "liquidity": 2
-   },
-   "pen": 0,
-   "why": [],
-   "warn": [],
-   "ment": {
-    "biz": 0,
-    "reddit": 0,
-    "news": 0,
-    "w": 0.0,
-    "heads": [],
-    "n": 0
-   },
-   "themes": [],
-   "metas": [],
-   "culture": null,
-   "cg_rank": null,
-   "on_cb": null,
-   "sec": {
-    "by": "RugCheck",
-    "bad": [],
-    "warn": [],
-    "score": 1,
-    "lp_locked": 99.69561520192075,
-    "verdict": "pass",
-    "t": 1796030014.5760295
-   },
-   "src": {
-    "radar": 1
-   },
-   "links": [],
-   "desc": null,
-   "score_6h": null,
-   "copy_note": null,
-   "base": null,
-   "pair_addr": "6h2yPTQ4CaXcUjMYr6B6MkDmLqTzuLkZuh25aT4thrbZ",
-   "base_pair": "6h2yPTQ4CaXcUjMYr6B6MkDmLqTzuLkZuh25aT4thrbZ"
-  },
-  {
    "key": "robinhood:0x0e0d2c89a5a019fe1cf762e5e33187631dacc21b",
    "symbol": "CHUMP",
    "name": "Chump Coin",
@@ -5622,24 +5362,24 @@
    "mcap": 361176.0,
    "liq": 102690.55,
    "vol": {
-    "m5": 42.64,
-    "h1": 6391.98,
+    "m5": 25.79,
+    "h1": 6386.08,
     "h6": 45228.24,
-    "h24": 374953.96
+    "h24": 374751.49
    },
    "chg": {
-    "m5": 0.02,
-    "h1": -2.23,
+    "m5": -0.06,
+    "h1": -2.24,
     "h6": 2.57,
-    "h24": 6.63
+    "h24": 5.93
    },
    "txns": {
     "m5": [
-     2,
-     2
+     1,
+     1
     ],
     "h1": [
-     18,
+     17,
      20
     ],
     "h6": [
@@ -5647,8 +5387,8 @@
      88
     ],
     "h24": [
-     875,
-     800
+     874,
+     799
     ]
    },
    "created": 1785462271.0,
@@ -5705,43 +5445,232 @@
    "base_pair": "0x714442e9A611f8561A7dF108D6d925132937cFb8"
   },
   {
+   "key": "solana:B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+   "symbol": "FIONA",
+   "name": "Fiona the Hippo",
+   "chain": "solana",
+   "address": "B34nXKzCgsJb9ChLuSHPRpXLE3WFSWyeT8Cqkzzmpump",
+   "pair_url": "https://dexscreener.com/solana/djbltx1hrgzzrjgj7cwtx6sn3d7tbliytkgwombuwtvb",
+   "price": 0.000456,
+   "mcap": 448753.0,
+   "liq": 77811.94,
+   "vol": {
+    "m5": 157.93,
+    "h1": 5870.12,
+    "h6": 95770.66,
+    "h24": 464167.29
+   },
+   "chg": {
+    "m5": -2.43,
+    "h1": -1.63,
+    "h6": -13.45,
+    "h24": -40.08
+   },
+   "txns": {
+    "m5": [
+     1,
+     4
+    ],
+    "h1": [
+     102,
+     65
+    ],
+    "h6": [
+     4504,
+     1721
+    ],
+    "h24": [
+     7524,
+     4532
+    ]
+   },
+   "created": 1795121609.0,
+   "score": 19,
+   "pts": {
+    "momentum": 0.0,
+    "buyers": 10.4,
+    "chatter": 3,
+    "narrative": 0,
+    "room": 12,
+    "liquidity": 4
+   },
+   "pen": 10,
+   "why": [
+    "61% of trades are buys (1h)",
+    "71 unique buyers vs 46 sellers (1h)",
+    "trending on GeckoTerminal"
+   ],
+   "warn": [
+    "already ran 131x since launch (from $0.0000315): the big move happened"
+   ],
+   "ment": {
+    "biz": 0,
+    "reddit": 0,
+    "news": 0,
+    "w": 0.0,
+    "heads": [],
+    "n": 0
+   },
+   "themes": [
+    "animals"
+   ],
+   "metas": [],
+   "culture": null,
+   "cg_rank": null,
+   "on_cb": null,
+   "sec": {
+    "by": "",
+    "bad": [],
+    "warn": [],
+    "verdict": "unchecked",
+    "t": 1796011042.4745505
+   },
+   "src": {
+    "gt_trending": 2
+   },
+   "links": [
+    "https://x.com/FionaHippoOG"
+   ],
+   "desc": null,
+   "score_6h": null,
+   "copy_note": null,
+   "base": {
+    "t": 1796013811.6840498,
+    "low": 3.1531488844313634e-05,
+    "high_after": 0.004122818096349989,
+    "hours": 249,
+    "last": 0.0004654178186311046,
+    "first_t": 1795118400,
+    "ran_x": 130.7524080675783,
+    "now_x": 14.461733863931856
+   },
+   "pair_addr": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB",
+   "base_pair": "DjbLtX1HRGZZrJgJ7CwTX6SN3D7tBLiytkGwomBUwTVB"
+  },
+  {
+   "key": "bsc:0x13920fe6467e9e3c852b8d365a036c995f0f7777",
+   "symbol": "GM",
+   "name": "GREEN MORNING",
+   "chain": "bsc",
+   "address": "0x13920fe6467e9e3c852b8d365a036c995f0f7777",
+   "pair_url": "https://dexscreener.com/bsc/0xfd55be774ea18067bd06a6aed49fb1cc4ad966e9",
+   "price": 0.001468,
+   "mcap": 1468221.0,
+   "liq": 149759.95,
+   "vol": {
+    "m5": 0.0,
+    "h1": 5295.2,
+    "h6": 66390.84,
+    "h24": 139766.52
+   },
+   "chg": {
+    "m5": 0.0,
+    "h1": -0.77,
+    "h6": 7.18,
+    "h24": 22.97
+   },
+   "txns": {
+    "m5": [
+     0,
+     0
+    ],
+    "h1": [
+     23,
+     17
+    ],
+    "h6": [
+     196,
+     209
+    ],
+    "h24": [
+     474,
+     511
+    ]
+   },
+   "created": 1790711844.0,
+   "score": 19,
+   "pts": {
+    "momentum": 0.0,
+    "buyers": 3.0,
+    "chatter": 0,
+    "narrative": 0,
+    "room": 10,
+    "liquidity": 6
+   },
+   "pen": 0,
+   "why": [],
+   "warn": [],
+   "ment": {
+    "biz": 0,
+    "reddit": 0,
+    "news": 0,
+    "w": 0.0,
+    "heads": [],
+    "n": 0
+   },
+   "themes": [],
+   "metas": [],
+   "culture": null,
+   "cg_rank": null,
+   "on_cb": null,
+   "sec": {
+    "by": "GoPlus",
+    "bad": [],
+    "warn": [],
+    "verdict": "pass",
+    "t": 1796011042.4745505
+   },
+   "src": {
+    "radar": 1
+   },
+   "links": [
+    "https://x.com/cz_binance/status/2105024133566468288"
+   ],
+   "desc": null,
+   "score_6h": null,
+   "copy_note": null,
+   "base": null,
+   "pair_addr": "0xfd55bE774Ea18067bD06A6AeD49fb1cC4Ad966e9",
+   "base_pair": "0xfd55bE774Ea18067bD06A6AeD49fb1cC4Ad966e9"
+  },
+  {
    "key": "solana:VAYMVikuYQpWz5sXCeCsQDeho2QcGqDSNq9rhCspump",
    "symbol": "JESTER",
    "name": "JESTER",
    "chain": "solana",
    "address": "VAYMVikuYQpWz5sXCeCsQDeho2QcGqDSNq9rhCspump",
    "pair_url": "https://dexscreener.com/solana/ejhur4fvts85xqwskjuaoaubmavccedxutuppze9guen",
-   "price": 0.0006197,
-   "mcap": 610897.0,
-   "liq": 59466.77,
+   "price": 0.0006235,
+   "mcap": 614621.0,
+   "liq": 59651.79,
    "vol": {
-    "m5": 345.96,
-    "h1": 5142.79,
-    "h6": 44323.19,
-    "h24": 265519.91
+    "m5": 206.93,
+    "h1": 5147.41,
+    "h6": 44264.7,
+    "h24": 265457.18
    },
    "chg": {
-    "m5": 0.0,
-    "h1": -4.16,
-    "h6": 10.13,
-    "h24": -74.97
+    "m5": 1.73,
+    "h1": -3.15,
+    "h6": 11.55,
+    "h24": -74.85
    },
    "txns": {
     "m5": [
      3,
-     5
+     3
     ],
     "h1": [
      56,
-     102
+     97
     ],
     "h6": [
      409,
-     997
+     982
     ],
     "h24": [
-     1276,
-     2131
+     1277,
+     2130
     ]
    },
    "created": 1794926475.0,
@@ -5792,50 +5721,147 @@
    "base_pair": "EJHur4FVts85xqWskjUAoaUBMAvccEDXUTUpPZe9gUEn"
   },
   {
+   "key": "solana:EJAxERvKU4kEVXn3NarjvRtgaMaJyP9ZuMeKA7JJpump",
+   "symbol": "CHOO",
+   "name": "Choo Choo",
+   "chain": "solana",
+   "address": "EJAxERvKU4kEVXn3NarjvRtgaMaJyP9ZuMeKA7JJpump",
+   "pair_url": "https://dexscreener.com/solana/3ung5b7czbspnmjfrzzznyqvpk8q3lerr6baynfohdfz",
+   "price": 0.0004197,
+   "mcap": 414960.0,
+   "liq": 63259.8,
+   "vol": {
+    "m5": 208.91,
+    "h1": 3378.9,
+    "h6": 25431.85,
+    "h24": 74108.82
+   },
+   "chg": {
+    "m5": 0.56,
+    "h1": -6.0,
+    "h6": -3.07,
+    "h24": 6.46
+   },
+   "txns": {
+    "m5": [
+     4,
+     1
+    ],
+    "h1": [
+     34,
+     21
+    ],
+    "h6": [
+     236,
+     149
+    ],
+    "h24": [
+     908,
+     555
+    ]
+   },
+   "created": 1792608585.0,
+   "score": 19,
+   "pts": {
+    "momentum": 0.1,
+    "buyers": 7.0,
+    "chatter": 6.0,
+    "narrative": 0,
+    "room": 12,
+    "liquidity": 4
+   },
+   "pen": 10,
+   "why": [
+    "62% of trades are buys (1h)",
+    "mentioned 1 on /biz/"
+   ],
+   "warn": [
+    "barely trading ($3.4k in the last hour)"
+   ],
+   "ment": {
+    "biz": 1,
+    "reddit": 0,
+    "news": 0,
+    "w": 1.0,
+    "heads": [],
+    "n": 1
+   },
+   "themes": [],
+   "metas": [],
+   "culture": null,
+   "cg_rank": null,
+   "on_cb": null,
+   "sec": {
+    "by": "RugCheck",
+    "bad": [],
+    "warn": [],
+    "score": 1,
+    "lp_locked": 87.65894675567783,
+    "verdict": "pass",
+    "t": 1796022772.7952435
+   },
+   "src": {
+    "radar": 1
+   },
+   "links": [
+    "https://www.chootherescue.com/",
+    "https://x.com/ChooTheRescue",
+    "https://t.me/chootherescue",
+    "https://www.tiktok.com/@chootherescue",
+    "https://www.instagram.com/chootherescue/"
+   ],
+   "desc": null,
+   "score_6h": null,
+   "copy_note": null,
+   "base": null,
+   "pair_addr": "3unG5b7czBspnmjFRZzzNyQVpk8q3LERr6BAYnFohdfz",
+   "base_pair": "3unG5b7czBspnmjFRZzzNyQVpk8q3LERr6BAYnFohdfz"
+  },
+  {
    "key": "base:0xb200000000000000000000451d033a5000cb479e",
    "symbol": "cbHYPE",
    "name": "Coinbase Wrapped Hyperliquid",
    "chain": "base",
    "address": "0xb200000000000000000000451d033a5000cb479e",
    "pair_url": "https://dexscreener.com/base/0xd80f5c0c76818cc52f0056d51713facc12311bc2",
-   "price": 66.41,
-   "mcap": 4747704.0,
-   "liq": 423008.88,
+   "price": 66.44,
+   "mcap": 4749911.0,
+   "liq": 329532.79,
    "vol": {
-    "m5": 394.92,
-    "h1": 84862.09,
-    "h6": 765582.96,
-    "h24": 3911876.86
+    "m5": 2180.86,
+    "h1": 86642.95,
+    "h6": 751453.9,
+    "h24": 3901417.11
    },
    "chg": {
-    "m5": 0.0,
-    "h1": 0.01,
-    "h6": -0.96,
-    "h24": 7.65
+    "m5": 0.05,
+    "h1": 0.05,
+    "h6": -1.53,
+    "h24": 8.18
    },
    "txns": {
     "m5": [
-     2,
+     3,
      0
     ],
     "h1": [
-     160,
+     161,
      50
     ],
     "h6": [
-     492,
+     478,
      458
     ],
     "h24": [
-     1727,
-     1677
+     1729,
+     1664
     ]
    },
    "created": null,
    "score": 18,
    "pts": {
     "momentum": 0.0,
-    "buyers": 8.4,
+    "buyers": 8.2,
     "chatter": 0,
     "narrative": 0,
     "room": 10,
@@ -5893,43 +5919,43 @@
    "chain": "solana",
    "address": "8f62NyJGo7He5uWeveTA2JJQf4xzf8aqxkmzxRQ3mxfU",
    "pair_url": "https://dexscreener.com/solana/6xaex22fakvjenhg89jhzrcmkzdcu1nzjjdr25jsuaaa",
-   "price": 0.0145,
-   "mcap": 29742487.0,
-   "liq": 153921.74,
+   "price": 0.01421,
+   "mcap": 29144957.0,
+   "liq": 152681.94,
    "vol": {
-    "m5": 4739.33,
-    "h1": 104420.57,
-    "h6": 576308.67,
-    "h24": 1568217.91
+    "m5": 5803.06,
+    "h1": 103131.33,
+    "h6": 577503.22,
+    "h24": 1571953.36
    },
    "chg": {
-    "m5": 0.99,
-    "h1": 20.63,
-    "h6": -5.77,
-    "h24": 371.0
+    "m5": -1.41,
+    "h1": 17.94,
+    "h6": -6.91,
+    "h24": 352.0
    },
    "txns": {
     "m5": [
      66,
-     94
+     101
     ],
     "h1": [
-     969,
-     1749
+     959,
+     1771
     ],
     "h6": [
-     4665,
-     8542
+     4689,
+     8543
     ],
     "h24": [
-     10536,
-     21955
+     10562,
+     22007
     ]
    },
    "created": 1769083952.0,
    "score": 0,
    "pts": {
-    "momentum": 9.5,
+    "momentum": 8.8,
     "buyers": 0,
     "chatter": 11,
     "narrative": 0,
@@ -5943,7 +5969,7 @@
    ],
    "warn": [
     "liquidity under 3% of market cap",
-    "already up 371% in 24h",
+    "already up 352% in 24h",
     "Mint authority still enabled (more tokens can be printed)",
     "1 other coin use this name; this is the oldest one"
    ],
@@ -5972,7 +5998,7 @@
     "t": 1795988600.2269018
    },
    "src": {
-    "gt_trending": 1
+    "gt_trending": 2
    },
    "links": [],
    "desc": null,
@@ -5993,29 +6019,29 @@
    "mcap": 1039621.0,
    "liq": 284760.71,
    "vol": {
-    "m5": 144.85,
-    "h1": 896.81,
-    "h6": 4329.32,
+    "m5": 122.09,
+    "h1": 454.89,
+    "h6": 4307.22,
     "h24": 28737.84
    },
    "chg": {
-    "m5": -0.05,
-    "h1": -1.35,
-    "h6": -0.62,
+    "m5": -0.02,
+    "h1": -0.65,
+    "h6": -0.59,
     "h24": 1.48
    },
    "txns": {
     "m5": [
      0,
-     2
+     1
     ],
     "h1": [
-     4,
-     7
+     3,
+     6
     ],
     "h6": [
      38,
-     44
+     42
     ],
     "h24": [
      237,
@@ -6036,7 +6062,7 @@
    "why": [],
    "warn": [
     "Creator wallet already sold about $250k on Aug 27 (Tom's Hardware). Pumps are driven by threats to leak stolen GTA VI files; fell ~50% in a day on Oct 12 (Kotaku).",
-    "barely trading ($897 in the last hour)"
+    "barely trading ($455 in the last hour)"
    ],
    "ment": {
     "biz": 0,
@@ -6071,13 +6097,13 @@
    "symbol": "TOSHI",
    "name": "Toshi",
    "pid": "TOSHI-USD",
-   "price": 7.982e-05,
-   "chg24": 9.14809243812389,
+   "price": 8.028e-05,
+   "chg24": 9.77710925748667,
    "chg1h": 1.2215,
    "chg7d": -1.259,
-   "mcap": 33328551.0,
-   "vol_usd": 206753.16,
-   "volchg24": 2.12182684183004,
+   "mcap": 33579313.0,
+   "vol_usd": 216773.25,
+   "volchg24": 7.40062692029274,
    "spike": 4.227258525702731,
    "new": false,
    "ment": {
@@ -6090,38 +6116,9 @@
    },
    "themes": [],
    "cg_rank": null,
-   "heat": 38,
+   "heat": 39,
    "why": [
     "last hour volume 4.2x normal"
-   ]
-  },
-  {
-   "symbol": "PENGU",
-   "name": "Pudgy Penguins",
-   "pid": "PENGU-USD",
-   "price": 0.004312,
-   "chg24": 3.95371263259402,
-   "chg1h": -0.2056,
-   "chg7d": -0.075,
-   "mcap": 271112500.0,
-   "vol_usd": 593712.54,
-   "volchg24": 116.07996735019583,
-   "spike": 0.4877226925468928,
-   "new": false,
-   "ment": {
-    "biz": 0,
-    "reddit": 0,
-    "news": 0,
-    "w": 0.0,
-    "heads": [],
-    "n": 0
-   },
-   "themes": [],
-   "cg_rank": 5,
-   "heat": 24,
-   "why": [
-    "24h volume +116% vs prior day",
-    "#5 trending on CoinGecko"
    ]
   },
   {
@@ -6132,7 +6129,7 @@
    "chg24": 2.97029702970297,
    "chg1h": -0.3775,
    "chg7d": -2.8166,
-   "mcap": 183181030.0,
+   "mcap": 183452765.0,
    "vol_usd": 380829.99,
    "volchg24": 102.79803871241818,
    "spike": 0.0615070506872554,
@@ -6162,16 +6159,73 @@
    ]
   },
   {
+   "symbol": "PENGU",
+   "name": "Pudgy Penguins",
+   "pid": "PENGU-USD",
+   "price": 0.004307,
+   "chg24": 3.68319691863264,
+   "chg1h": -0.2056,
+   "chg7d": -0.075,
+   "mcap": 270808841.0,
+   "vol_usd": 593097.06,
+   "volchg24": 116.02621134909393,
+   "spike": 0.4877226925468928,
+   "new": false,
+   "ment": {
+    "biz": 0,
+    "reddit": 0,
+    "news": 0,
+    "w": 0.0,
+    "heads": [],
+    "n": 0
+   },
+   "themes": [],
+   "cg_rank": 5,
+   "heat": 23,
+   "why": [
+    "24h volume +116% vs prior day",
+    "#5 trending on CoinGecko"
+   ]
+  },
+  {
+   "symbol": "USELESS",
+   "name": "Useless Coin",
+   "pid": "USELESS-USD",
+   "price": 0.07673,
+   "chg24": 15.5224330021078,
+   "chg1h": -0.3474,
+   "chg7d": -4.3637,
+   "mcap": 76639785.0,
+   "vol_usd": 1875949.93,
+   "volchg24": 139.02490196457802,
+   "spike": 0.327253157518905,
+   "new": false,
+   "ment": {
+    "biz": 0,
+    "reddit": 0,
+    "news": 0,
+    "w": 0.0,
+    "heads": [],
+    "n": 0
+   },
+   "themes": [],
+   "cg_rank": null,
+   "heat": 22,
+   "why": [
+    "24h volume +139% vs prior day"
+   ]
+  },
+  {
    "symbol": "FLOKI",
    "name": "FLOKI",
    "pid": "FLOKI-USD",
    "price": 1.608e-05,
-   "chg24": 2.55102040816327,
+   "chg24": 2.29007633587786,
    "chg1h": 0.0868,
    "chg7d": -1.7272,
-   "mcap": 155332925.0,
-   "vol_usd": 54188.19,
-   "volchg24": 134.4850086363001,
+   "mcap": 155096221.0,
+   "vol_usd": 54101.78,
+   "volchg24": 133.23893428763495,
    "spike": 1.312582504510669,
    "new": false,
    "ment": {
@@ -6186,35 +6240,7 @@
    "cg_rank": null,
    "heat": 21,
    "why": [
-    "24h volume +134% vs prior day"
-   ]
-  },
-  {
-   "symbol": "USELESS",
-   "name": "Useless Coin",
-   "pid": "USELESS-USD",
-   "price": 0.07644,
-   "chg24": 14.8955358484894,
-   "chg1h": -0.3474,
-   "chg7d": -4.3637,
-   "mcap": 76444905.0,
-   "vol_usd": 1870126.8,
-   "volchg24": 139.70015938181314,
-   "spike": 0.327253157518905,
-   "new": false,
-   "ment": {
-    "biz": 0,
-    "reddit": 0,
-    "news": 0,
-    "w": 0.0,
-    "heads": [],
-    "n": 0
-   },
-   "themes": [],
-   "cg_rank": null,
-   "heat": 21,
-   "why": [
-    "24h volume +140% vs prior day"
+    "24h volume +133% vs prior day"
    ]
   },
   {
@@ -6222,12 +6248,12 @@
    "name": "Turbo",
    "pid": "TURBO-USD",
    "price": 0.0005722,
-   "chg24": 3.26655838296336,
+   "chg24": 3.34115947263861,
    "chg1h": -0.0942,
    "chg7d": 1.7523,
-   "mcap": 39431791.0,
-   "vol_usd": 42498.16,
-   "volchg24": 186.46448736185852,
+   "mcap": 39410849.0,
+   "vol_usd": 40779.14,
+   "volchg24": 154.9965264479431,
    "spike": 0.38398862614578644,
    "new": false,
    "ment": {
@@ -6242,49 +6268,20 @@
    "cg_rank": null,
    "heat": 17,
    "why": [
-    "24h volume +186% vs prior day"
-   ]
-  },
-  {
-   "symbol": "SPX",
-   "name": "SPX6900",
-   "pid": "SPX-USD",
-   "price": 0.2696,
-   "chg24": 1.77425443563609,
-   "chg1h": -0.1401,
-   "chg7d": -4.6034,
-   "mcap": 251131813.0,
-   "vol_usd": 413313.79,
-   "volchg24": 86.93511502530134,
-   "spike": 0.5567384296095997,
-   "new": false,
-   "ment": {
-    "biz": 1,
-    "reddit": 0,
-    "news": 0,
-    "w": 1.0,
-    "heads": [],
-    "n": 1
-   },
-   "themes": [],
-   "cg_rank": null,
-   "heat": 16,
-   "why": [
-    "24h volume +87% vs prior day",
-    "1 mentions in chatter"
+    "24h volume +155% vs prior day"
    ]
   },
   {
    "symbol": "POPCAT",
    "name": "Popcat",
    "pid": "POPCAT-USD",
-   "price": 0.02717,
-   "chg24": 3.54420731707317,
+   "price": 0.02721,
+   "chg24": 4.01376146788991,
    "chg1h": -0.1076,
    "chg7d": 7.4904,
-   "mcap": 26690932.0,
-   "vol_usd": 97883.23,
-   "volchg24": 47.36077209280523,
+   "mcap": 26687091.0,
+   "vol_usd": 97788.4,
+   "volchg24": 50.81996595673542,
    "spike": 1.5299967249193627,
    "new": false,
    "ment": {
@@ -6298,19 +6295,50 @@
    "themes": [],
    "cg_rank": null,
    "heat": 16,
-   "why": []
+   "why": [
+    "24h volume +51% vs prior day"
+   ]
+  },
+  {
+   "symbol": "SPX",
+   "name": "SPX6900",
+   "pid": "SPX-USD",
+   "price": 0.2694,
+   "chg24": 1.77559501322252,
+   "chg1h": -0.1401,
+   "chg7d": -4.6034,
+   "mcap": 250798505.0,
+   "vol_usd": 412324.62,
+   "volchg24": 86.03115544484197,
+   "spike": 0.5567384296095997,
+   "new": false,
+   "ment": {
+    "biz": 1,
+    "reddit": 0,
+    "news": 0,
+    "w": 1.0,
+    "heads": [],
+    "n": 1
+   },
+   "themes": [],
+   "cg_rank": null,
+   "heat": 15,
+   "why": [
+    "24h volume +86% vs prior day",
+    "1 mentions in chatter"
+   ]
   },
   {
    "symbol": "TROLL",
    "name": "TROLL",
    "pid": "TROLL-USD",
-   "price": 0.02407,
-   "chg24": 12.31917872141857,
+   "price": 0.02416,
+   "chg24": 12.73915072328511,
    "chg1h": 0.4116,
    "chg7d": 9.0035,
-   "mcap": 23928610.0,
-   "vol_usd": 125053.62,
-   "volchg24": 74.73935306729373,
+   "mcap": 23939025.0,
+   "vol_usd": 125633.79,
+   "volchg24": 74.89606780704906,
    "spike": 0.4193947146998797,
    "new": false,
    "ment": {
@@ -6336,9 +6364,9 @@
    "chg24": 3.53260869565217,
    "chg1h": -0.2495,
    "chg7d": -9.1145,
-   "mcap": 3797819.0,
-   "vol_usd": 8708.55,
-   "volchg24": 129.35917924272897,
+   "mcap": 3795846.0,
+   "vol_usd": 8704.66,
+   "volchg24": 129.4317397275062,
    "spike": 0.09444633572022511,
    "new": false,
    "ment": {
@@ -6359,17 +6387,17 @@
    ]
   },
   {
-   "symbol": "SHIB",
-   "name": "Binance-Peg SHIB",
-   "pid": "SHIB-USD",
-   "price": 3.62e-06,
-   "chg24": 3.42857142857143,
-   "chg1h": 0.6907,
-   "chg7d": 0.7703,
-   "mcap": 33252150.0,
-   "vol_usd": 403532.03,
-   "volchg24": 100.56240338002291,
-   "spike": 0.760025523390088,
+   "symbol": "AI",
+   "name": "Artificial Inu",
+   "pid": "AI-USD",
+   "price": 0.01551,
+   "chg24": 7.63358778625954,
+   "chg1h": -1.3877,
+   "chg7d": 7.1166,
+   "mcap": 20380004.0,
+   "vol_usd": 60069.86,
+   "volchg24": 89.22093549885895,
+   "spike": 0.4841724144905844,
    "new": false,
    "ment": {
     "biz": 0,
@@ -6380,25 +6408,26 @@
     "n": 0
    },
    "themes": [
-    "animals"
+    "animals",
+    "ai"
    ],
    "cg_rank": null,
-   "heat": 14,
+   "heat": 13,
    "why": [
-    "24h volume +101% vs prior day"
+    "24h volume +89% vs prior day"
    ]
   },
   {
    "symbol": "BIRB",
    "name": "Moonbirds",
    "pid": "BIRB-USD",
-   "price": 0.05471,
-   "chg24": 8.59468042874156,
+   "price": 0.05453,
+   "chg24": 7.83072968162942,
    "chg1h": 1.1654,
    "chg7d": -5.151,
-   "mcap": 15537503.0,
-   "vol_usd": 64518.81,
-   "volchg24": -31.37993395691198,
+   "mcap": 15550959.0,
+   "vol_usd": 64200.78,
+   "volchg24": -31.44484661546794,
    "spike": 1.3037676186522325,
    "new": false,
    "ment": {
@@ -6411,51 +6440,20 @@
    },
    "themes": [],
    "cg_rank": null,
-   "heat": 14,
-   "why": []
-  },
-  {
-   "symbol": "AI",
-   "name": "Artificial Inu",
-   "pid": "AI-USD",
-   "price": 0.01551,
-   "chg24": 7.63358778625954,
-   "chg1h": -1.3877,
-   "chg7d": 7.1166,
-   "mcap": 20355594.0,
-   "vol_usd": 60069.86,
-   "volchg24": 89.21390977572175,
-   "spike": 0.4841724144905844,
-   "new": false,
-   "ment": {
-    "biz": 0,
-    "reddit": 0,
-    "news": 0,
-    "w": 0.0,
-    "heads": [],
-    "n": 0
-   },
-   "themes": [
-    "ai",
-    "animals"
-   ],
-   "cg_rank": null,
    "heat": 13,
-   "why": [
-    "24h volume +89% vs prior day"
-   ]
+   "why": []
   },
   {
    "symbol": "MOODENG",
    "name": "Moo Deng",
    "pid": "MOODENG-USD",
-   "price": 0.02833,
-   "chg24": 2.30391448793875,
+   "price": 0.028335,
+   "chg24": 2.32197024411382,
    "chg1h": 0.1205,
    "chg7d": 10.9176,
-   "mcap": 28072570.0,
-   "vol_usd": 48321.74,
-   "volchg24": -30.24935280305787,
+   "mcap": 28072069.0,
+   "vol_usd": 48572.98,
+   "volchg24": -29.63068445925115,
    "spike": 1.6372823446337224,
    "new": false,
    "ment": {
@@ -6472,16 +6470,46 @@
    "why": []
   },
   {
+   "symbol": "SHIB",
+   "name": "Binance-Peg SHIB",
+   "pid": "SHIB-USD",
+   "price": 3.62e-06,
+   "chg24": 3.42857142857143,
+   "chg1h": 0.6907,
+   "chg7d": 0.7703,
+   "mcap": 33223699.0,
+   "vol_usd": 384822.73,
+   "volchg24": 74.91939785013801,
+   "spike": 0.760025523390088,
+   "new": false,
+   "ment": {
+    "biz": 0,
+    "reddit": 0,
+    "news": 0,
+    "w": 0.0,
+    "heads": [],
+    "n": 0
+   },
+   "themes": [
+    "animals"
+   ],
+   "cg_rank": null,
+   "heat": 11,
+   "why": [
+    "24h volume +75% vs prior day"
+   ]
+  },
+  {
    "symbol": "TRUMP",
    "name": "Official Trump",
    "pid": "TRUMP-USD",
-   "price": 0.6905,
-   "chg24": -6.7017970544521,
+   "price": 0.694,
+   "chg24": -6.26688276607239,
    "chg1h": -1.2445,
    "chg7d": -22.103,
-   "mcap": 203036360.0,
-   "vol_usd": 1982679.15,
-   "volchg24": -37.09221739821619,
+   "mcap": 203446621.0,
+   "vol_usd": 1995206.85,
+   "volchg24": -36.98378162805467,
    "spike": 0.5704105592609245,
    "new": false,
    "ment": {
@@ -6506,12 +6534,12 @@
    "name": "Peanut the Squirrel",
    "pid": "PNUT-USD",
    "price": 0.026,
-   "chg24": 2.16110019646365,
+   "chg24": 2.32192050373869,
    "chg1h": 0.1018,
    "chg7d": -2.4964,
-   "mcap": 26033478.0,
-   "vol_usd": 160821.47,
-   "volchg24": -18.0307389089651,
+   "mcap": 26019794.0,
+   "vol_usd": 160180.16,
+   "volchg24": -18.62360673279325,
    "spike": 1.4454534301588997,
    "new": false,
    "ment": {
@@ -6532,12 +6560,12 @@
    "name": "Gigachad",
    "pid": "GIGA-USD",
    "price": 0.0013308,
-   "chg24": 1.48707389613361,
+   "chg24": 1.77424288773325,
    "chg1h": -0.2067,
    "chg7d": -7.5327,
-   "mcap": 12774260.0,
-   "vol_usd": 27149.81,
-   "volchg24": 71.92539463501981,
+   "mcap": 12765473.0,
+   "vol_usd": 27064.08,
+   "volchg24": 71.60230842016821,
    "spike": 0.25363229401081017,
    "new": false,
    "ment": {
@@ -6559,13 +6587,13 @@
    "symbol": "DOGE",
    "name": "Binance-Peg Dogecoin",
    "pid": "DOGE-USD",
-   "price": 0.057579,
-   "chg24": 3.61526003239158,
+   "price": 0.05764,
+   "chg24": 3.66906474820144,
    "chg1h": -0.4725,
    "chg7d": 4.3462,
-   "mcap": 147371063.0,
-   "vol_usd": 3912117.59,
-   "volchg24": 28.19427041143697,
+   "mcap": 147392865.0,
+   "vol_usd": 3913323.15,
+   "volchg24": 28.32305155743192,
    "spike": 0.515097303370935,
    "new": false,
    "ment": {
@@ -6591,9 +6619,9 @@
    "chg24": 6.96969696969697,
    "chg1h": -0.332,
    "chg7d": 2.7197,
-   "mcap": 1484855487.0,
-   "vol_usd": 3372527.77,
-   "volchg24": 15.07885969019007,
+   "mcap": 1481979556.0,
+   "vol_usd": 3366764.51,
+   "volchg24": 15.18512892363198,
    "spike": 0.2670652629563093,
    "new": false,
    "ment": {
@@ -6612,16 +6640,42 @@
    "why": []
   },
   {
+   "symbol": "WIF",
+   "name": "dogwifhat",
+   "pid": "WIF-USD",
+   "price": 0.13556,
+   "chg24": 3.00911854103343,
+   "chg1h": -0.5932,
+   "chg7d": 10.4881,
+   "mcap": 135590588.0,
+   "vol_usd": 618534.63,
+   "volchg24": -23.05167896224665,
+   "spike": 0.5452889964159897,
+   "new": false,
+   "ment": {
+    "biz": 0,
+    "reddit": 0,
+    "news": 0,
+    "w": 0.0,
+    "heads": [],
+    "n": 0
+   },
+   "themes": [],
+   "cg_rank": null,
+   "heat": 2,
+   "why": []
+  },
+  {
    "symbol": "FARTCOIN",
    "name": "Fartcoin",
    "pid": "FARTCOIN-USD",
    "price": 0.07913,
-   "chg24": 4.44825765575502,
+   "chg24": 4.310572106512,
    "chg1h": -0.2519,
    "chg7d": -3.4518,
-   "mcap": 79215807.0,
-   "vol_usd": 366596.72,
-   "volchg24": -66.91062273011269,
+   "mcap": 79151637.0,
+   "vol_usd": 366344.3,
+   "volchg24": -66.77747092750703,
    "spike": 0.6075486484887221,
    "new": false,
    "ment": {
@@ -6642,12 +6696,12 @@
    "name": "DebtReliefBot",
    "pid": "DRB-USD",
    "price": 8.83e-05,
-   "chg24": 0.56947608200456,
+   "chg24": 1.26146788990826,
    "chg1h": -0.8676,
    "chg7d": -11.1214,
-   "mcap": 8829128.0,
-   "vol_usd": 22644.09,
-   "volchg24": 16.8238525423935,
+   "mcap": 8822771.0,
+   "vol_usd": 22126.4,
+   "volchg24": 11.18355121292386,
    "spike": 0.19931039509569887,
    "new": false,
    "ment": {
@@ -6668,12 +6722,12 @@
    "name": "Basecat",
    "pid": "BASECAT-USD",
    "price": 0.00486,
-   "chg24": 1.25,
+   "chg24": 0.8298755186722,
    "chg1h": 0.4777,
    "chg7d": 7.5163,
-   "mcap": 4828038.0,
-   "vol_usd": 40599.52,
-   "volchg24": -48.83855878989247,
+   "mcap": 4828251.0,
+   "vol_usd": 37967.23,
+   "volchg24": -53.69171361847573,
    "spike": 0.4369120590891067,
    "new": false,
    "ment": {
@@ -6690,42 +6744,16 @@
    "why": []
   },
   {
-   "symbol": "WIF",
-   "name": "dogwifhat",
-   "pid": "WIF-USD",
-   "price": 0.13556,
-   "chg24": 2.89184060721063,
-   "chg1h": -0.5932,
-   "chg7d": 10.4881,
-   "mcap": 135675395.0,
-   "vol_usd": 618788.92,
-   "volchg24": -23.32213808964335,
-   "spike": 0.5452889964159897,
-   "new": false,
-   "ment": {
-    "biz": 0,
-    "reddit": 0,
-    "news": 0,
-    "w": 0.0,
-    "heads": [],
-    "n": 0
-   },
-   "themes": [],
-   "cg_rank": null,
-   "heat": 1,
-   "why": []
-  },
-  {
    "symbol": "DEGEN",
    "name": "Degen",
    "pid": "DEGEN-USD",
-   "price": 0.00066,
-   "chg24": 1.69491525423729,
+   "price": 0.000659,
+   "chg24": 1.54083204930663,
    "chg1h": -0.2121,
    "chg7d": -4.157,
-   "mcap": 23599472.0,
-   "vol_usd": 47658.29,
-   "volchg24": -43.19925311048478,
+   "mcap": 23633419.0,
+   "vol_usd": 47586.08,
+   "volchg24": -43.07509078049571,
    "spike": 0.0701904664001952,
    "new": false,
    "ment": {
@@ -6749,7 +6777,7 @@
    "chg24": 0.0,
    "chg1h": -0.046,
    "chg7d": 0.4496,
-   "mcap": 31855681.0,
+   "mcap": 31850676.0,
    "vol_usd": 41527.19,
    "volchg24": -8.56201001778245,
    "spike": 0.00012094814649818051,
@@ -6773,210 +6801,210 @@
    "name": "Cat",
    "slug": "cat",
    "desc": "pspspspspsp",
-   "mcap": 348397467.0,
-   "liq": 41315536.83,
-   "vol": 24589579.61,
+   "mcap": 348411229.0,
+   "liq": 41268253.88,
+   "vol": 24646750.05,
    "tokens": 99,
    "chg": {
-    "h1": 2.450898077666461,
-    "h6": 3.362613992079657,
-    "h24": 10.113236511384013
+    "h1": 2.3955818653040404,
+    "h6": 3.539370670305125,
+    "h24": 10.195516607257305
    }
   },
   {
    "name": "Brainrot",
    "slug": "brainrot",
    "desc": "Historians will struggle with this",
-   "mcap": 2491676.0,
-   "liq": 646231.17,
-   "vol": 174590.15,
-   "tokens": 18,
+   "mcap": 2451279.0,
+   "liq": 632285.37,
+   "vol": 174421.4,
+   "tokens": 17,
    "chg": {
-    "h1": 0.7481947250624106,
-    "h6": 2.7220761014293395,
-    "h24": 4.352020082866487
-   }
-  },
-  {
-   "name": "Chinese",
-   "slug": "chinese",
-   "desc": "\u6551\u547d\uff0c\u6211\u4e0d\u4f1a\u8bf4\u4e2d\u6587!",
-   "mcap": 545011208.0,
-   "liq": 15004432.11,
-   "vol": 3545519.37,
-   "tokens": 54,
-   "chg": {
-    "h1": -0.0807214153876235,
-    "h6": 1.1756884188158077,
-    "h24": 3.8452987044929787
+    "h1": -0.43293501322953215,
+    "h6": 1.4949222407843517,
+    "h24": 3.1409544788100936
    }
   },
   {
    "name": "x402",
    "slug": "x402",
    "desc": "The internet-native payment protocol",
-   "mcap": 136843079.0,
-   "liq": 2897891.68,
-   "vol": 1195579.17,
+   "mcap": 137391310.0,
+   "liq": 2895629.77,
+   "vol": 1199164.41,
    "tokens": 13,
    "chg": {
-    "h1": 1.8512838468120547,
-    "h6": 0.9709194237350585,
-    "h24": 0.7362177171486936
+    "h1": 1.6767944288337826,
+    "h6": 1.309015591573293,
+    "h24": 1.2890886200080516
    }
   },
   {
-   "name": "TikTok",
-   "slug": "tiktok",
-   "desc": "If it trends, it trades",
-   "mcap": 6012061.0,
-   "liq": 1449910.96,
-   "vol": 217049.16,
-   "tokens": 19,
+   "name": "Chinese",
+   "slug": "chinese",
+   "desc": "\u6551\u547d\uff0c\u6211\u4e0d\u4f1a\u8bf4\u4e2d\u6587!",
+   "mcap": 545404961.0,
+   "liq": 14995656.19,
+   "vol": 3550616.48,
+   "tokens": 53,
    "chg": {
-    "h1": -0.008462816855936252,
-    "h6": 0.6624923323050713,
-    "h24": 4.145745277353462
+    "h1": 0.003364170511586042,
+    "h6": 1.1043175622739165,
+    "h24": 4.021797208772519
    }
   },
   {
    "name": "Degen",
    "slug": "degen",
    "desc": "Chaos, degeneracy and commitment",
-   "mcap": 436866272.0,
-   "liq": 20796495.31,
-   "vol": 1774899.57,
-   "tokens": 28,
+   "mcap": 437241587.0,
+   "liq": 20806696.02,
+   "vol": 1781567.33,
+   "tokens": 27,
    "chg": {
-    "h1": -0.46072360117651306,
-    "h6": 0.3208857600706436,
-    "h24": 4.63354875768812
+    "h1": -0.30783028896258835,
+    "h6": 0.3902770078896383,
+    "h24": 4.696244338324843
+   }
+  },
+  {
+   "name": "TikTok",
+   "slug": "tiktok",
+   "desc": "If it trends, it trades",
+   "mcap": 5923061.0,
+   "liq": 1399757.26,
+   "vol": 217033.91,
+   "tokens": 17,
+   "chg": {
+    "h1": -0.6558310239178584,
+    "h6": -0.03019806248705543,
+    "h24": 3.7353511419694767
    }
   },
   {
    "name": "Elon Musk",
    "slug": "elon-musk",
    "desc": "All roads lead to Rocketman",
-   "mcap": 27569312.0,
-   "liq": 6297184.27,
-   "vol": 302366.82,
-   "tokens": 25,
+   "mcap": 27515651.0,
+   "liq": 6265708.06,
+   "vol": 300410.0,
+   "tokens": 24,
    "chg": {
-    "h1": -0.020092804214696502,
-    "h6": -0.1325733193038422,
-    "h24": 2.2533368710591852
+    "h1": -0.126962889068532,
+    "h6": -0.2042861699747793,
+    "h24": 2.171201015995231
    }
   },
   {
    "name": "Stonks",
    "slug": "stonks",
    "desc": "Not financial advice",
-   "mcap": 297557067.0,
-   "liq": 12855514.62,
-   "vol": 1291756.55,
+   "mcap": 297607063.0,
+   "liq": 12857481.73,
+   "vol": 1288362.36,
    "tokens": 10,
    "chg": {
-    "h1": -0.33454948946174273,
-    "h6": -0.2601022052584879,
-    "h24": 2.5400478128920176
-   }
-  },
-  {
-   "name": "Meme Hall of Fame",
-   "slug": "meme-hall-of-fame",
-   "desc": "Established memes, enduring communities",
-   "mcap": 2818276862.0,
-   "liq": 121446936.17,
-   "vol": 9335765.47,
-   "tokens": 59,
-   "chg": {
-    "h1": -0.02101917113989603,
-    "h6": -0.3658666737866678,
-    "h24": 4.997272148558496
-   }
-  },
-  {
-   "name": "Dog",
-   "slug": "dog",
-   "desc": "Furry friends and funny memes",
-   "mcap": 649914893.0,
-   "liq": 35696413.57,
-   "vol": 4518540.92,
-   "tokens": 61,
-   "chg": {
-    "h1": -0.48120579961782234,
-    "h6": -0.3896544251704321,
-    "h24": 2.918709456208924
-   }
-  },
-  {
-   "name": "Slang",
-   "slug": "slang",
-   "desc": "How do you do, fellow kids?",
-   "mcap": 34538998.0,
-   "liq": 4553113.87,
-   "vol": 251083.98,
-   "tokens": 9,
-   "chg": {
-    "h1": -0.18296905234240757,
-    "h6": -0.44586591226634714,
-    "h24": 3.01262478361236
-   }
-  },
-  {
-   "name": "NFT",
-   "slug": "nft",
-   "desc": "JPEGs turned fungible",
-   "mcap": 524753651.0,
-   "liq": 15116667.57,
-   "vol": 3004844.94,
-   "tokens": 7,
-   "chg": {
-    "h1": -0.1860079983372058,
-    "h6": -0.46892807819383225,
-    "h24": 4.068523161139705
+    "h1": -0.31697431769226175,
+    "h6": -0.24327497995373354,
+    "h24": 2.5062088465333145
    }
   },
   {
    "name": "Trump",
    "slug": "trump",
    "desc": "That guy from The Apprentice",
-   "mcap": 672801442.0,
-   "liq": 12970271.52,
-   "vol": 2870204.79,
+   "mcap": 673769578.0,
+   "liq": 12984804.36,
+   "vol": 2871381.99,
    "tokens": 7,
    "chg": {
-    "h1": -1.3449142149084232,
-    "h6": -0.480568223174391,
-    "h24": -18.619940554840298
+    "h1": -1.2135009570026525,
+    "h6": -0.29626427450667486,
+    "h24": -18.544828523547917
    }
   },
   {
-   "name": "Internet Animals",
-   "slug": "internet-animals",
-   "desc": "Famous both online and on-chain",
-   "mcap": 58448920.0,
-   "liq": 5186115.57,
-   "vol": 1099452.87,
-   "tokens": 26,
+   "name": "Dog",
+   "slug": "dog",
+   "desc": "Furry friends and funny memes",
+   "mcap": 649766047.0,
+   "liq": 35662435.14,
+   "vol": 4526320.42,
+   "tokens": 60,
    "chg": {
-    "h1": -0.3086428921772058,
-    "h6": -0.5204021225116308,
-    "h24": 1.0924122463997115
+    "h1": -0.43854422829046286,
+    "h6": -0.32283315817209807,
+    "h24": 2.9310859670636464
+   }
+  },
+  {
+   "name": "Meme Hall of Fame",
+   "slug": "meme-hall-of-fame",
+   "desc": "Established memes, enduring communities",
+   "mcap": 2818911156.0,
+   "liq": 121452081.81,
+   "vol": 9342524.54,
+   "tokens": 59,
+   "chg": {
+    "h1": 0.028840103266467396,
+    "h6": -0.32757188385758335,
+    "h24": 5.03428356964501
+   }
+  },
+  {
+   "name": "Slang",
+   "slug": "slang",
+   "desc": "How do you do, fellow kids?",
+   "mcap": 34537529.0,
+   "liq": 4552683.8,
+   "vol": 251045.58,
+   "tokens": 9,
+   "chg": {
+    "h1": -0.17288629603647973,
+    "h6": -0.45920443144882217,
+    "h24": 2.9903792308993036
+   }
+  },
+  {
+   "name": "NFT",
+   "slug": "nft",
+   "desc": "JPEGs turned fungible",
+   "mcap": 524696122.0,
+   "liq": 15115593.01,
+   "vol": 3003235.43,
+   "tokens": 7,
+   "chg": {
+    "h1": -0.13568224262841072,
+    "h6": -0.4829829978392148,
+    "h24": 4.065381969739718
+   }
+  },
+  {
+   "name": "Celebrity",
+   "slug": "celebrity",
+   "desc": "This has never backfired",
+   "mcap": 552091886.0,
+   "liq": 50446692.81,
+   "vol": 2318887.39,
+   "tokens": 7,
+   "chg": {
+    "h1": -0.37312687094895486,
+    "h6": -0.5596927619165504,
+    "h24": -1.0753930792102684
    }
   },
   {
    "name": "Character",
    "slug": "character",
    "desc": "Crypto native characters and mascots",
-   "mcap": 1967930847.0,
-   "liq": 49839543.53,
-   "vol": 3048614.15,
-   "tokens": 38,
+   "mcap": 1968397809.0,
+   "liq": 49839202.03,
+   "vol": 3049236.19,
+   "tokens": 37,
    "chg": {
-    "h1": 0.05835055263913958,
-    "h6": -0.5929499535102354,
-    "h24": 5.4380321637582085
+    "h1": 0.0907405822503641,
+    "h6": -0.563198482044,
+    "h24": 5.468369868012485
    }
   }
  ],
@@ -7040,7 +7068,7 @@
    "traffic": "200+",
    "news": [
     "MVP Gabby Williams Turns Heads For How She Arrived at the NFL Game Between San Francisco 49ers And Seattle Seahawks",
-    "\u2018Living The Dream\u2019: USD Grad Gets A Taste Of Title Success With WNBA Champs"
+    "Valkyries Celebrate Historic Title Across the Bay Area"
    ],
    "coins": []
   },
@@ -7079,7 +7107,7 @@
    "reddit": 0,
    "news": 0,
    "n": 10,
-   "before": 10.521739130434783,
+   "before": 10.5,
    "coin": "solana:ejrz94zR4A2ScS8LdvRaQih2xUxaE2ydreqUNKmpump"
   },
   {
@@ -7088,7 +7116,7 @@
    "reddit": 0,
    "news": 0,
    "n": 10,
-   "before": 11.478260869565217,
+   "before": 11.416666666666666,
    "coin": "bsc:0xb4f9d1b2cad3646d15797de462e5d773194d7777"
   },
   {
@@ -7106,7 +7134,7 @@
    "reddit": 0,
    "news": 0,
    "n": 2,
-   "before": 0.34782608695652173,
+   "before": 0.4166666666666667,
    "coin": "solana:F1oKTHQRzRmJY9RwbQysxYZTYteRc4mW8iAix43tpump"
   }
  ],
@@ -7255,7 +7283,7 @@
   "reddit": 0,
   "news": 197
  },
- "secs": 64.5,
+ "secs": 76.5,
  "debug": {
   "cashtags": [
    [
@@ -7313,11 +7341,11 @@
     2
    ],
    [
-    "SIGNAL",
+    "AGI",
     2
    ],
    [
-    "AGI",
+    "SIGNAL",
     2
    ],
    [
@@ -7365,7 +7393,7 @@
     2
    ],
    [
-    "UBERING",
+    "BEING",
     2
    ],
    [
@@ -7373,7 +7401,7 @@
     2
    ],
    [
-    "BEING",
+    "UBERING",
     2
    ],
    [
@@ -7413,11 +7441,11 @@
     2
    ],
    [
-    "SOLICITING",
+    "ADVERTISING",
     1
    ],
    [
-    "ADVERTISING",
+    "SOLICITING",
     1
    ],
    [
@@ -7453,11 +7481,11 @@
     1
    ],
    [
-    "SERIOUS",
+    "QUESTION",
     1
    ],
    [
-    "QUESTION",
+    "SERIOUS",
     1
    ],
    [
@@ -7473,11 +7501,11 @@
     1
    ],
    [
-    "CHANCE",
+    "SOLVE",
     1
    ],
    [
-    "SOLVE",
+    "CHANCE",
     1
    ],
    [
@@ -7489,15 +7517,7 @@
     1
    ],
    [
-    "DTCC",
-    1
-   ],
-   [
-    "DSPP",
-    1
-   ],
-   [
-    "ITM",
+    "FDIC",
     1
    ],
    [
@@ -7505,7 +7525,15 @@
     1
    ],
    [
-    "FDIC",
+    "DTCC",
+    1
+   ],
+   [
+    "ITM",
+    1
+   ],
+   [
+    "DSPP",
     1
    ]
   ],
