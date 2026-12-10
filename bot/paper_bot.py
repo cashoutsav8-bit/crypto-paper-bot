@@ -325,11 +325,9 @@ DESC = {"A": "Trend + ATR stops on Coinbase nano perps (BTC, ETH, SOL, XRP).",
         NAME, f"Same entries and stops as A. When a trade is up {TAKE_HALF_AT:.0%}, sell half and move the stop on the rest to break-even; the rest keeps trailing. Risk per trade cut from 5% to 2.5% (cap 15% to 7.5%) on 2026-10-07; positions opened before then keep their old size.")
 def nav_html():
     items = [("compare", "Comparison", "compare.html"), ("A", "A: Trend + stops", "report.html"),
-             ("A2", "A2: Take half +4%", "strat_A2/report.html"),
              ("T", "T: Flip long/short", "strat_T/report.html"),
-             ("L", "L: Long or cash", "strat_L/report.html"), ("F", "F: Funding carry", "strat_F/report.html"),
-             ("C", "C: Trend basket", "strat_C/report.html"), ("D", "D: Momentum L/S", "strat_D/report.html"),
-             ("X", "X: Claude portfolio", "strat_X/report.html")]
+             ("L", "L: Long or cash", "strat_L/report.html"),
+             ("X", "X: Claude portfolio", "strat_X/report.html")]   # A2, C, D, F retired 2026-12-09
     return "<div class=nav>" + "".join(f'<a class="{"on" if k == NAME else ""}" href="{PFX}{h}">{t}</a>' for k, t, h in items) + "</div>"
 
 def read_csv(path):

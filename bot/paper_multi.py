@@ -301,11 +301,9 @@ def stats(pts, start):
 NAV_CSS = HL.CSS + ".nav{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 18px}.nav a{color:#eef3f1;text-decoration:none;border:1px solid #2a312e;border-radius:6px;padding:5px 10px;font-size:13px}.nav a.on{background:#2a312e}"
 def nav(active, prefix=""):
     items = [("compare", "Comparison", "compare.html"), ("A", "A: Trend + stops", "report.html"),
-             ("A2", "A2: Take half +4%", "strat_A2/report.html"),
              ("T", "T: Flip long/short", "strat_T/report.html"),
-             ("L", "L: Long or cash", "strat_L/report.html"), ("F", "F: Funding carry", "strat_F/report.html"),
-             ("C", "C: Trend basket", "strat_C/report.html"), ("D", "D: Momentum L/S", "strat_D/report.html"),
-             ("X", "X: Claude portfolio", "strat_X/report.html")]
+             ("L", "L: Long or cash", "strat_L/report.html"),
+             ("X", "X: Claude portfolio", "strat_X/report.html")]   # A2, C, D, F retired 2026-12-09 (history in docs/retired/)
     return HL.xnav() + "<div class=nav>" + "".join(f'<a class="{"on" if k==active else ""}" href="{prefix}{h}">{t}</a>' for k, t, h in items) + "</div>"
 
 STRAT_INFO = {
@@ -379,16 +377,17 @@ th{{color:#86918c;font-size:12px;text-transform:uppercase}} .n{{text-align:right
 
 def compare(bC, bD, spec, data, bX=None):
     A = series(pb.EQUITY_F)
-    C = series(os.path.join(bC.dir, "equity.csv"))
-    D = series(os.path.join(bD.dir, "equity.csv"))
+    C = series(os.path.join(bC.dir, "equity.csv")) if bC else []
+    D = series(os.path.join(bD.dir, "equity.csv")) if bD else []
     nA = len(list(csv.DictReader(open(pb.TRADES_F)))) if os.path.exists(pb.TRADES_F) else 0
     live = {c: spec[c]["price"] for c in spec}
     sA = pb.load_state()
     liveA = sA["cash_equity"] + pb.unrealized(sA, live, spec)
-    lives = {"A": liveA, "C": bC.equity(live, spec), "D": bD.equity(live, spec)}
+    lives = {"A": liveA}
+    if bC: lives["C"] = bC.equity(live, spec)
+    if bD: lives["D"] = bD.equity(live, spec)
     a2rows = []
-    for key, desc in [("A2", "Same as A, but sell half at +4% and move the stop on the rest to break-even (2.5% risk/trade from Oct 7)"),
-                      ("T", "Flips with the market: long uptrends while BTC is above its 50-day average, short downtrends (no new longs) while below (2.5% risk/trade)"),
+    for key, desc in [("T", "Flips with the market: long uptrends while BTC is above its 50-day average, short downtrends (no new longs) while below (2.5% risk/trade)"),
                       ("L", "Long or cash: A's longs, only while BTC is above its 50-day average (and its 20-day average, from Oct 23) (2.5% risk/trade)")]:
         sdir = os.path.join(HERE, f"strat_{key}")
         if not os.path.exists(os.path.join(sdir, "state.json")): continue
@@ -396,9 +395,9 @@ def compare(bC, bD, spec, data, bX=None):
         lives[key] = st["cash_equity"] + pb.unrealized(st, live, spec)
         ntr = len(list(csv.DictReader(open(os.path.join(sdir, "trades.csv"))))) if os.path.exists(os.path.join(sdir, "trades.csv")) else 0
         a2rows.append((key, desc, series(os.path.join(sdir, "equity.csv")), 5000.0, f"{ntr} closed trades"))
-    rows = [("A", "Trend + ATR stops (BTC, ETH, SOL, XRP), 5% risk/trade", A, pb.START_EQUITY, f"{nA} closed trades"),
-            ("C", "Trend basket, vol-sized, no stops (BTC, ETH, SOL, XRP)", C, START, f"{bC.s['trades']} rebalance trades"),
-            ("D", "Momentum long/short, top 3 vs bottom 3 of 10 perps, weekly", D, START, f"{bD.s['trades']} rebalance trades")]
+    rows = [("A", "Trend + ATR stops (BTC, ETH, SOL, XRP), 5% risk/trade (kept as the no-filter baseline)", A, pb.START_EQUITY, f"{nA} closed trades")]
+    if bC: rows.append(("C", "Trend basket, vol-sized, no stops (BTC, ETH, SOL, XRP)", C, START, f"{bC.s['trades']} rebalance trades"))
+    if bD: rows.append(("D", "Momentum long/short, top 3 vs bottom 3 of 10 perps, weekly", D, START, f"{bD.s['trades']} rebalance trades"))
     rows = rows[:1] + a2rows + rows[1:]
     fdir = os.path.join(HERE, "strat_F")
     if os.path.exists(os.path.join(fdir, "state.json")):
@@ -467,24 +466,26 @@ th{{color:#86918c;font-size:12px;text-transform:uppercase}} .n{{text-align:right
 Judge on the 8-year backtest first; a few weeks of paper results is mostly luck. The grey benchmark rows show what simply holding the coins would have done over the same days.</p>
 <div class=wrap><table><tr><th></th><th>Strategy</th><th class=n>Start</th><th class=n>Equity</th><th class=n>Return</th><th class=n>Max drawdown</th><th class=n>Live value now</th><th>Activity</th></tr>{trs}</table></div>
 <h2>Return since start</h2>
-<div class=legend>{"".join(f'<span><i style="background:{colors[k]}"></i>{lab}</span>' for k, lab in [("A","A"),("A2","A2"),("T","T"),("L","L"),("F","F: carry"),("C","C"),("D","D"),("X","X: Claude"),("BTC","Hold BTC (dashed)"),("MIX","Hold 4-coin mix (dashed)")])}</div>
+<div class=legend>{"".join(f'<span><i style="background:{colors[k]}"></i>{lab}</span>' for k, lab in [("A","A"),("T","T"),("L","L"),("X","X: Claude"),("BTC","Hold BTC (dashed)"),("MIX","Hold 4-coin mix (dashed)")])}</div>
 <svg viewBox="0 0 {W} {H}" style="width:100%;height:auto"><line x1=0 x2={W} y1={zero_y:.1f} y2={zero_y:.1f} stroke="#55605b" stroke-dasharray="4 4"/>{paths}</svg>
 <h2>A: position health</h2>{HL.table(health_A(spec, data), HL.BLURB["A"])}
-<h2>C: position health</h2>{HL.table(health_C(bC, spec, data), HL.BLURB["C"])}
-<h2>D: position health</h2>{HL.table(health_D(bD, spec, data), HL.BLURB["D"])}
+{f'<h2>C: position health</h2>{HL.table(health_C(bC, spec, data), HL.BLURB["C"])}' if bC else ''}
+{f'<h2>D: position health</h2>{HL.table(health_D(bD, spec, data), HL.BLURB["D"])}' if bD else ''}
+<p class=muted>Retired 2026-12-09: A2, C, D and F (their history is in retired/). Full-history backtest 2017-2026 (research-backtest branch): T +61%/yr, worst drop -50%; L +54%/yr, -44%; hold BTC +49%/yr, -84%.</p>
 <p class=muted>Strategy A details: report.html. Funding history is logged hourly to funding_log.csv for a future carry backtest.</p>"""
     open(os.path.join(HERE, "compare.html"), "w", encoding="utf-8").write(html)
 
 def main():
     print(f"Multi-strategy paper run {datetime.now().strftime('%Y-%m-%d %H:%M')} (PAPER ONLY)")
     spec, data = load(D_UNIVERSE)
-    bC = run_C(spec, data); bD = run_D(spec, data); bX = run_X(spec, data)
-    for name, b in [("C", bC), ("D", bD), ("X", bX)]:
+    bC = bD = None   # C and D retired 2026-12-09 (code kept above; history in docs/retired/)
+    bX = run_X(spec, data)
+    for name, b in [("X", bX)]:
         last = max(data["BTC"])
         px = {c: data[c][last]["c"] for c in data}
         print(f"  {name}: equity ${b.equity(px, spec):,.2f}, positions " +
               (", ".join(f"{c} {p['n']:+d}" for c, p in sorted(b.s['pos'].items())) or "none"))
-    strat_report(bC, 'C', spec, data); strat_report(bD, 'D', spec, data); strat_report(bX, 'X', spec, data)
+    strat_report(bX, 'X', spec, data)
     compare(bC, bD, spec, data, bX)
     print("Comparison: " + os.path.join(HERE, "compare.html"))
 
