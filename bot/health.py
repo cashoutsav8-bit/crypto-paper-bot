@@ -20,8 +20,7 @@ CRYPTO_URL = "https://cashoutsav8-bit.github.io/crypto-paper-bot/"
 
 
 def xnav():
-    return (f'<div class=xnav><a class=on href="{CRYPTO_URL}">Crypto bot</a><a href="{STOCKS_URL}">Stock bot</a>'
-            f'<a href="{CRYPTO_URL}meme/">Meme scanner</a></div>')
+    return (f'<div class=xnav><a class=on href="{CRYPTO_URL}">Crypto bot</a><a href="{STOCKS_URL}">Stock bot</a></div>')
 
 
 def day(t):

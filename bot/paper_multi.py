@@ -150,10 +150,10 @@ def run_D(spec, data):
     B.save()
     return B
 
-# ---------------- X: Claude portfolio ----------------
+# ---------------- X: Trend + momentum long/short ----------------
 X_START = 10000.0
 def run_X(spec, data):
-    """Claude portfolio: 50% trend sleeve + 50% momentum long/short sleeve, BTC regime filter.
+    """Trend + momentum long/short: 50% trend sleeve + 50% momentum long/short sleeve, BTC regime filter.
     Trend sleeve (daily): every coin above its close 20 days ago, sized by 0.40/annual vol, split across the universe.
     Momentum sleeve (Mondays): long top 3 by 56-day return, short bottom 3 but only if they are also in a 20-day downtrend.
     Regime: when BTC closes below its 50-day average, all longs are cut in half (shorts kept).
@@ -303,7 +303,7 @@ def nav(active, prefix=""):
     items = [("compare", "Comparison", "compare.html"), ("A", "A: Trend + stops", "report.html"),
              ("T", "T: Flip long/short", "strat_T/report.html"),
              ("L", "L: Long or cash", "strat_L/report.html"),
-             ("X", "X: Claude portfolio", "strat_X/report.html")]   # A2, C, D, F retired 2026-12-09 (history in docs/retired/)
+             ("X", "X: Trend + momentum L/S", "strat_X/report.html")]   # A2, C, D, F retired 2026-12-09 (history in docs/retired/)
     return HL.xnav() + "<div class=nav>" + "".join(f'<a class="{"on" if k==active else ""}" href="{prefix}{h}">{t}</a>' for k, t, h in items) + "</div>"
 
 STRAT_INFO = {
@@ -311,8 +311,8 @@ STRAT_INFO = {
           "BTC, ETH, SOL, XRP. Long a coin while its close is above its close 20 days ago, flat otherwise. "
           "Each coin sized to equal risk: notional = equity x min(0.40 / annual volatility, 2) / 4, rebalanced daily in whole contracts. "
           "No stop-losses: exits happen when the 20-day trend turns down."),
-    "X": ("X: Claude portfolio",
-          "My best design from the research, fixed in advance so results can be judged. 10 Coinbase perps. Half the money in a trend sleeve "
+    "X": ("X: Trend + momentum long/short",
+          "Combined design from the research, fixed in advance so results can be judged. 10 Coinbase perps. Half the money in a trend sleeve "
           "(hold every coin above its close 20 days ago, sized by volatility), half in a momentum sleeve (every Monday: long the 3 strongest coins "
           "by 56-day return, short the 3 weakest only if they are also falling). When BTC is below its 50-day average, longs are cut in half. "
           "Max 25% per coin, 1.5x total exposure. Backtest: +43%/yr Sharpe 1.38 (2018-22), +45%/yr Sharpe 1.87 (2023-26), worst drop -32% / -15%."),
@@ -407,7 +407,7 @@ def compare(bC, bD, spec, data, bX=None):
                      series(os.path.join(fdir, "equity.csv")), 5000.0, f"{sf.get('payments', 0)} hourly funding payments"))
     if bX is not None:
         lives["X"] = bX.equity(live, spec)
-        rows.append(("X", "Claude portfolio: trend + momentum L/S + BTC regime filter, 10 perps", series(os.path.join(bX.dir, "equity.csv")), bX.start, f"{bX.s['trades']} rebalance trades"))
+        rows.append(("X", "Trend + momentum long/short with a BTC regime filter, 10 perps", series(os.path.join(bX.dir, "equity.csv")), bX.start, f"{bX.s['trades']} rebalance trades"))
     colors = {"A": "#3987e5", "A2": "#9085e9", "S": "#e34948", "T": "#e87ba4", "L": "#4fb8c9", "F": "#7fd36b", "C": "#1baf7a", "D": "#eb6834", "X": "#eda100", "BTC": "#c3c2b7", "MIX": "#8a938f"}
     # ---- buy-and-hold benchmarks, measured from strategy A's first day ----
     day_bar = {c: {pb.day(t): b for t, b in data[c].items()} for c in data}
@@ -418,6 +418,10 @@ def compare(bC, bD, spec, data, bX=None):
         common = sorted(dt for dt in day_bar["BTC"] if dt >= base_day and all(dt in day_bar[c] for c in base))
         btc = [(dt, 1 + day_bar["BTC"][dt]["c"] / base["BTC"] - 1) for dt in common]
         mix = [(dt, sum(day_bar[c][dt]["c"] / base[c] for c in base) / len(base)) for dt in common]
+        # daily BTC closes, read by the personal website to compare strategies with holding BTC
+        with open(os.path.join(HERE, "benchmark.csv"), "w", newline="", encoding="utf-8") as f:
+            w = csv.writer(f); w.writerow(["date", "btc_close"])
+            w.writerows([dt, day_bar["BTC"][dt]["c"]] for dt in common)
         lives["BTC"] = live["BTC"] / base["BTC"]
         lives["MIX"] = sum(live[c] / base[c] for c in base) / len(base)
         bench_rows = [("BTC", "Benchmark: just hold BTC", btc, 1.0, "no trades"),
@@ -466,7 +470,7 @@ th{{color:#86918c;font-size:12px;text-transform:uppercase}} .n{{text-align:right
 Judge on the 8-year backtest first; a few weeks of paper results is mostly luck. The grey benchmark rows show what simply holding the coins would have done over the same days.</p>
 <div class=wrap><table><tr><th></th><th>Strategy</th><th class=n>Start</th><th class=n>Equity</th><th class=n>Return</th><th class=n>Max drawdown</th><th class=n>Live value now</th><th>Activity</th></tr>{trs}</table></div>
 <h2>Return since start</h2>
-<div class=legend>{"".join(f'<span><i style="background:{colors[k]}"></i>{lab}</span>' for k, lab in [("A","A"),("T","T"),("L","L"),("X","X: Claude"),("BTC","Hold BTC (dashed)"),("MIX","Hold 4-coin mix (dashed)")])}</div>
+<div class=legend>{"".join(f'<span><i style="background:{colors[k]}"></i>{lab}</span>' for k, lab in [("A","A"),("T","T"),("L","L"),("X","X"),("BTC","Hold BTC (dashed)"),("MIX","Hold 4-coin mix (dashed)")])}</div>
 <svg viewBox="0 0 {W} {H}" style="width:100%;height:auto"><line x1=0 x2={W} y1={zero_y:.1f} y2={zero_y:.1f} stroke="#55605b" stroke-dasharray="4 4"/>{paths}</svg>
 <h2>A: position health</h2>{HL.table(health_A(spec, data), HL.BLURB["A"])}
 {f'<h2>C: position health</h2>{HL.table(health_C(bC, spec, data), HL.BLURB["C"])}' if bC else ''}

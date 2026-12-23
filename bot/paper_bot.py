@@ -327,7 +327,7 @@ def nav_html():
     items = [("compare", "Comparison", "compare.html"), ("A", "A: Trend + stops", "report.html"),
              ("T", "T: Flip long/short", "strat_T/report.html"),
              ("L", "L: Long or cash", "strat_L/report.html"),
-             ("X", "X: Claude portfolio", "strat_X/report.html")]   # A2, C, D, F retired 2026-12-09
+             ("X", "X: Trend + momentum L/S", "strat_X/report.html")]   # A2, C, D, F retired 2026-12-09
     return "<div class=nav>" + "".join(f'<a class="{"on" if k == NAME else ""}" href="{PFX}{h}">{t}</a>' for k, t, h in items) + "</div>"
 
 def read_csv(path):
